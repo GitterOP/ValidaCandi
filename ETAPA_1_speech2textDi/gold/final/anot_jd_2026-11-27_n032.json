@@ -1,0 +1,943 @@
+{
+  "version_esquema": "1.0",
+  "sha256_manifest": "17f609dc1615521d7fa07a291fc815482df26fccfe24d0d03725bbc6be5096b4",
+  "version_guia": "1.0",
+  "version_app": "1.0",
+  "anotador": "jd",
+  "fecha_exportacion": "2026-11-27T18:20:02+00:00",
+  "clips": {
+    "M001": {
+      "estado": "completo",
+      "motivo_no_anotable": null,
+      "notas": "",
+      "turnos": [
+        {
+          "turno_id": 1,
+          "hablante": "H1",
+          "texto": "quiera, pero lo que sí es importante es garantizarle a la gente que no se van a cometer los mismos errores. ¿En qué sentido? Y ya me refiero a Keiko Fujimori, ¿no? Por ejemplo... El tema cuando tuvo la inmensa mayoría dentro del Congreso fue una mayoría avasalladora que terminó con la renuncia de un Pedro Pablo Kuczynski. Más allá de lo que él tiene que responderle a la justicia o lo que fuere. Pero no se arrepiente de eso porque usted fue una aplanadora."
+        },
+        {
+          "turno_id": 2,
+          "hablante": "H2",
+          "texto": "Eso tampoco es así, Mónica. Nosotros lo que hicimos fue enviar emisarios. Fue Cecilia Chacón y el exsecretario general José Klimper a conversar con Fernando Zavala, quien era el primer ministro. Y lo que se le dijo es, más allá del debate que va a haber, los votos en las leyes más importantes y constan los votos de fuerza popular en el voto de confianza,"
+        },
+        {
+          "turno_id": 3,
+          "hablante": "H1",
+          "texto": "¿No reconoce que hubo ahí una especie de sed de venganza por haber sido derrotada?"
+        },
+        {
+          "turno_id": 4,
+          "hablante": "H2",
+          "texto": "No, no de venganza "
+        }
+      ],
+      "tiempo_anotacion_s": 101.25,
+      "timestamp_ultima_edicion": "2026-11-27T16:31:50+00:00"
+    },
+    "M002": {
+      "estado": "completo",
+      "motivo_no_anotable": null,
+      "notas": "",
+      "turnos": [
+        {
+          "turno_id": 1,
+          "hablante": "H1",
+          "texto": "margina, y peor una señora como la que hemos largado, te puedo decir. Es la misma Norma Yarro que tú comentas, es la misma señora que se paró y dijo hasta acá no más."
+        },
+        {
+          "turno_id": 2,
+          "hablante": "H2",
+          "texto": "Y que seis veces antes había votado en contra de la vacancia."
+        },
+        {
+          "turno_id": 3,
+          "hablante": "H1",
+          "texto": "Es que no había los votos, pero en el momento en el cual, Hemos salido a hablar claramente. Esta señora no invierte un mango en seguridad ciudadana."
+        },
+        {
+          "turno_id": 4,
+          "hablante": "H2",
+          "texto": "No, era un impresentable, nunca tuvo que haber asumido."
+        },
+        {
+          "turno_id": 5,
+          "hablante": "H1",
+          "texto": "No, por eso, pero habiéndole dicho... hasta con música, ¿no? Señora, invierta en inteligencia, invierta en chuponeo de líneas, invierta en tener estas centrales para evaluar la balística, ¿no? Lo que es los laboratorios de criminalística. Invierta en penales, invierta... No, era un ida y vuelta, un paseo, por ser elegante, ¿no?"
+        },
+        {
+          "turno_id": 6,
+          "hablante": "H2",
+          "texto": "Sí, sí. Una mala persona."
+        },
+        {
+          "turno_id": 7,
+          "hablante": "H1",
+          "texto": "No, no, no. Más que mala, inepta. O sea, no entendía dónde estaba parada o sentada, ¿no? Entonces... Habiéndole dicho no pare los trenes,"
+        }
+      ],
+      "tiempo_anotacion_s": 65.84,
+      "timestamp_ultima_edicion": "2026-11-27T16:32:55+00:00"
+    },
+    "M003": {
+      "estado": "completo",
+      "motivo_no_anotable": null,
+      "notas": "",
+      "turnos": [
+        {
+          "turno_id": 1,
+          "hablante": "H1",
+          "texto": "Asegura que de ser elegido presidente, ningún jubilado recibirá menos de un sueldo mínimo como pensión. Ojo, un sueldo mínimo. El detalle de esta quizá viable propuesta es que su propio promotor no tiene del todo claro cuánto es el sueldo mínimo del Perú."
+        },
+        {
+          "turno_id": 2,
+          "hablante": "H2",
+          "texto": "¿Cuál es la propuesta de César Acuña? Reivindicar a esos millones de peruanos que consideran un país. Eso que nosotros..."
+        },
+        {
+          "turno_id": 3,
+          "hablante": "H1",
+          "texto": "O sea, un incremento de pensiones."
+        },
+        {
+          "turno_id": 4,
+          "hablante": "H2",
+          "texto": "Los cesantes y jubilados no van a ganar menos que el sueldo mínimo."
+        },
+        {
+          "turno_id": 5,
+          "hablante": "H1",
+          "texto": "¿Cuánto es el sueldo mínimo, candidato?"
+        },
+        {
+          "turno_id": 6,
+          "hablante": "H2",
+          "texto": "Ahorita son 1.200, 1.300 soles."
+        },
+        {
+          "turno_id": 7,
+          "hablante": "H1",
+          "texto": "Yo tengo que corregírselo. El sueldo mínimo es 1.130. ¿Cómo van a votar por César Acuña si no sabe cuánto es el sueldo mínimo?"
+        },
+        {
+          "turno_id": 8,
+          "hablante": "H2",
+          "texto": "Bueno, decirle pues que casualmente eso hubiera sido un meme ya, por ejemplo. Porque me equivoqué con el número y ya es un meme. El sueldo"
+        }
+      ],
+      "tiempo_anotacion_s": 68.62,
+      "timestamp_ultima_edicion": "2026-11-27T16:34:04+00:00"
+    },
+    "M004": {
+      "estado": "completo",
+      "motivo_no_anotable": null,
+      "notas": "",
+      "turnos": [
+        {
+          "turno_id": 1,
+          "hablante": "H1",
+          "texto": "luchas emprendería usted en materia de seguridad ciudadana? También tiene un minuto para responder a ella."
+        },
+        {
+          "turno_id": 2,
+          "hablante": "H2",
+          "texto": "Qué bueno, porque puedo continuar con la respuesta. Le decía, primero... que el presidente se comprometa directamente en la conducción. Todos los días a las siete de la mañana tiene que haber un gabinete de lucha contra la criminalidad con el ministro del Interior, con el jefe de la policía y con todas las instancias encargadas del asunto. Segundo, retirarle a la policía todas las tareas administrativas de compra. Acabamos de ver el avión que nos han vendido por 68 millones de dólares, que no nos vendieron y que nos han estafado. Yo no creo en estafas, ahí ha habido corrupción de quien estaba a cargo del ministerio en ese momento, de quien estaba a cargo de la compra y del presidente seguramente. Pero ¿Qué hay que hacer? Que esas capacidades de compra pasen al Ministerio de Economía para que las decisiones sean directas de quien maneja la caja, porque la policía tiene necesidades apremiantes para poder resolver la situación. Tercera cuestión, con los buenos policías que tenemos y tenemos muy competentes y muy capaces, hay que"
+        }
+      ],
+      "tiempo_anotacion_s": 20.91,
+      "timestamp_ultima_edicion": "2026-11-27T16:34:25+00:00"
+    },
+    "M005": {
+      "estado": "completo",
+      "motivo_no_anotable": null,
+      "notas": "",
+      "turnos": [
+        {
+          "turno_id": 1,
+          "hablante": "H1",
+          "texto": "le roba al Estado yno tiene, le quita el agua a la gente, le quita la comida a la gente, le quita la salud a la gente, le quita la pista, la vereda, la escalera, el muro de contención."
+        },
+        {
+          "turno_id": 2,
+          "hablante": "H2",
+          "texto": "No es tanto esa definición, entonces para ti todo caviar tiene que haber sido funcionario público, hay caviares que no han sido funcionarios públicos."
+        },
+        {
+          "turno_id": 3,
+          "hablante": "H1",
+          "texto": "La mayoría lo son, yo creo que es gente que, tengo mi teoría, el abuelo es caviar, el hijo es caviar, el nieto es caviar, entonces siguen rotándose y se pasan a la posta. Ahora, tiene sus voceros también, ¿no?"
+        },
+        {
+          "turno_id": 4,
+          "hablante": "H2",
+          "texto": "Correcto."
+        },
+        {
+          "turno_id": 5,
+          "hablante": "H1",
+          "texto": "Tiene su Rosa Maria Palacios, su Curwen."
+        },
+        {
+          "turno_id": 6,
+          "hablante": "H2",
+          "texto": "Ahora, escúchame, así va a ser también cuando seas presidente, vas a personificar y vas a atacar a tal persona, si es que finalmente te dijo, decir nombre de periodistas, o va a haber otro Rafael López Aleaga, si es que finalmente llega al gobierno, que se encargue más de las cosas trascendentales que de las disputas en redes, etcétera, etcétera."
+        },
+        {
+          "turno_id": 7,
+          "hablante": "H1",
+          "texto": "Mira, yo he venido a tu programa para hablar de un plan de gobierno, pero ahorita estamos en la coyuntura, ¿no? Entonces, tengo que responderte, evidentemente,"
+        }
+      ],
+      "tiempo_anotacion_s": 166.78,
+      "timestamp_ultima_edicion": "2026-11-27T16:37:12+00:00"
+    },
+    "M006": {
+      "estado": "completo",
+      "motivo_no_anotable": null,
+      "notas": "",
+      "turnos": [
+        {
+          "turno_id": 1,
+          "hablante": "H1",
+          "texto": "Para eso, obviamente, las Fuerzas Armadas nos ayudarán en el control de las fronteras. Lo otro que creemos muy importante, y me lo recordaban en el Cerro San Cosme, es que en la época de la lucha contra el terrorismo habían rastrillajes, se cerraban los distritos y junto con las Fuerzas Armadas y la propia comunidad se entraba casa por casa a tratar de encontrar a los terroristas, armamento ilegal y esto se tiene que volver a recuperar. Entonces para eso vamos a convocar a las Fuerzas Armadas."
+        },
+        {
+          "turno_id": 2,
+          "hablante": "H2",
+          "texto": "Cuando habla de los extranjeros que no tengan documentación en regla, pregunto, ¿esto quiere decir que habrá, promoverá redadas? Y cuando hablo del control territorial, ¿también aplica eso? Es decir, sacar a equipos combinados de las Fuerzas Armadas y de la Policía a que de pronto, de acuerdo al mapa de calor de la delincuencia, cuando se establece, digamos, qué zonas son donde se han presentado más denuncias o donde se registra mayor incidencia"
+        }
+      ],
+      "tiempo_anotacion_s": 82.8,
+      "timestamp_ultima_edicion": "2026-11-27T16:38:34+00:00"
+    },
+    "M007": {
+      "estado": "completo",
+      "motivo_no_anotable": null,
+      "notas": "",
+      "turnos": [
+        {
+          "turno_id": 1,
+          "hablante": "H1",
+          "texto": "medidas. Uno, la reforma total del sistema de contratación e inversión pública. Dos, muerte civil para los corruptos con un proceso exprés de pérdida de dominio de sus bienes. Tres, apagón regulatorio y simplificación administrativa para evitar que malos funcionarios extorsionen a los ciudadanos. No voy a permitir que la corrupción robe la esperanza de mis niños. No voy a permitir que la corrupción robe la esperanza de mis jóvenes. No voy a permitir que la corrupción robe la esperanza de la gente humilde que quiere agua, que quiere luz."
+        },
+        {
+          "turno_id": 2,
+          "hablante": "H2",
+          "texto": "Muchas gracias, candidato César Acuña. Vamos a entrar ahora a los 2 minutos 30 que cada uno de ustedes tiene para que, si fuera posible, intercambiaran y nos dijeran si las propuestas que estos contendores están planteando les parecen viables o"
+        }
+      ],
+      "tiempo_anotacion_s": 88.05,
+      "timestamp_ultima_edicion": "2026-11-27T16:40:03+00:00"
+    },
+    "M008": {
+      "estado": "completo",
+      "motivo_no_anotable": null,
+      "notas": "",
+      "turnos": [
+        {
+          "turno_id": 1,
+          "hablante": "H1",
+          "texto": "tiene un equipo constituido, que conoce territorio, que tiene que estar capacitando a su gente y sin embargo a los movimientos regionales manan, no hay financiamiento. Dijimos, ¿por qué tiene que financiarse a un partido que ha puesto a cinco ¿Cómo le dirían? Cacaseno, si se quiere."
+        },
+        {
+          "turno_id": 2,
+          "hablante": "H2",
+          "texto": "Mequetrefe."
+        },
+        {
+          "turno_id": 3,
+          "hablante": "H1",
+          "texto": "Mequetrefe. Porque en realidad no representan a nadie. Están apoyando al jefe de su partido, al dueño del partido. Y encima de que ganan unos sueldazos en el Congreso, el partido se lleva... Ahora va a ser 5.50 soles por cada voto que vayan a conseguir. Mira, el dato... A la fecha, es en esta gestión 2021-2026, el financiamiento a partidos políticos, que son 10 nomás que están en el Congreso, ha sido de 77.980.016.40. Casi 78 millones se ha ido para estos partidos que inclusive han hecho acuerdos para quitarle la representación a la"
+        }
+      ],
+      "tiempo_anotacion_s": 64.28,
+      "timestamp_ultima_edicion": "2026-11-27T16:41:07+00:00"
+    },
+    "M009": {
+      "estado": "completo",
+      "motivo_no_anotable": null,
+      "notas": "",
+      "turnos": [
+        {
+          "turno_id": 1,
+          "hablante": "H1",
+          "texto": "presidencial. Cuando la señora Fujimori perdió las elecciones en el 2016, su principal discurso político, rodeado de todos sus elegidos, dijo, voy a gobernar desde el Congreso."
+        },
+        {
+          "turno_id": 2,
+          "hablante": "H2",
+          "texto": "Y usted fue parte de ese gobierno. Cuéntenos un poco su experiencia."
+        },
+        {
+          "turno_id": 3,
+          "hablante": "H1",
+          "texto": "Claro. Yo tuve, digamos, un vínculo político. Político, ¿no? Ella estuvo interesada en llevar ayuda a sus partidarios, me parece, en el barrio de La Esperanza, en Trujillo, y pidió apoyo del Ministerio de Defensa. Y nosotros le dijimos lo que le decíamos a todos, vaya usted al grupo aéreo número 8 con la ayuda humanitaria que va a llevar y haga su fila y en cuanto el avión tenga espacio, todo se llevará a donde usted quiera que se lleve, en este caso a"
+        }
+      ],
+      "tiempo_anotacion_s": 64.19,
+      "timestamp_ultima_edicion": "2026-11-27T16:42:11+00:00"
+    },
+    "M010": {
+      "estado": "completo",
+      "motivo_no_anotable": null,
+      "notas": "",
+      "turnos": [
+        {
+          "turno_id": 1,
+          "hablante": "H1",
+          "texto": "índices de medición de éxito van a proponer ustedes para poder controlar precisamente que esas medidas que van a implementar funcionen? Porque todos los candidatos hablan de qué hacer pero no dicen cómo."
+        },
+        {
+          "turno_id": 2,
+          "hablante": "H2",
+          "texto": "Bueno, yo postulo a la inversión en la primera infancia, de cero a siete años. Cada dólar que uno invierte en un niño de cero a siete años, retorna al Estado 10 dólares. ¿Por qué? Porque es un niño sin anemia, es un niño sin nutrición crónica, es un niño mejor educado, es un niño que se está formando su estructura mental, moral y psicológica mucho mejor. Tenemos que invertir en la primera infancia. Eso es muy importante. Es el primer paso para mí, donde ahí se forma la semilla de un mejor peruano, competitivo."
+        },
+        {
+          "turno_id": 3,
+          "hablante": "H1",
+          "texto": "Pero me refiero a que se van a establecer a través de programas sociales, se van a establecer a través de ayudas a las familias a través de bonos."
+        },
+        {
+          "turno_id": 4,
+          "hablante": "H2",
+          "texto": "Los que están allí, pero tampoco no armar mucha burocracia, ese es el problema, que se va todo el presupuesto de la República en gasto corriente,Karina. Ese es el problema, Ricardo. Son 257 mil millones de soles del presupuesto general de la"
+        }
+      ],
+      "tiempo_anotacion_s": 69.53,
+      "timestamp_ultima_edicion": "2026-11-27T16:43:21+00:00"
+    },
+    "M011": {
+      "estado": "completo",
+      "motivo_no_anotable": null,
+      "notas": "",
+      "turnos": [
+        {
+          "turno_id": 1,
+          "hablante": "H1",
+          "texto": "primera es la política, que en este caso es la campaña electoral. La campaña electoral realmente va a empezar en enero. Hoy día todo lo que ha hecho es un escarceo. ¿Por qué, Rosa María? Porque la campaña electoral está dirigida a que el político, los políticos, las políticas, quienes tienen un rol activo en la participación pública, conversen con la gente. Pero no hay conversación si la gente está atendiendo a otra cosa, a las urgencias del día."
+        },
+        {
+          "turno_id": 2,
+          "hablante": "H2",
+          "texto": "Pero en enero también van a haber urgencias."
+        },
+        {
+          "turno_id": 3,
+          "hablante": "H1",
+          "texto": "Pero ya comienza, la gente ya comienza porque se da cuenta que tiene que votar."
+        },
+        {
+          "turno_id": 4,
+          "hablante": "H2",
+          "texto": "¿Por eso es que ha estado en silencio usted?"
+        },
+        {
+          "turno_id": 5,
+          "hablante": "H1",
+          "texto": "No hemos estado en silencio, hemos estado trabajando activamente, organizando los grupos que nos permitan la expansión territorial y los grupos que nos permitan una activa, inteligente, novedosa actividad en las redes. Estamos en eso. Pero quiero darte un ejemplo adicional. Se dice, estos están condenados a esa fragmentación. Miremos Bolivia. Acaban de ser"
+        }
+      ],
+      "tiempo_anotacion_s": 81.12,
+      "timestamp_ultima_edicion": "2026-11-27T16:44:42+00:00"
+    },
+    "M012": {
+      "estado": "completo",
+      "motivo_no_anotable": null,
+      "notas": "",
+      "turnos": [
+        {
+          "turno_id": 1,
+          "hablante": "H1",
+          "texto": "Este señor que lo mataron en Armonía 10, al niño, al boticario que lo asesinaron dentro de su botica, yo fui al velorio de la viUda y los deudas y el niño me dijo, señor Carlitos, hoy es mi cumpleaños, yo diré a mi fiestecita, y mi papá está ahí en ese cajón, ¿tú crees que esas cosas no duelen? Y me dicen, no, no, no, pena de muerte, no, derecho humano, no señor, dejemos de repente una salida parcial, podría ser una opción, lo laboral que lo vea el tratado de  SAN JOSÉ, el tema sicariato, extorsión, crímenes, que firme en la Constitución y en el Código Penal."
+        },
+        {
+          "turno_id": 2,
+          "hablante": "H2",
+          "texto": "Quiero cerrar brevemente con un comentario, ¿qué opinión te merece la gestión de José JerI?"
+        },
+        {
+          "turno_id": 3,
+          "hablante": "H1",
+          "texto": "Bueno, creo que, bueno, pues, vino a volar, te dejó la valla tan baja que, bueno, él es un superhéroe, ¿no? Pero menos fuegos artificiales, menos show y más acción, ¿no? Más soluciones concretas para el país."
+        },
+        {
+          "turno_id": 4,
+          "hablante": "H2",
+          "texto": "Es lo más importante. Muy bien. Empezamos a conocer, entonces, a esbozar la figura de"
+        }
+      ],
+      "tiempo_anotacion_s": 112.06,
+      "timestamp_ultima_edicion": "2026-11-27T16:46:34+00:00"
+    },
+    "M013": {
+      "estado": "completo",
+      "motivo_no_anotable": null,
+      "notas": "",
+      "turnos": [
+        {
+          "turno_id": 1,
+          "hablante": "H1",
+          "texto": "Estamos gastando millones de millones y tenemos que atacar la causa. Tenemos que dar el origen. ¿De dónde viene la anemia? Una mala alimentación. ¿Y por qué no hay buena alimentación? Porque hay mala agricultura. ¿Y por qué? Porque la agricultura no tiene agua. Entonces, es todo un sistema. Y ese sistema, alguna vez algún presidente tiene que comenzar a hacerlo. Por eso digo, siempre reitero, es la ventaja de que conozco la gestión pública. Y sé lo que piden los agricultores. Y sé lo que quieren los niños. Los niños necesitan un lugar adecuado donde estudiar. Los niños tienen que tener buenos maestros de inicial. Ojo, la función del maestro inicial... hace de papá y hace de mamá. Por ejemplo, yo tengo un programa que creo"
+        }
+      ],
+      "tiempo_anotacion_s": 85.2,
+      "timestamp_ultima_edicion": "2026-11-27T16:47:59+00:00"
+    },
+    "M014": {
+      "estado": "completo",
+      "motivo_no_anotable": null,
+      "notas": "",
+      "turnos": [
+        {
+          "turno_id": 1,
+          "hablante": "H1",
+          "texto": "Si yo no hubiera abierto las puertas, ¿qué cosa hubiera pasado en plena avenida Tupac Amaru? Descomprimí Agusto, descomprimi. Y no hay un solo terruco."
+        },
+        {
+          "turno_id": 2,
+          "hablante": "H2",
+          "texto": "Pero mi punto ahí es que abrir o no las puertas era parte de tu función como rector. Uno puede estar a favor o en contra, pero no te pueden iniciar un caso por eso."
+        },
+        {
+          "turno_id": 3,
+          "hablante": "H1",
+          "texto": "¿Me iniciaron?"
+        },
+        {
+          "turno_id": 4,
+          "hablante": "H2",
+          "texto": "Claro, es que es absurdo. Y a eso voy. Que los fiscales se politizan mucho y lo que hacen es... No me gusta que López Chávez le haya abierto la puerta a los estudiantes. Le abro una investigación. Es parte de su función como rector, decidir qué hace."
+        },
+        {
+          "turno_id": 5,
+          "hablante": "H1",
+          "texto": "Claro, claro entonces quiere decir que la sociedad está tan dividida que es una cultura la que hay que superar. Yo creo que esta cultura viene de lo que se conoció como el largo periodo fujimorista. Yo escribí en el año 95 un texto... Augusto, que se llamaba tiranía electiva. Y me dirigía al poder. Me dirigía a Alberto"
+        }
+      ],
+      "tiempo_anotacion_s": 213.63,
+      "timestamp_ultima_edicion": "2026-11-27T16:51:33+00:00"
+    },
+    "M015": {
+      "estado": "completo",
+      "motivo_no_anotable": null,
+      "notas": "",
+      "turnos": [
+        {
+          "turno_id": 1,
+          "hablante": "H1",
+          "texto": "a Dios. Y después a los hijos de Dios. Así de claro. Así lo vivo y así lo siento. Me harán memes, me harán ridiculeces, pero así lo siento y lo vivo, ¿no? No de ahora, de toda mi vida. El primer gran tema, ¿no? El segundo gran tema. Yo efectivamente dije cuatro años como una forma también de liberarme personalmente. Te podría explicar por qué, pero me tomaría un poquito de tiempo. Porque para mí es un sacrificio. Un sacrificio cuesta. Cuesta de fregado, ¿no? Más si te tomas en serio las cosas. Si vas a estar vagando en la muni, bueno, no haces nada, ¿no? Pero no es mi caso. Yo cuando tomo algo, lo hago al 100% o más. Entonces... El tema es complicado, porque estaba buscando gente y te consta, porque públicamente lo han dicho. A Philip Butler, mi sobrino, aunque él no quiera, pero mi sobrino de sangre, se lo dije cuatro veces, como él bien lo dice. No quiso, pues."
+        }
+      ],
+      "tiempo_anotacion_s": 109.03,
+      "timestamp_ultima_edicion": "2026-11-27T16:53:22+00:00"
+    },
+    "M016": {
+      "estado": "completo",
+      "motivo_no_anotable": null,
+      "notas": "",
+      "turnos": [
+        {
+          "turno_id": 1,
+          "hablante": "H1",
+          "texto": "ha vuelto nuevamente al tapete. Usted está enterada seguramente de lo que se ha visto y el Ministerio de la Mujer está investigando. ¿Usted es partidaria del aborto terapéutico para casos de violación en menores? "
+        },
+        {
+          "turno_id": 2,
+          "hablante": "H2",
+          "texto": "Ya primero tengo que rechazar tajantemente que se hayan vulnerado la identidad de estas niñas. A estas chicas hay que protegerlas, hay que cuidarlas y esta información realmente las vulnera. Lo segundo es que en Fuerza Popular y quien habla está a favor del aborto terapéutico en caso de que la madre corra riesgo, más no en caso de violación."
+        },
+        {
+          "turno_id": 3,
+          "hablante": "H1",
+          "texto": "Bien, vamos ahora a una pregunta ciudadana. También aquí en TV Perú y en tu decisión 2026 tenemos contacto con el interior. Vamos a ir a Puno, justamente, que está celebrando la Candelaria, pero que también les preocupa el tema electoral. Así que tenemos justamente el enlace con uno de los pobladores de Puno. Vamos a verlo de inmediato."
+        }
+      ],
+      "tiempo_anotacion_s": 61.62,
+      "timestamp_ultima_edicion": "2026-11-27T16:54:23+00:00"
+    },
+    "M017": {
+      "estado": "completo",
+      "motivo_no_anotable": null,
+      "notas": "",
+      "turnos": [
+        {
+          "turno_id": 1,
+          "hablante": "H1",
+          "texto": "cuál es la primera raíz? La primera raíz es, dicen los cristianos, lo que le está permitido al soberano, le está permitido al súbdito, lo que le está permitido al presidente, le está permitido al pueblo. Cada canallada ejercida de los altos mantos del poder, autoriza al pueblo a hacer lo mismo porque sigue el ejemplo y por eso se dice que envilecer el alma de un pueblo es peor que robar una cartera o peor que robar una barra de oro porque cuando se envilece el alma de un pueblo ya la posibilidad de futuro y realización civilizada se anula ese es el combate de la mafia y por eso hemos dicho Líderes corruptos generan seguidores corruptos. Líderes mentirosos y caimados generan seguidores caimados"
+        }
+      ],
+      "tiempo_anotacion_s": 75.97,
+      "timestamp_ultima_edicion": "2026-11-27T16:55:39+00:00"
+    },
+    "M018": {
+      "estado": "completo",
+      "motivo_no_anotable": null,
+      "notas": "",
+      "turnos": [
+        {
+          "turno_id": 1,
+          "hablante": "H1",
+          "texto": "Aquí no va a entrar ningún posible delincuente que busque inmunidad. No, señor. Esta propuesta tiene que ser limpia y honesta. Así gane o pierda. Ya las elecciones internas dirán si seré candidato presidencial o no. Y si lo soy y pierdo las elecciones con valores y con mis principios, punto, se acabó. Tenemos una alternativa diferente, una idea que construye el país. Queremos refundar el país en democracia, sin violencia y bajo el imperio de la ley y hacer respetar este país. No podemos tener una manga de ladrones en todos los estamentos del Estado. Eso tiene que derratizar el Perú. Esa es nuestra propuesta. Entonces, aquí el filtro es muy importante."
+        },
+        {
+          "turno_id": 2,
+          "hablante": "H2",
+          "texto": "¿Julio Príncipe te va a ayudar con los filtros?"
+        },
+        {
+          "turno_id": 3,
+          "hablante": "H1",
+          "texto": "Por supuesto que sí. Tenemos una comisión que está ayudando. Hasta yo paso por el filtro y se acabó todo el mundo. De eso se trata."
+        },
+        {
+          "turno_id": 4,
+          "hablante": "H2",
+          "texto": "De eso se trata, hay que recuperar la confianza de la ciudadanía. Hay que recuperar la confianza de la ciudadanía. Está muy desencantado. Es evidente. Ahora, sobre todo, salud, educación, esas son las vitrinas, por supuesto con la inseguridad, donde la ciudadanía"
+        }
+      ],
+      "tiempo_anotacion_s": 154.48,
+      "timestamp_ultima_edicion": "2026-11-27T16:58:14+00:00"
+    },
+    "M019": {
+      "estado": "completo",
+      "motivo_no_anotable": null,
+      "notas": "",
+      "turnos": [
+        {
+          "turno_id": 1,
+          "hablante": "H1",
+          "texto": "Dos, un proceso de formalización de verdad, con estándares ambientales, con derechos laborales, pero que no le arrebate el derecho a las comunidades, a los pueblos ancestrales, a ser parte, no de regalías, no de terrenos que te compro, sino también de ser gestores, accionistas, dueños, empresarios. El Estado no tiene por qué... ilegitimarlos y criminalizarlos. El pueblo minero tiene derecho a que el Estado le reconozca y democratice la minería, no solamente para los grandazos."
+        },
+        {
+          "turno_id": 2,
+          "hablante": "H2",
+          "texto": "Si llegan al poder, ya que usted dice que tomará varias decisiones el primer día, ¿qué hará con la situación legal del señor Castillo?"
+        },
+        {
+          "turno_id": 3,
+          "hablante": "H1",
+          "texto": "Sí. Miren, la voz del pueblo es la voz de Dios."
+        },
+        {
+          "turno_id": 4,
+          "hablante": "H2",
+          "texto": "¿Lo va a liberar? ¿Lo va a indultar?"
+        },
+        {
+          "turno_id": 5,
+          "hablante": "H1",
+          "texto": "Naturalmente, el otorgamiento de las gracias presidenciales conllevará a que precisamente el presidente esté libre, va a"
+        }
+      ],
+      "tiempo_anotacion_s": 10.81,
+      "timestamp_ultima_edicion": "2026-11-27T17:37:53+00:00"
+    },
+    "M020": {
+      "estado": "completo",
+      "motivo_no_anotable": null,
+      "notas": "",
+      "turnos": [
+        {
+          "turno_id": 1,
+          "hablante": "H1",
+          "texto": "informales sin ningún derecho, con todas las condiciones laborales precarias en las que se desenvuelven, 3.600.000 empleos creados por 2.200.000 unidades agrarias. Y finalmente, un pequeño sector que no tiene empleo y otro que trabaja en la formalidad. De eso hablamos cuando hablamos de empleo en el Perú. ¿Quiénes proveen ese empleo? La pequeña y microempresa y los sectores pequeños productores agrarios. Tenemos que reorientar la política económica y trabajar para favorecer ese desarrollo. No es un asunto de ventanitas."
+        },
+        {
+          "turno_id": 2,
+          "hablante": "H2",
+          "texto": "Tiempo, candidato, pero tiene espacio todavía para poder continuar planteando sus proyectos respecto al tema de empleo, desarrollo y emprendimiento. Y, como saben, es un bolsón de tiempo de 2 minutos con 30 segundos que pueden administrar como mejor consideren y pueden pedir el uso de la palabra a mano alzada."
+        }
+      ],
+      "tiempo_anotacion_s": 68.59,
+      "timestamp_ultima_edicion": "2026-11-27T17:39:02+00:00"
+    },
+    "M021": {
+      "estado": "completo",
+      "motivo_no_anotable": null,
+      "notas": "",
+      "turnos": [
+        {
+          "turno_id": 1,
+          "hablante": "H1",
+          "texto": "del país y sus soluciones y encontrar todo aquello que nos une. Eso es posible. Y por eso yo valoro tanto esta iniciativa de los chicos que trabajan. Mira, ahí está … La convocatoria ojalá sea posible. Han salido muy mal los debates. La gente del colegio médico se está quejando de que nadie quiere ir."
+        },
+        {
+          "turno_id": 2,
+          "hablante": "H2",
+          "texto": "Hoy día me toca a mí. Voy a ir "
+        },
+        {
+          "turno_id": 3,
+          "hablante": "H1",
+          "texto": "Al colegio de ingenieros fueron cuatro la otra vez. Cuatro de los 36 candidatos. No puede ser. Nosotros tenemos 11, contigo 12. Y la vamos a hacer... Así nos tengamos que quedar tres horas ahí, la vamos a hacer."
+        },
+        {
+          "turno_id": 4,
+          "hablante": "H2",
+          "texto": "Treinta segundos, mi estimado, ¿puede ser?"
+        },
+        {
+          "turno_id": 5,
+          "hablante": "H1",
+          "texto": "Los que quieras. No tanto, no tanto como los que quieras, no es capaz de hablar, despacharte media hora, pero... Sí. Treinta segundos, sí."
+        },
+        {
+          "turno_id": 6,
+          "hablante": "H2",
+          "texto": "El régimen económico, el régimen político, que no representa al pueblo quechua y mar amazónico, al Perú de toda la sangre de Arguedas, se acabó. Esta vez... Necesitamos un nuevo pacto social, una"
+        }
+      ],
+      "tiempo_anotacion_s": 67.69,
+      "timestamp_ultima_edicion": "2026-11-27T17:40:10+00:00"
+    },
+    "M022": {
+      "estado": "completo",
+      "motivo_no_anotable": null,
+      "notas": "",
+      "turnos": [
+        {
+          "turno_id": 1,
+          "hablante": "H1",
+          "texto": "Estamos entrevistando a todos los candidatos porque me parece que es un comportamiento que el periodismo debe tener, dar a conocer todas las versiones y por eso estamos aquí con él. Quiero decirle que no me va a negar el señor Vladimir Cerrón Rojas, hemos tenido varios encontrones en las redes en los últimos años entre él y yo y al margen de eso, pues, creo que es obligación del periodismo dar a conocer los puntos de vista y por eso es que me parece muy importante poderlo entrevistar y como decía Lenin, es una verdad el que con frecuencia en política se aprende del enemigo y entonces uno debe escuchar puntos de vista distintos y aquí estamos con él. Doctor Cerrón, vamos a la pregunta, ¿cómo está? No le pregunto dónde está porque usted está en la clandestinidad, pero ¿está en el Perú o está en el extranjero?"
+        },
+        {
+          "turno_id": 2,
+          "hablante": "H2",
+          "texto": "Bueno, lo he manifestado en múltiples ocasiones, que yo me encuentro en territorio nacional, nunca he abandonado el país y estoy casualmente cerca del partido, en alguna medida dirigiendo y dando las orientaciones"
+        }
+      ],
+      "tiempo_anotacion_s": 151.89,
+      "timestamp_ultima_edicion": "2026-11-27T17:42:42+00:00"
+    },
+    "M023": {
+      "estado": "completo",
+      "motivo_no_anotable": null,
+      "notas": "",
+      "turnos": [
+        {
+          "turno_id": 1,
+          "hablante": "H1",
+          "texto": "ellos su sentencia en primera instancia, están a la espera de una sentencia de vista, que es la sentencia de segunda instancia. La única condición en que se le podría dar un indulto es que ellos desistan de su apelación y la sentencia de primera instancia se haga firme y ahí sí procede el indulto que puede extender el presidente de la República."
+        },
+        {
+          "turno_id": 2,
+          "hablante": "H2",
+          "texto": "Cerrón, ¿usted se amistaría con Pedro Castillo? Usted lo llamó un traidor hace unos días en una entrevista conmigo, que habia traicionado ... Usted llamó que Pedro Castillo había traicionado al programa de Peru Libre y lo cambió por un programa caviar. ¿Usted... ¿Tendería lazos? ¿Se amistaría nuevamente con Pedro Castillo en esta circunstancia?"
+        },
+        {
+          "turno_id": 3,
+          "hablante": "H1",
+          "texto": "Bueno, los socialistas solamente tenemos un enemigo en el mundo, su"
+        }
+      ],
+      "tiempo_anotacion_s": 120.83,
+      "timestamp_ultima_edicion": "2026-11-27T17:44:42+00:00"
+    },
+    "M024": {
+      "estado": "completo",
+      "motivo_no_anotable": null,
+      "notas": "",
+      "turnos": [
+        {
+          "turno_id": 1,
+          "hablante": "H1",
+          "texto": "a la Uni. Y el resto, al examen de admisión, que seguramente van a ganar, y compite. Pero mi propuesta es que ni siquiera la Uni, el Estado, debiera becarlos a las mejores universidades del mundo. Y no es tan caro. Porque en Europa... La enseñanza universitaria es gratuita. Solo necesitaríamos financiar a 60 o a 30 alumnos al año con 1.200 dólares mensuales. Para un Estado es nada. Esos chicos regresan con su doctorado y si regresan con su doctorado deben llegar a la categoría principal."
+        },
+        {
+          "turno_id": 2,
+          "hablante": "H2",
+          "texto": "Y va formando equipos de élites para las regiones."
+        },
+        {
+          "turno_id": 3,
+          "hablante": "H1",
+          "texto": "Y sería una élite poderosísima, ¿no es cierto?"
+        },
+        {
+          "turno_id": 4,
+          "hablante": "H2",
+          "texto": "Así es."
+        },
+        {
+          "turno_id": 5,
+          "hablante": "H1",
+          "texto": "Ahi esta.Eso es ...Yo uso lo que llamo la metáfora del sándwich. Creo que es bueno que se lo diga a sus oyentes. Para comer el sándwich de cualquier"
+        }
+      ],
+      "tiempo_anotacion_s": 109.85,
+      "timestamp_ultima_edicion": "2026-11-27T17:46:32+00:00"
+    },
+    "M025": {
+      "estado": "completo",
+      "motivo_no_anotable": null,
+      "notas": "",
+      "turnos": [
+        {
+          "turno_id": 1,
+          "hablante": "H1",
+          "texto": "un rol que ella quiso asumir, ser una reina de belleza representando al Perú. Eso le dio a ella un protagonismo y un rol público, y ella entiende ahora lo que significa ser un personaje público."
+        },
+        {
+          "turno_id": 2,
+          "hablante": "H2",
+          "texto": "Bueno, recibió mucho bullying también, ¿no?"
+        },
+        {
+          "turno_id": 3,
+          "hablante": "H1",
+          "texto": "También, también, y no ha sido fácil tampoco, pero eso ha hecho que ella sea una niña muy fuerte. Permítame terminar de contestarle las otras llamadas."
+        },
+        {
+          "turno_id": 4,
+          "hablante": "H2",
+          "texto": "¿Qué es lo peor que han dicho de usted en este bullying histórico?"
+        },
+        {
+          "turno_id": 5,
+          "hablante": "H1",
+          "texto": "El que insinúen que yo soy una mala madre. Porque si algo, me esfuerzo todos los días es en ser una buena mamá de Kiara y de Kaori. Y de darles a ella no solamente amor, sino de guiarlas en lo que es la construcción de sus propias alas."
+        },
+        {
+          "turno_id": 6,
+          "hablante": "H2",
+          "texto": "Escuché en sus"
+        }
+      ],
+      "tiempo_anotacion_s": 113.18,
+      "timestamp_ultima_edicion": "2026-11-27T17:48:25+00:00"
+    },
+    "M026": {
+      "estado": "completo",
+      "motivo_no_anotable": null,
+      "notas": "",
+      "turnos": [
+        {
+          "turno_id": 1,
+          "hablante": "H1",
+          "texto": "amoroso, ¿no? Con acción le interesa la garantía que has dado, ¿no?"
+        },
+        {
+          "turno_id": 2,
+          "hablante": "H2",
+          "texto": "Claro, con una garantía y el bono del buen pagador."
+        },
+        {
+          "turno_id": 3,
+          "hablante": "H1",
+          "texto": "Claro, pues la garantía cambia de mano."
+        },
+        {
+          "turno_id": 4,
+          "hablante": "H2",
+          "texto": "Bueno, sería con reglas de mercado, ¿no? Reglas de mercado."
+        },
+        {
+          "turno_id": 5,
+          "hablante": "H1",
+          "texto": "La gente me ha pedido que te pregunte si puedes explicar en detalle sobre el tema de reducción de ministerios, ¿cuáles quedarían? ¿Cómo quedarían realmente compuestos? Yo tengo acá la lista entera de los ministerios."
+        },
+        {
+          "turno_id": 6,
+          "hablante": "H1",
+          "texto": "Está en mi plan de gobierno."
+        },
+        {
+          "turno_id": 7,
+          "hablante": "H2",
+          "texto": "Yo lo tengo acá abierto. Pero no sale en detalle cuáles quedarían."
+        },
+        {
+          "turno_id": 8,
+          "hablante": "H1",
+          "texto": "Si ¿Puedes traerme el plan de gobierno que me enviaste? Te lo digo en detalle, pero te adelanto. Hay un Ministerio de Dignidad Humana y Desarrollo Humano. donde pones todos los programas sociales o todos los temas relacionados al ser humano, que son más de seis ministerios, que ahora te lo voy a dar en detalle, porque está en plan de gobierno,"
+        }
+      ],
+      "tiempo_anotacion_s": 121.03,
+      "timestamp_ultima_edicion": "2026-11-27T17:50:26+00:00"
+    },
+    "M027": {
+      "estado": "completo",
+      "motivo_no_anotable": null,
+      "notas": "",
+      "turnos": [
+        {
+          "turno_id": 1,
+          "hablante": "H1",
+          "texto": "canero, una básica. Si se te hiciese una básica en este momento, ¿se podría colegir que tú estuviste en Chosica el fin de semana y que estás cerca a las veredas más esquivas del centro de Lima hoy?"
+        },
+        {
+          "turno_id": 2,
+          "hablante": "H2",
+          "texto": "Hablando de eso, te comento que una vez yo vi mi básica, ¿no? Porque Montesinos me envió al partido... su libro que había escrito en dos tomos y me lo trajo su abogada de apellido Tello y con una nota escrita a mano me decía tocayo y algo de eso, pero por casualidad considero que por casualidad se le fue la básica dentro de las hojas o habrá sido un mensaje que me han querido dar donde estaba el tiempo de los estudios que yo había estado en Cuba y algunos cargos que había desarrollado allá como como médico, porque yo trabajé allá cuatro años como médico, ya no"
+        }
+      ],
+      "tiempo_anotacion_s": 279.68,
+      "timestamp_ultima_edicion": "2026-11-27T17:55:06+00:00"
+    },
+    "M028": {
+      "estado": "completo",
+      "motivo_no_anotable": null,
+      "notas": "",
+      "turnos": [
+        {
+          "turno_id": 1,
+          "hablante": "H1",
+          "texto": "pública, en salud pública, porque básicamente hay gente que todavía propone que el Estado no se meta, o por el contrario, sí, les vamos a dar educación, como son un beneficio, como dijo Norma Yarro, agradezcan que tienen agua. Pero sí hay una cosa importante con la salud pública, que aún así me parece un debate ausente. Te lo he escuchado ahora, pero no es una cosa que se le esfuerce a la educación pública, por ejemplo, aunque tú eres finalmente rector de una universidad pública, has sido rector de una universidad pública, pero..."
+        },
+        {
+          "turno_id": 2,
+          "hablante": "H2",
+          "texto": "Soy hijo de la universidad pública, desde primaria. Hasta mi doctorado. Soy hijo de la universidad pública. Estudié en la Escuela Fiscal Víctor Ebarúa del Barrio Obrero de Fricolífica, en la Gran Unidad Escolar 2 de Mayo, en la Universidad Nacional de Callao, en la Universidad Nacional Autónoma de México, mi maestría, y el doctorado en la Universidad Nacional Autónoma de México, público, universidad pública."
+        },
+        {
+          "turno_id": 3,
+          "hablante": "H1",
+          "texto": "Pero por ejemplo, en ese México de los 80 en el que tú viviste, pues el valor de lo público"
+        }
+      ],
+      "tiempo_anotacion_s": 166.92,
+      "timestamp_ultima_edicion": "2026-11-27T17:57:53+00:00"
+    },
+    "M029": {
+      "estado": "completo",
+      "motivo_no_anotable": null,
+      "notas": "",
+      "turnos": [
+        {
+          "turno_id": 1,
+          "hablante": "H1",
+          "texto": "el hospital que también Perú Libre le puso mucho empeño para lograr terminarlo, que había quedado abandonado."
+        },
+        {
+          "turno_id": 2,
+          "hablante": "H2",
+          "texto": "Quiere decir, doctor Vladimir Cerrón, de esta gestión de Zócimo Cárdenas, actual gobernador regional de Junín, Zócimo, su gestión ha sido, o está siendo prácticamente desastroso esta gestión, y por ello es que le motiva volver a participar ahora en estas elecciones presidenciales, doctor Vladimir."
+        },
+        {
+          "turno_id": 3,
+          "hablante": "H1",
+          "texto": "Sí, efectivamente, después de la primera gestión de Perú Libre que concluyó en 2014, la gestión de Unchupaico, la gestión de Zócimo han sido desastrosas. Y eso ocurre porque cuando una organización política no tiene un programa definido, no sabe qué hacer en el cargo. Y tanto Unchupaico y Zócimo Cárdenas tienen algo en común, han sido"
+        }
+      ],
+      "tiempo_anotacion_s": 204.23,
+      "timestamp_ultima_edicion": "2026-11-27T18:01:17+00:00"
+    },
+    "M030": {
+      "estado": "completo",
+      "motivo_no_anotable": null,
+      "notas": "",
+      "turnos": [
+        {
+          "turno_id": 1,
+          "hablante": "H1",
+          "texto": "y con mi propuesta de bajar 5 puntos de anemia por año. Y el 28 de julio de 31..."
+        },
+        {
+          "turno_id": 2,
+          "hablante": "H2",
+          "texto": "He leído todo el plan de gobierno."
+        },
+        {
+          "turno_id": 3,
+          "hablante": "H1",
+          "texto": "Sí, sí, sí. Que dejarlo a 19%. ¿Cómo? Por ejemplo, no solo el plan de gobierno, sino las cosas que yo también tengo en mente y que me informo. Hacer, por ejemplo, un control integral de la madre gestante hasta que el niño cumpla 3 años. Hacer una estrategia diferenciada del tema de la anemia. ¿Por qué? Porque tenemos realidades diferentes, regionales, subregionales, no, hay varios perus en un solo perú que lo comanda este equipo un personal de salud de primera pero también convoque a quien a lo mejor a los alcaldes a los gobernadores regionales a los sectores de medias."
+        },
+        {
+          "turno_id": 4,
+          "hablante": "H2",
+          "texto": "El problema, el problema Carlos es que todo eso ya existe."
+        },
+        {
+          "turno_id": 5,
+          "hablante": "H1",
+          "texto": "Es que no, pero porque tenemos el 4% de anemia."
+        },
+        {
+          "turno_id": 6,
+          "hablante": "H2",
+          "texto": "Esa es la pregunta. "
+        },
+        {
+          "turno_id": 7,
+          "hablante": "H1",
+          "texto": "Porque no hay voluntad política no hay liderazgo y ese punto yo iba a resumir que hablamos hace 5 minutos hay una posta médica en Yatas en Huánuco donde la anemia ¿cuánto crees que es?"
+        },
+        {
+          "turno_id": 8,
+          "hablante": "H2",
+          "texto": " No se 80% 90%"
+        },
+        {
+          "turno_id": 9,
+          "hablante": "H1",
+          "texto": "9, señores, 9. ¿Por qué? Porque está implicado ahí el personal de salud, el MIS, el alcalde, todos los padres de familia."
+        }
+      ],
+      "tiempo_anotacion_s": 560.29,
+      "timestamp_ultima_edicion": "2026-11-27T18:10:38+00:00"
+    },
+    "M031": {
+      "estado": "completo",
+      "motivo_no_anotable": null,
+      "notas": "",
+      "turnos": [
+        {
+          "turno_id": 1,
+          "hablante": "H1",
+          "texto": "se requiere una enorme cantidad de gasolina. ¿Quién se las vende? Los organismos del Estado. Ellos saben perfectamente que lo que están colocando de gasolina en la zona del Vrae excede largamente el parque automotor. No se hacen la pregunta de por qué, con la estructuración de una investigación en serio y del control de ciertos instrumentos que tenemos. Y eso supone una firme voluntad política para combatirlo. Una idea que siempre surge cuando se habla del tema del narcotráfico es saquen el ejército y métanlo. México lo hizo. Lo hizo en el año 2007. Estamos hablando de hace 19 años. Y hoy día la estructura criminal del narcotráfico en México sigue tan fuerte como entonces. Si erramos en las soluciones, vamos a tener este problema en el largo plazo. ¿Qué ha pasado en México? 500 mil mexicanos muertos en estos 19 años. 500 mil."
+        }
+      ],
+      "tiempo_anotacion_s": 95.15,
+      "timestamp_ultima_edicion": "2026-11-27T18:12:13+00:00"
+    },
+    "M032": {
+      "estado": "completo",
+      "motivo_no_anotable": null,
+      "notas": "",
+      "turnos": [
+        {
+          "turno_id": 1,
+          "hablante": "H1",
+          "texto": "repito, las que he escuchado y de la misma Karen, que normalmente no le hemos escuchado expresiones, ni ha sido candidata, por ejemplo, yo la saludo, ¿no? Y por eso decía, la saludo y lo felicito. Y ahora quizá volvamos un poquito para atrás en retrospectiva, ¿no?"
+        },
+        {
+          "turno_id": 2,
+          "hablante": "H2",
+          "texto": "Pero día le hablé a ella un poco de filosofía, de historia, ¿no? Y yo le dije, le dije, Karen, este, si sabía, ¿no? Le dije, ojo por ojo, me dijo 64."
+        },
+        {
+          "turno_id": 3,
+          "hablante": "H3",
+          "texto": "Pero hay que resaltar aquí en Línea de Fuego la importancia de que los artistas nos representen, ¿no? La sapiencia que han mostrado Manolo, la calidad actoral de Karen American. Y sí, por cierto, porque el artista está cercano, ¿no? Es lo más doméstico que tenemos en nuestro entorno. Y yo sé, verás que te admiro por lo que estás trabajando"
+        },
+        {
+          "turno_id": 4,
+          "hablante": "H1",
+          "texto": "Muachas gracias."
+        },
+        {
+          "turno_id": 5,
+          "hablante": "H3",
+          "texto": "y por la película que ustedes han hecho, pero la película Así juega Perú."
+        },
+        {
+          "turno_id": 6,
+          "hablante": "H1",
+          "texto": "Así no juega Perú."
+        },
+        {
+          "turno_id": 7,
+          "hablante": "H3",
+          "texto": "Asi no juega Peru.Se va a estrenar el 22 de enero. El 22 de enero."
+        },
+        {
+          "turno_id": 8,
+          "hablante": "H1",
+          "texto": "El 19 es el avant premier, el 14 va"
+        }
+      ],
+      "tiempo_anotacion_s": 468.86,
+      "timestamp_ultima_edicion": "2026-11-27T18:20:02+00:00"
+    }
+  }
+}

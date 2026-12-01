@@ -62,6 +62,14 @@ def construir_markdown_informe(df: pd.DataFrame, resumen: dict[str, Any]) -> str
     corr = resumen["correlacion_confianza"]
     dim = resumen["dimensionamiento_muestra_final"]
 
+    es_consolidado = isinstance(traz.get("manifests"), list) and len(traz.get("manifests", [])) > 1
+    titulo_informe = (
+        "# Informe de Validacion — Etapa 1 (Global Consolidado): ASR y Diarizacion Textual"
+        if es_consolidado
+        else "# Informe de Validacion — Etapa 1 (Piloto): ASR y Diarizacion Textual"
+    )
+    etiqueta_cobertura = "Cobertura consolidada" if es_consolidado else "Cobertura del piloto"
+
     parcial_nota = (
         "> **AVISO:** Corrida marcada como parcial (`parcial = true`); existen clips pendientes.\n\n"
         if resumen.get("parcial")
@@ -69,7 +77,7 @@ def construir_markdown_informe(df: pd.DataFrame, resumen: dict[str, Any]) -> str
     )
 
     lineas: list[str] = [
-        "# Informe de Validacion — Etapa 1 (Piloto): ASR y Diarizacion Textual",
+        titulo_informe,
         "",
         parcial_nota.rstrip(),
         "## 1. Ficha tecnica y trazabilidad",
@@ -82,69 +90,106 @@ def construir_markdown_informe(df: pd.DataFrame, resumen: dict[str, Any]) -> str
         f"| `sha256_anotacion` | `{traz.get('sha256_anotacion', 'N/D')}` |",
         f"| Version de guia | `{traz.get('version_guia', 'N/D')}` |",
         f"| Fuentes `CodeCursos` intactas | `{'Si' if traz.get('fuentes_validadas_ok') else 'NO (obsoleto)'}` |",
-        f"| Cobertura del piloto | {cob.get('n_completos', 0)} completos, {cob.get('n_no_anotables', 0)} no anotables (de {cob.get('n_total_manifest', 0)}) |",
+        f"| {etiqueta_cobertura} | {cob.get('n_completos', 0)} completos, {cob.get('n_no_anotables', 0)} no anotables (de {cob.get('n_total_manifest', 0)}) |",
         f"| Clips evaluables por estrato | Estrato B = {cob.get('n_estrato_b_eval', 0)}, Estrato A = {cob.get('n_estrato_a_eval', 0)} |",
         f"| Tiempo medio / total de anotacion | {_fmt_num(cob.get('tiempo_medio_clip_s'), 1)} s/clip ({_fmt_num(cob.get('tiempo_total_h'), 2)} h totales) |",
         f"| Bootstrap | B = {traz.get('n_bootstrap', 10000)} replicas (semilla `{traz.get('semilla_bootstrap', 'N/D')}`) |",
         "",
-        "---",
-        "",
-        "## 2. Resultados primarios (global y por estrato)",
-        "",
-        "Todas las metricas se reportan como estimacion puntual agregada con **IC 95 % por bootstrap** remuestreando clips.",
-        "",
-        "| Metrica (vista `segment` = `general.py`) | Global | Estrato B (aleatorio) | Estrato A (anclado) |",
-        "|:-----------------------------------------|:-------|:----------------------|:--------------------|",
-        f"| **WER** | {_fmt_ic_pct(mg.get('WER'))} | {_fmt_ic_pct(est_b.get('WER'))} | {_fmt_ic_pct(est_a.get('WER'))} |",
-        f"| **WDER** | {_fmt_ic_pct(mg.get('WDER_seg'))} | {_fmt_ic_pct(est_b.get('WDER_seg'))} | {_fmt_ic_pct(est_a.get('WDER_seg'))} |",
-        f"| **cpWER** | {_fmt_ic_pct(mg.get('cpWER_seg'))} | {_fmt_ic_pct(est_b.get('cpWER_seg'))} | {_fmt_ic_pct(est_a.get('cpWER_seg'))} |",
-        f"| **Brecha diarizacion (`cpWER - WER`)** | {_fmt_ic_pct(mg.get('delta_diar_seg'))} | {_fmt_ic_pct(est_b.get('delta_diar_seg'))} | {_fmt_ic_pct(est_a.get('delta_diar_seg'))} |",
-        "",
-        "### Distribucion del error en numero de hablantes (`ΔH = H_hip - H_ref`)",
-        "",
-        "| Indicador | Valor |",
-        "|:----------|:------|",
-        f"| Sesgo medio (`ΔH`) | {_fmt_num(hab.get('delta_medio'), 3)} hablantes/clip |",
-        f"| Mediana (`ΔH`) | {_fmt_num(hab.get('delta_mediana'), 1)} |",
-        f"| Clips exactos (`ΔH == 0`) | {_fmt_pct(hab.get('pct_exacto'))} |",
-        f"| Clips sobresegmentados (`ΔH > 0`) | {_fmt_pct(hab.get('pct_sobresegmentado'))} |",
-        f"| Clips subsegmentados (`ΔH < 0`) | {_fmt_pct(hab.get('pct_subsegmentado'))} |",
-        "",
-        "---",
-        "",
-        "## 3. Resultados secundarios y auditoria del flujo",
-        "",
-        "| Indicador | Estimacion global [IC 95 %] |",
-        "|:----------|:----------------------------|",
-        f"| **CER** | {_fmt_ic_pct(mg.get('CER'))} |",
-        f"| **Error en cifras, siglas y nombres propios** | {_fmt_ic_pct(mg.get('tasa_err_entidades'))} |",
-        f"| **Fragmentacion interna `< 10` palabras** | {_fmt_ic_pct(mg.get('tasa_frag_lt10'))} |",
-        "",
-        "### Auditoria del puente Paso 2 -> Paso 3 (`segment` vs. `word`)",
-        "",
-        "Compara la agrupacion actual de `general.py` (`segment['speaker']`) frente a la salida fina de palabras de WhisperX (`words[].speaker`).",
-        "",
-        "| Metrica | Vista `segment` (`general.py`) | Vista `word` (`words[].speaker`) |",
-        "|:--------|:-------------------------------|:---------------------------------|",
-        f"| **WDER** | {_fmt_ic_pct(mg.get('WDER_seg'))} | {_fmt_ic_pct(mg.get('WDER_word'))} |",
-        f"| **cpWER** | {_fmt_ic_pct(mg.get('cpWER_seg'))} | {_fmt_ic_pct(mg.get('cpWER_word'))} |",
-        "",
-        "### Correlacion de confianza de WhisperX vs. WER (Spearman)",
-        "",
-        "| Variable de confianza | rho de Spearman | p-valor |",
-        "|:----------------------|:----------------|:--------|",
-        f"| `score_medio` (palabras) | {_fmt_num(corr.get('spearman_score_vs_WER', {}).get('rho'), 4)} | {_fmt_num(corr.get('spearman_score_vs_WER', {}).get('p_value'), 5)} |",
-        f"| `avg_logprob_medio` (segmentos) | {_fmt_num(corr.get('spearman_logprob_vs_WER', {}).get('rho'), 4)} | {_fmt_num(corr.get('spearman_logprob_vs_WER', {}).get('p_value'), 5)} |",
-        "",
-        "---",
-        "",
-        "## 4. Desagregacion exploratoria por candidato",
-        "",
-        "> **Nota metodologica:** Con $n \\le 3$ clips por candidato en el piloto, estos valores son estrictamente **exploratorios** y no permiten inferir diferencias significativas entre candidatos.",
-        "",
-        "| Candidato | n eval | WER | WDER (`segment`) | cpWER (`segment`) | `ΔH` medio |",
-        "|:----------|:------:|:----|:-----------------|:------------------|:-----------|",
     ]
+
+    if es_consolidado:
+        lineas.extend(
+            [
+                "### Lotes consolidados",
+                "",
+                "| Fase | n clips | Manifest | `sha256_manifest` | Anotacion | `sha256_anotacion` |",
+                "|:-----|:-------:|:---------|:------------------|:----------|:-------------------|",
+            ]
+        )
+        manifests_traz = traz.get("manifests", [])
+        anots_traz = traz.get("archivos_anotacion", [])
+        for idx, m_info in enumerate(manifests_traz):
+            a_info = anots_traz[idx] if idx < len(anots_traz) else {}
+            lineas.append(
+                f"| `{m_info.get('fase', 'N/D')}` | {m_info.get('n_clips', 0)} | "
+                f"`{m_info.get('archivo', 'N/D')}` | `{m_info.get('sha256_manifest', 'N/D')}` | "
+                f"`{a_info.get('archivo', 'N/D')}` | `{a_info.get('sha256_anotacion', 'N/D')}` |"
+            )
+        lineas.append("")
+
+    max_n_cand = max(
+        (info.get("n_eval", 0) for info in resumen["por_candidato_exploratorio"].values()),
+        default=0,
+    )
+    nota_candidato = (
+        f"> **Nota metodologica:** Con $n \\le {max_n_cand}$ clips por candidato en la muestra consolidada, "
+        "estos valores siguen siendo **exploratorios** y deben interpretarse con cautela al comparar candidatos."
+        if es_consolidado
+        else "> **Nota metodologica:** Con $n \\le 3$ clips por candidato en el piloto, "
+        "estos valores son estrictamente **exploratorios** y no permiten inferir diferencias significativas entre candidatos."
+    )
+
+    lineas.extend(
+        [
+            "---",
+            "",
+            "## 2. Resultados primarios (global y por estrato)",
+            "",
+            "Todas las metricas se reportan como estimacion puntual agregada con **IC 95 % por bootstrap** remuestreando clips.",
+            "",
+            "| Metrica (vista `segment` = `general.py`) | Global | Estrato B (aleatorio) | Estrato A (anclado) |",
+            "|:-----------------------------------------|:-------|:----------------------|:--------------------|",
+            f"| **WER** | {_fmt_ic_pct(mg.get('WER'))} | {_fmt_ic_pct(est_b.get('WER'))} | {_fmt_ic_pct(est_a.get('WER'))} |",
+            f"| **WDER** | {_fmt_ic_pct(mg.get('WDER_seg'))} | {_fmt_ic_pct(est_b.get('WDER_seg'))} | {_fmt_ic_pct(est_a.get('WDER_seg'))} |",
+            f"| **cpWER** | {_fmt_ic_pct(mg.get('cpWER_seg'))} | {_fmt_ic_pct(est_b.get('cpWER_seg'))} | {_fmt_ic_pct(est_a.get('cpWER_seg'))} |",
+            f"| **Brecha diarizacion (`cpWER - WER`)** | {_fmt_ic_pct(mg.get('delta_diar_seg'))} | {_fmt_ic_pct(est_b.get('delta_diar_seg'))} | {_fmt_ic_pct(est_a.get('delta_diar_seg'))} |",
+            "",
+            "### Distribucion del error en numero de hablantes (`ΔH = H_hip - H_ref`)",
+            "",
+            "| Indicador | Valor |",
+            "|:----------|:------|",
+            f"| Sesgo medio (`ΔH`) | {_fmt_num(hab.get('delta_medio'), 3)} hablantes/clip |",
+            f"| Mediana (`ΔH`) | {_fmt_num(hab.get('delta_mediana'), 1)} |",
+            f"| Clips exactos (`ΔH == 0`) | {_fmt_pct(hab.get('pct_exacto'))} |",
+            f"| Clips sobresegmentados (`ΔH > 0`) | {_fmt_pct(hab.get('pct_sobresegmentado'))} |",
+            f"| Clips subsegmentados (`ΔH < 0`) | {_fmt_pct(hab.get('pct_subsegmentado'))} |",
+            "",
+            "---",
+            "",
+            "## 3. Resultados secundarios y auditoria del flujo",
+            "",
+            "| Indicador | Estimacion global [IC 95 %] |",
+            "|:----------|:----------------------------|",
+            f"| **CER** | {_fmt_ic_pct(mg.get('CER'))} |",
+            f"| **Error en cifras, siglas y nombres propios** | {_fmt_ic_pct(mg.get('tasa_err_entidades'))} |",
+            f"| **Fragmentacion interna `< 10` palabras** | {_fmt_ic_pct(mg.get('tasa_frag_lt10'))} |",
+            "",
+            "### Auditoria del puente Paso 2 -> Paso 3 (`segment` vs. `word`)",
+            "",
+            "Compara la agrupacion actual de `general.py` (`segment['speaker']`) frente a la salida fina de palabras de WhisperX (`words[].speaker`).",
+            "",
+            "| Metrica | Vista `segment` (`general.py`) | Vista `word` (`words[].speaker`) |",
+            "|:--------|:-------------------------------|:---------------------------------|",
+            f"| **WDER** | {_fmt_ic_pct(mg.get('WDER_seg'))} | {_fmt_ic_pct(mg.get('WDER_word'))} |",
+            f"| **cpWER** | {_fmt_ic_pct(mg.get('cpWER_seg'))} | {_fmt_ic_pct(mg.get('cpWER_word'))} |",
+            "",
+            "### Correlacion de confianza de WhisperX vs. WER (Spearman)",
+            "",
+            "| Variable de confianza | rho de Spearman | p-valor |",
+            "|:----------------------|:----------------|:--------|",
+            f"| `score_medio` (palabras) | {_fmt_num(corr.get('spearman_score_vs_WER', {}).get('rho'), 4)} | {_fmt_num(corr.get('spearman_score_vs_WER', {}).get('p_value'), 5)} |",
+            f"| `avg_logprob_medio` (segmentos) | {_fmt_num(corr.get('spearman_logprob_vs_WER', {}).get('rho'), 4)} | {_fmt_num(corr.get('spearman_logprob_vs_WER', {}).get('p_value'), 5)} |",
+            "",
+            "---",
+            "",
+            "## 4. Desagregacion exploratoria por candidato",
+            "",
+            nota_candidato,
+            "",
+            "| Candidato | n eval | WER | WDER (`segment`) | cpWER (`segment`) | `ΔH` medio |",
+            "|:----------|:------:|:----|:-----------------|:------------------|:-----------|",
+        ]
+    )
 
     for slug, info in sorted(resumen["por_candidato_exploratorio"].items()):
         lineas.append(
@@ -198,26 +243,48 @@ def construir_markdown_informe(df: pd.DataFrame, resumen: dict[str, Any]) -> str
     else:
         lineas.append("No hay clips evaluables para listar.")
 
+    encabezado_sec6 = (
+        "## 6. Dimensionamiento de la muestra final y cierre de etapa"
+        if es_consolidado
+        else "## 6. Dimensionamiento de la muestra final y cierre del piloto"
+    )
+    etiqueta_n_b = "Clips Estrato B evaluados" if es_consolidado else "Clips Estrato B en el piloto"
+    cierre_subtitulo = (
+        "### Registro de cierre consolidado (completar tras revision)"
+        if es_consolidado
+        else "### Registro de cierre del piloto (completar tras revision)"
+    )
+    cierre_vinetas = (
+        [
+            "- **Incidencias detectadas en la guia o la app:** *(completar)*",
+            "- **Decision de cierre (evaluar si la muestra consolidada cubre el objetivo o si se activa la reserva Seguro +32):** *(completar)*",
+        ]
+        if es_consolidado
+        else [
+            "- **Incidencias detectadas en la guia o la app:** *(completar)*",
+            "- **Decision de integracion:** *(documentar si los 24 clips se suman a la muestra final o se excluyen por cambio en la guia)*",
+        ]
+    )
+
     lineas.extend(
         [
             "",
             "---",
             "",
-            "## 6. Dimensionamiento de la muestra final y cierre del piloto",
+            encabezado_sec6,
             "",
             "| Parametro | Valor |",
             "|:----------|:------|",
             f"| Margen objetivo $E$ | +-{(dim.get('margen_objetivo_E') or 0.03) * 100:.1f} pp |",
-            f"| Clips Estrato B en el piloto | {dim.get('n_B_piloto', 0)} |",
+            f"| {etiqueta_n_b} | {dim.get('n_B_piloto', 0)} |",
             f"| Desviacion estandar $s_B$ (WER por clip en B) | {_fmt_num(dim.get('s_B_WER_clip'), 4)} |",
             f"| Limite superior al 80 % ($s_{{\\text{{UCL}}}}$) | {_fmt_num(dim.get('s_UCL_80'), 4)} |",
             f"| **Tamano final recomendado ($n_B$)** | **{dim.get('n_B_recomendado', 'N/D')}** |",
             f"| Horas adicionales estimadas de anotacion | {_fmt_num(dim.get('horas_anotacion_estimadas_adicionales'), 2)} h |",
             "",
-            "### Registro de cierre del piloto (completar tras revision)",
+            cierre_subtitulo,
             "",
-            "- **Incidencias detectadas en la guia o la app:** *(completar)*",
-            "- **Decision de integracion:** *(documentar si los 24 clips se suman a la muestra final o se excluyen por cambio en la guia)*",
+            *cierre_vinetas,
             "",
         ]
     )
