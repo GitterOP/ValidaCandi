@@ -1,0 +1,819 @@
+{
+  "manifest_version": "1.0-piloto",
+  "rubrica_version": "1.0",
+  "created_at_utc": "2026-12-01T20:06:39Z",
+  "seed": 2026,
+  "dpi": 130,
+  "source_dir": "/home/jd/Escritorio/CodeCursos",
+  "resumen_muestra": {
+    "total_paginas": 24,
+    "bloque_b": 16,
+    "bloque_a": 8,
+    "bloque_c": 24,
+    "por_candidato": {
+      "1_keiko": {
+        "total_paginas_pdf": 138,
+        "bloque_b": 2,
+        "bloque_a": 1,
+        "bloque_c": 3
+      },
+      "2_rla": {
+        "total_paginas_pdf": 25,
+        "bloque_b": 2,
+        "bloque_a": 1,
+        "bloque_c": 1
+      },
+      "3_carlosal": {
+        "total_paginas_pdf": 53,
+        "bloque_b": 2,
+        "bloque_a": 1,
+        "bloque_c": 3
+      },
+      "4_chau": {
+        "total_paginas_pdf": 215,
+        "bloque_b": 2,
+        "bloque_a": 1,
+        "bloque_c": 4
+      },
+      "5_jorgeni": {
+        "total_paginas_pdf": 102,
+        "bloque_b": 2,
+        "bloque_a": 1,
+        "bloque_c": 4
+      },
+      "6_robertosa": {
+        "total_paginas_pdf": 74,
+        "bloque_b": 2,
+        "bloque_a": 1,
+        "bloque_c": 3
+      },
+      "7_cesara": {
+        "total_paginas_pdf": 79,
+        "bloque_b": 2,
+        "bloque_a": 1,
+        "bloque_c": 4
+      },
+      "8_cerron": {
+        "total_paginas_pdf": 66,
+        "bloque_b": 2,
+        "bloque_a": 1,
+        "bloque_c": 2
+      }
+    }
+  },
+  "insumos_sha256": {
+    "Planes/1_keiko.pdf": "13b4b503ddcab985471efa1ca02ee482c4c88ceb11412bbcc725e2947bbbad56",
+    "Resultados/Estructura/1_keiko.json": "8de97e64b927bd85ee4f5f4274557e95342ee640158001e8ba1104f2511b892a",
+    "Planes/2_rla.pdf": "dbf6e862cd6203c348ad3ebe34002f008e72c20174ea1b7cfc2b5ea4d8f48f51",
+    "Resultados/Estructura/2_rla.json": "dfff1e9fec439f5ca5f131f0bc55130de1a1c461351fc25b824379f723f226ee",
+    "Planes/3_carlosal.pdf": "8578ab293d4fab0d9cb981f85e91acbee1a93dd9c41c8e1961107a60043cd1e3",
+    "Resultados/Estructura/3_carlosal.json": "ced3e27c080a7281c89dc91e5122876ed41bceb4c972277d31f0f74b3f4e8db9",
+    "Planes/4_chau.pdf": "dc310417af000f8d46b12aae17c6a67503ea149b26182d1360e36e660c0551db",
+    "Resultados/Estructura/4_chau.json": "694c63f6c521994a49c2f14166877826341ff12d03ddef87f1b436027e3458b0",
+    "Planes/5_jorgeni.pdf": "8c88dd4b7fecffc662132836a97b46609d5645cf9c4b47d6453244e5a6cc2aaf",
+    "Resultados/Estructura/5_jorgeni.json": "5501f539c0cf2a7d17047ea6e9404f2838860f072ed9a7815b8ce87553717177",
+    "Planes/6_robertosa.pdf": "11631094168ea245f9858164b5afcbd2d26cba2219a6ac30bf1ae4f561cc9b52",
+    "Resultados/Estructura/6_robertosa.json": "99f0e2dc6419febd30921eadc95d8c348491a8330d259f4d1b922242505f1303",
+    "Planes/7_cesara.pdf": "ed2b9d7367e5b1975fba1694e51c15c5d25ac4492ecac098f06d1100af5b7232",
+    "Resultados/Estructura/7_cesara.json": "f267fa9bc057cce6def9b71fb90a2b33710005981667c59e6289947291a7ec6d",
+    "Planes/8_cerron.pdf": "1a599a9a3cbc79441ade90b214da62f00f9fef27e0a2a4feebd21a358db2c50b",
+    "Resultados/Estructura/8_cerron.json": "9d59a3893de454535472c551f600c3db9d6ffc168daadc66b5646f6f1acbe887"
+  },
+  "paginas": [
+    {
+      "page_uid": "PAG_01",
+      "candidato": "2_rla",
+      "pdf_relpath": "Planes/2_rla.pdf",
+      "json_relpath": "Resultados/Estructura/2_rla.json",
+      "page": 17,
+      "total_pages_pdf": 25,
+      "estrato": "B",
+      "criterio_seleccion": "aleatorio_simple_uniforme",
+      "num_chunks_directos": 1
+    },
+    {
+      "page_uid": "PAG_02",
+      "candidato": "8_cerron",
+      "pdf_relpath": "Planes/8_cerron.pdf",
+      "json_relpath": "Resultados/Estructura/8_cerron.json",
+      "page": 37,
+      "total_pages_pdf": 66,
+      "estrato": "B",
+      "criterio_seleccion": "aleatorio_simple_uniforme",
+      "num_chunks_directos": 1
+    },
+    {
+      "page_uid": "PAG_03",
+      "candidato": "3_carlosal",
+      "pdf_relpath": "Planes/3_carlosal.pdf",
+      "json_relpath": "Resultados/Estructura/3_carlosal.json",
+      "page": 39,
+      "total_pages_pdf": 53,
+      "estrato": "B",
+      "criterio_seleccion": "aleatorio_simple_uniforme",
+      "num_chunks_directos": 1
+    },
+    {
+      "page_uid": "PAG_04",
+      "candidato": "7_cesara",
+      "pdf_relpath": "Planes/7_cesara.pdf",
+      "json_relpath": "Resultados/Estructura/7_cesara.json",
+      "page": 79,
+      "total_pages_pdf": 79,
+      "estrato": "B",
+      "criterio_seleccion": "aleatorio_simple_uniforme",
+      "num_chunks_directos": 2
+    },
+    {
+      "page_uid": "PAG_05",
+      "candidato": "1_keiko",
+      "pdf_relpath": "Planes/1_keiko.pdf",
+      "json_relpath": "Resultados/Estructura/1_keiko.json",
+      "page": 95,
+      "total_pages_pdf": 138,
+      "estrato": "A",
+      "criterio_seleccion": "pagina_con_tabla_markdown",
+      "num_chunks_directos": 5
+    },
+    {
+      "page_uid": "PAG_06",
+      "candidato": "7_cesara",
+      "pdf_relpath": "Planes/7_cesara.pdf",
+      "json_relpath": "Resultados/Estructura/7_cesara.json",
+      "page": 22,
+      "total_pages_pdf": 79,
+      "estrato": "A",
+      "criterio_seleccion": "pagina_ausente_en_location",
+      "num_chunks_directos": 0
+    },
+    {
+      "page_uid": "PAG_07",
+      "candidato": "2_rla",
+      "pdf_relpath": "Planes/2_rla.pdf",
+      "json_relpath": "Resultados/Estructura/2_rla.json",
+      "page": 21,
+      "total_pages_pdf": 25,
+      "estrato": "B",
+      "criterio_seleccion": "aleatorio_simple_uniforme",
+      "num_chunks_directos": 2
+    },
+    {
+      "page_uid": "PAG_08",
+      "candidato": "4_chau",
+      "pdf_relpath": "Planes/4_chau.pdf",
+      "json_relpath": "Resultados/Estructura/4_chau.json",
+      "page": 108,
+      "total_pages_pdf": 215,
+      "estrato": "B",
+      "criterio_seleccion": "aleatorio_simple_uniforme",
+      "num_chunks_directos": 6
+    },
+    {
+      "page_uid": "PAG_09",
+      "candidato": "5_jorgeni",
+      "pdf_relpath": "Planes/5_jorgeni.pdf",
+      "json_relpath": "Resultados/Estructura/5_jorgeni.json",
+      "page": 74,
+      "total_pages_pdf": 102,
+      "estrato": "B",
+      "criterio_seleccion": "aleatorio_simple_uniforme",
+      "num_chunks_directos": 2
+    },
+    {
+      "page_uid": "PAG_10",
+      "candidato": "1_keiko",
+      "pdf_relpath": "Planes/1_keiko.pdf",
+      "json_relpath": "Resultados/Estructura/1_keiko.json",
+      "page": 82,
+      "total_pages_pdf": 138,
+      "estrato": "B",
+      "criterio_seleccion": "aleatorio_simple_uniforme",
+      "num_chunks_directos": 1
+    },
+    {
+      "page_uid": "PAG_11",
+      "candidato": "6_robertosa",
+      "pdf_relpath": "Planes/6_robertosa.pdf",
+      "json_relpath": "Resultados/Estructura/6_robertosa.json",
+      "page": 63,
+      "total_pages_pdf": 74,
+      "estrato": "B",
+      "criterio_seleccion": "aleatorio_simple_uniforme",
+      "num_chunks_directos": 1
+    },
+    {
+      "page_uid": "PAG_12",
+      "candidato": "7_cesara",
+      "pdf_relpath": "Planes/7_cesara.pdf",
+      "json_relpath": "Resultados/Estructura/7_cesara.json",
+      "page": 1,
+      "total_pages_pdf": 79,
+      "estrato": "B",
+      "criterio_seleccion": "aleatorio_simple_uniforme",
+      "num_chunks_directos": 2
+    },
+    {
+      "page_uid": "PAG_13",
+      "candidato": "6_robertosa",
+      "pdf_relpath": "Planes/6_robertosa.pdf",
+      "json_relpath": "Resultados/Estructura/6_robertosa.json",
+      "page": 31,
+      "total_pages_pdf": 74,
+      "estrato": "A",
+      "criterio_seleccion": "frontera_lote_15_sin_seccion",
+      "num_chunks_directos": 6
+    },
+    {
+      "page_uid": "PAG_14",
+      "candidato": "2_rla",
+      "pdf_relpath": "Planes/2_rla.pdf",
+      "json_relpath": "Resultados/Estructura/2_rla.json",
+      "page": 6,
+      "total_pages_pdf": 25,
+      "estrato": "A",
+      "criterio_seleccion": "pagina_con_tabla_markdown",
+      "num_chunks_directos": 1
+    },
+    {
+      "page_uid": "PAG_15",
+      "candidato": "8_cerron",
+      "pdf_relpath": "Planes/8_cerron.pdf",
+      "json_relpath": "Resultados/Estructura/8_cerron.json",
+      "page": 12,
+      "total_pages_pdf": 66,
+      "estrato": "A",
+      "criterio_seleccion": "pagina_ausente_en_location",
+      "num_chunks_directos": 0
+    },
+    {
+      "page_uid": "PAG_16",
+      "candidato": "4_chau",
+      "pdf_relpath": "Planes/4_chau.pdf",
+      "json_relpath": "Resultados/Estructura/4_chau.json",
+      "page": 211,
+      "total_pages_pdf": 215,
+      "estrato": "A",
+      "criterio_seleccion": "frontera_lote_15_sin_seccion",
+      "num_chunks_directos": 1
+    },
+    {
+      "page_uid": "PAG_17",
+      "candidato": "3_carlosal",
+      "pdf_relpath": "Planes/3_carlosal.pdf",
+      "json_relpath": "Resultados/Estructura/3_carlosal.json",
+      "page": 28,
+      "total_pages_pdf": 53,
+      "estrato": "A",
+      "criterio_seleccion": "pagina_con_tabla_markdown",
+      "num_chunks_directos": 1
+    },
+    {
+      "page_uid": "PAG_18",
+      "candidato": "5_jorgeni",
+      "pdf_relpath": "Planes/5_jorgeni.pdf",
+      "json_relpath": "Resultados/Estructura/5_jorgeni.json",
+      "page": 71,
+      "total_pages_pdf": 102,
+      "estrato": "B",
+      "criterio_seleccion": "aleatorio_simple_uniforme",
+      "num_chunks_directos": 5
+    },
+    {
+      "page_uid": "PAG_19",
+      "candidato": "3_carlosal",
+      "pdf_relpath": "Planes/3_carlosal.pdf",
+      "json_relpath": "Resultados/Estructura/3_carlosal.json",
+      "page": 15,
+      "total_pages_pdf": 53,
+      "estrato": "B",
+      "criterio_seleccion": "aleatorio_simple_uniforme",
+      "num_chunks_directos": 2
+    },
+    {
+      "page_uid": "PAG_20",
+      "candidato": "4_chau",
+      "pdf_relpath": "Planes/4_chau.pdf",
+      "json_relpath": "Resultados/Estructura/4_chau.json",
+      "page": 143,
+      "total_pages_pdf": 215,
+      "estrato": "B",
+      "criterio_seleccion": "aleatorio_simple_uniforme",
+      "num_chunks_directos": 1
+    },
+    {
+      "page_uid": "PAG_21",
+      "candidato": "6_robertosa",
+      "pdf_relpath": "Planes/6_robertosa.pdf",
+      "json_relpath": "Resultados/Estructura/6_robertosa.json",
+      "page": 57,
+      "total_pages_pdf": 74,
+      "estrato": "B",
+      "criterio_seleccion": "aleatorio_simple_uniforme",
+      "num_chunks_directos": 1
+    },
+    {
+      "page_uid": "PAG_22",
+      "candidato": "8_cerron",
+      "pdf_relpath": "Planes/8_cerron.pdf",
+      "json_relpath": "Resultados/Estructura/8_cerron.json",
+      "page": 15,
+      "total_pages_pdf": 66,
+      "estrato": "B",
+      "criterio_seleccion": "aleatorio_simple_uniforme",
+      "num_chunks_directos": 1
+    },
+    {
+      "page_uid": "PAG_23",
+      "candidato": "1_keiko",
+      "pdf_relpath": "Planes/1_keiko.pdf",
+      "json_relpath": "Resultados/Estructura/1_keiko.json",
+      "page": 31,
+      "total_pages_pdf": 138,
+      "estrato": "B",
+      "criterio_seleccion": "aleatorio_simple_uniforme",
+      "num_chunks_directos": 3
+    },
+    {
+      "page_uid": "PAG_24",
+      "candidato": "5_jorgeni",
+      "pdf_relpath": "Planes/5_jorgeni.pdf",
+      "json_relpath": "Resultados/Estructura/5_jorgeni.json",
+      "page": 98,
+      "total_pages_pdf": 102,
+      "estrato": "A",
+      "criterio_seleccion": "pagina_con_tabla_markdown",
+      "num_chunks_directos": 2
+    }
+  ],
+  "bloque_c": [
+    {
+      "item_uid": "OMIT_01",
+      "candidato": "1_keiko",
+      "temp_chunk_id": "PRE_LLM_0000",
+      "page": 1,
+      "section": "Sin Sección",
+      "column": "Cuerpo General",
+      "word_count": 1,
+      "raw_text": "<unknown>",
+      "prev_chunk": null,
+      "next_chunk": {
+        "temp_chunk_id": "PRE_LLM_0001",
+        "page": 2,
+        "snippet": "La historia reciente del Perú nos brinda lecciones  que  debemos  repasar  con responsabilidad para no repetir los errores del pasado y, al mismo tiempo, rescatar los aciertos  que  nos  permitieron  avanzar  como  nación.  Hoy,  en  medio ..."
+      }
+    },
+    {
+      "item_uid": "OMIT_02",
+      "candidato": "1_keiko",
+      "temp_chunk_id": "PRE_LLM_0299",
+      "page": 75,
+      "section": "Déficit en servicios básicos y gestión ambiental",
+      "column": "Cuerpo General",
+      "word_count": 4,
+      "raw_text": "de https://app.powerbi.com/view?r=eyJrIjoiY2I4Y2YwNmEtM2U0Zi00NTM2LTllZWEtNjFlN Dc5MWVkMDQwIiwidCI6IjBlMmFiZjRlLWExZjUtNDFlZi1iOWE0LWM5YWE2ZGQ1NTE4M CJ9&pageName=55c508f90ed25db0b4cb",
+      "prev_chunk": {
+        "temp_chunk_id": "PRE_LLM_0298",
+        "page": 75,
+        "snippet": "interactivo]."
+      },
+      "next_chunk": {
+        "temp_chunk_id": "PRE_LLM_0300",
+        "page": 75,
+        "snippet": "En agua y saneamiento, pese a avances, todavía quedan un 3.3 millones de peruanos que  no  cuentan  con  una  red  pública  de  agua  potable  y  6.4  millones  que  no  tienen conexiones  de  alcantarillado  (SUNASS,  2023).  Por  otro  la..."
+      }
+    },
+    {
+      "item_uid": "OMIT_03",
+      "candidato": "1_keiko",
+      "temp_chunk_id": "PRE_LLM_0342",
+      "page": 88,
+      "section": "Alarmante déficit de infraestructura y servicios básicos en colegios públicos del Perú",
+      "column": "Cuerpo General",
+      "word_count": 1,
+      "raw_text": "mbito-ubigeo",
+      "prev_chunk": {
+        "temp_chunk_id": "PRE_LLM_0341",
+        "page": 88,
+        "snippet": "https://escale.minedu.gob.pe/magnitudesportlet/reporte/cuadro?anio=37&cuadro=671&forma=U&dpto=&dre=&tipo_ambito=a"
+      },
+      "next_chunk": {
+        "temp_chunk_id": "PRE_LLM_0343",
+        "page": 88,
+        "snippet": "Por otro lado, ante la falta de preocupación por la educación, es oportuno mencionar la amplia brecha existente en infraestructura educativa, que hasta finales de 2024 ascendía a S/ 158 832 millones y el 16.2 % de los colegios públicos pres..."
+      }
+    },
+    {
+      "item_uid": "OMIT_04",
+      "candidato": "2_rla",
+      "temp_chunk_id": "PRE_LLM_0000",
+      "page": 1,
+      "section": "PLAN DE GOBIERNO 2026-2031",
+      "column": "Cuerpo General",
+      "word_count": 1,
+      "raw_text": "<unknown>",
+      "prev_chunk": null,
+      "next_chunk": {
+        "temp_chunk_id": "PRE_LLM_0001",
+        "page": 2,
+        "snippet": "El  Partido  se  define  como  una  organización  política  humanista  y  cristiana,  que persigue el desarrollo integral  de  la  persona y  la  familia,  sobre  la  base  del  bien común del  pueblo  peruano,  de  acuerdo  con  los  princ..."
+      }
+    },
+    {
+      "item_uid": "OMIT_05",
+      "candidato": "3_carlosal",
+      "temp_chunk_id": "PRE_LLM_0013",
+      "page": 6,
+      "section": "1. Ideario País para todos : principios, objetivos y valores",
+      "column": "Cuerpo General",
+      "word_count": 5,
+      "raw_text": "Equipo de Plan de Gobierno",
+      "prev_chunk": {
+        "temp_chunk_id": "PRE_LLM_0012",
+        "page": 5,
+        "snippet": "Carlos Álvarez , candidato presidencial"
+      },
+      "next_chunk": {
+        "temp_chunk_id": "PRE_LLM_0014",
+        "page": 7,
+        "snippet": "Nuestro ideario resume los principios rectores del plan y los valores que guían la acción ordenada y fi rma del nuevo gobierno, cuyo impacto será de buena economía, seguridad con resultados y desarrollo de todos los peruanos."
+      }
+    },
+    {
+      "item_uid": "OMIT_06",
+      "candidato": "3_carlosal",
+      "temp_chunk_id": "PRE_LLM_0045",
+      "page": 15,
+      "section": "3. Principales propuestas de gobierno",
+      "column": "Cuerpo General",
+      "word_count": 5,
+      "raw_text": "Equipo de Plan de Gobierno",
+      "prev_chunk": {
+        "temp_chunk_id": "PRE_LLM_0044",
+        "page": 15,
+        "snippet": "13"
+      },
+      "next_chunk": {
+        "temp_chunk_id": "PRE_LLM_0046",
+        "page": 16,
+        "snippet": "El equipo de Plan de Gobierno liderado por el candidato presidencial ha elaborado un plan de trabajo para enfrentar exitosamente el quinquenio 2026-2031. Dando cabal cumplimiento a la obligación de ley de la autoridad electoral, presentamos..."
+      }
+    },
+    {
+      "item_uid": "OMIT_07",
+      "candidato": "3_carlosal",
+      "temp_chunk_id": "PRE_LLM_0113",
+      "page": 53,
+      "section": "· Reforma de la salud de la nación",
+      "column": "Cuerpo General",
+      "word_count": 5,
+      "raw_text": "Equipo de Plan de Gobierno",
+      "prev_chunk": {
+        "temp_chunk_id": "PRE_LLM_0112",
+        "page": 52,
+        "snippet": "Para nosotros, el plan de gobierno es un punto de partida, a partir del cual nutrir permanentemente y en dialogo y escucha con cada ciudadano, pueblo por pueblo."
+      },
+      "next_chunk": {
+        "temp_chunk_id": "PRE_LLM_0114",
+        "page": 53,
+        "snippet": "© PLAN DE GOBIERNO 2026 -2031, Versión para el Jurado Nacional de Elecciones, diciembre 2025"
+      }
+    },
+    {
+      "item_uid": "OMIT_08",
+      "candidato": "4_chau",
+      "temp_chunk_id": "PRE_LLM_0203",
+      "page": 39,
+      "section": "Indicadores y metas:",
+      "column": "Cuerpo General",
+      "word_count": 6,
+      "raw_text": "23 Fuente: INEI - EPEN 2023",
+      "prev_chunk": {
+        "temp_chunk_id": "PRE_LLM_0202",
+        "page": 39,
+        "snippet": "3.1. Porcentaje de la población ocupada con empleo adecuado según clasificación del INEI. La meta es Incrementar la tasa de empleo adecuado a 60 %, actualmente está en 49% 23 .\n3.2. Número de MYPE asesoradas para mejorar productividad y for..."
+      },
+      "next_chunk": {
+        "temp_chunk_id": "PRE_LLM_0204",
+        "page": 41,
+        "snippet": "Deseamos construir un Perú justo, solidario e inclusivo, donde todos los hogares tengan las condiciones para superar la pobreza y la vulnerabilidad, a través de un sistema de protección social universal, adaptativo y de calidad. Un Estado a..."
+      }
+    },
+    {
+      "item_uid": "OMIT_09",
+      "candidato": "4_chau",
+      "temp_chunk_id": "PRE_LLM_0486",
+      "page": 94,
+      "section": "IV.3.4. PROPUESTAS PARA EL TRANSPORTE",
+      "column": "Cuerpo General",
+      "word_count": 8,
+      "raw_text": "Problema 4: Falta de transparencia y sostenibilidad ambiental.",
+      "prev_chunk": {
+        "temp_chunk_id": "PRE_LLM_0485",
+        "page": 94,
+        "snippet": "Problema 3: Intermodalidad con enfoque logístico inexistente"
+      },
+      "next_chunk": {
+        "temp_chunk_id": "PRE_LLM_0487",
+        "page": 94,
+        "snippet": "Problema 1. Crecimiento de la brecha en infraestructura vial vecinal"
+      }
+    },
+    {
+      "item_uid": "OMIT_10",
+      "candidato": "4_chau",
+      "temp_chunk_id": "PRE_LLM_0567",
+      "page": 111,
+      "section": "ENERGIA Y MINERIA",
+      "column": "Cuerpo General",
+      "word_count": 7,
+      "raw_text": "Vamos a trabajar sobre 04 problemas identificados:",
+      "prev_chunk": {
+        "temp_chunk_id": "PRE_LLM_0566",
+        "page": 111,
+        "snippet": "Al  2031,  el  Perú  contará  con  un  sector  Energía  y  Minas  moderno,  sostenible  y  socialmente legítimo, que garantice el acceso universal, seguro y asequible a la energía, y una actividad minera  formal,  limpia  y  responsable,  c..."
+      },
+      "next_chunk": {
+        "temp_chunk_id": "PRE_LLM_0568",
+        "page": 111,
+        "snippet": "Problema 1: Brechas en el acceso a energía moderna, segura y asequible, especialmente en zonas rurales y amazónicas."
+      }
+    },
+    {
+      "item_uid": "OMIT_11",
+      "candidato": "4_chau",
+      "temp_chunk_id": "PRE_LLM_0742",
+      "page": 214,
+      "section": "V.1. SISTEMA DE SEGUIMIENTO DEL PLAN DE GOBIERNO",
+      "column": "Cuerpo General",
+      "word_count": 8,
+      "raw_text": "Este sistema se sustentará en los siguientes componentes:",
+      "prev_chunk": {
+        "temp_chunk_id": "PRE_LLM_0741",
+        "page": 214,
+        "snippet": "Se implementará un Sistema de Seguimiento y Rendición de Cuentas del Plan de Gobierno,  orientado  a  monitorear  el  avance  de  las  estrategias,  actividades, indicadores y metas consignadas en las cuatro dimensiones del Plan."
+      },
+      "next_chunk": {
+        "temp_chunk_id": "PRE_LLM_0743",
+        "page": 214,
+        "snippet": "Matriz de seguimiento por sector y territorio"
+      }
+    },
+    {
+      "item_uid": "OMIT_12",
+      "candidato": "5_jorgeni",
+      "temp_chunk_id": "PRE_LLM_0459",
+      "page": 92,
+      "section": "Objetivo Estratégico",
+      "column": "Cuerpo General",
+      "word_count": 1,
+      "raw_text": "30%",
+      "prev_chunk": {
+        "temp_chunk_id": "PRE_LLM_0458",
+        "page": 92,
+        "snippet": "% de ejecución del Plan Estratégico"
+      },
+      "next_chunk": {
+        "temp_chunk_id": "PRE_LLM_0460",
+        "page": 92,
+        "snippet": "Potenciar el capital humano de las FFAA"
+      }
+    },
+    {
+      "item_uid": "OMIT_13",
+      "candidato": "5_jorgeni",
+      "temp_chunk_id": "PRE_LLM_0477",
+      "page": 92,
+      "section": "Objetivo Estratégico",
+      "column": "Cuerpo General",
+      "word_count": 6,
+      "raw_text": "% de ejecución de capacidades proyectadas",
+      "prev_chunk": {
+        "temp_chunk_id": "PRE_LLM_0476",
+        "page": 92,
+        "snippet": "Impulsar el desarrollo aeroespacial nacional"
+      },
+      "next_chunk": {
+        "temp_chunk_id": "PRE_LLM_0478",
+        "page": 92,
+        "snippet": "60%"
+      }
+    },
+    {
+      "item_uid": "OMIT_14",
+      "candidato": "5_jorgeni",
+      "temp_chunk_id": "PRE_LLM_0480",
+      "page": 92,
+      "section": "Objetivo Estratégico",
+      "column": "Cuerpo General",
+      "word_count": 1,
+      "raw_text": "%",
+      "prev_chunk": {
+        "temp_chunk_id": "PRE_LLM_0479",
+        "page": 92,
+        "snippet": "8. Promover la industria nacional para la defensa"
+      },
+      "next_chunk": {
+        "temp_chunk_id": "PRE_LLM_0481",
+        "page": 92,
+        "snippet": "de"
+      }
+    },
+    {
+      "item_uid": "OMIT_15",
+      "candidato": "5_jorgeni",
+      "temp_chunk_id": "PRE_LLM_0520",
+      "page": 102,
+      "section": "DESCRIPCIÓN",
+      "column": "Cuerpo General",
+      "word_count": 2,
+      "raw_text": "Reporte institucional",
+      "prev_chunk": {
+        "temp_chunk_id": "PRE_LLM_0519",
+        "page": 102,
+        "snippet": "Participación ciudadana Observatorios ciudadanos, audiencias públicas y veedurías sociales"
+      },
+      "next_chunk": {
+        "temp_chunk_id": "PRE_LLM_0521",
+        "page": 102,
+        "snippet": "Informes anuales al Congreso y a la ciudadanía"
+      }
+    },
+    {
+      "item_uid": "OMIT_16",
+      "candidato": "6_robertosa",
+      "temp_chunk_id": "PRE_LLM_0222",
+      "page": 36,
+      "section": "7. Revolución  productiva  sostenible,  con  innovación  tecnológica  y  saberes ancestrales",
+      "column": "Cuerpo General",
+      "word_count": 2,
+      "raw_text": "19  https://peru.oxfam.org/lo-%C3%BAltimo/publicaciones/cuando-el-poder-extractivo-captura-el-estado",
+      "prev_chunk": {
+        "temp_chunk_id": "PRE_LLM_0221",
+        "page": 36,
+        "snippet": "18  https://portal.concytec.gob.pe/images/publicaciones/censo_2016/libro_censo_nacional.pdf"
+      },
+      "next_chunk": {
+        "temp_chunk_id": "PRE_LLM_0223",
+        "page": 36,
+        "snippet": "20  https://www.ipcc.ch/report/ar6/syr/"
+      }
+    },
+    {
+      "item_uid": "OMIT_17",
+      "candidato": "6_robertosa",
+      "temp_chunk_id": "PRE_LLM_0223",
+      "page": 36,
+      "section": "7. Revolución  productiva  sostenible,  con  innovación  tecnológica  y  saberes ancestrales",
+      "column": "Cuerpo General",
+      "word_count": 2,
+      "raw_text": "20  https://www.ipcc.ch/report/ar6/syr/",
+      "prev_chunk": {
+        "temp_chunk_id": "PRE_LLM_0222",
+        "page": 36,
+        "snippet": "19  https://peru.oxfam.org/lo-%C3%BAltimo/publicaciones/cuando-el-poder-extractivo-captura-el-estado"
+      },
+      "next_chunk": {
+        "temp_chunk_id": "PRE_LLM_0224",
+        "page": 36,
+        "snippet": "21  https://www.economist.com/graphic-detail/coronavirus-excess-deaths-tracker"
+      }
+    },
+    {
+      "item_uid": "OMIT_18",
+      "candidato": "6_robertosa",
+      "temp_chunk_id": "PRE_LLM_0233",
+      "page": 37,
+      "section": "· Diversificación productiva, matriz energética y recursos estratégicos",
+      "column": "Cuerpo General",
+      "word_count": 2,
+      "raw_text": "22  https://www.undrr.org/media/105153/download?startDownload=20250410",
+      "prev_chunk": {
+        "temp_chunk_id": "PRE_LLM_0232",
+        "page": 37,
+        "snippet": "La  economía  debe  avanzar  hacia  sectores  intensivos  en  empleo,  innovación  y tecnología:  agroindustria,  manufactura,  industrias  creativas,  bioeconomía  y  turismo sostenible. Para ello, es esencial impulsar la infraestructura p..."
+      },
+      "next_chunk": {
+        "temp_chunk_id": "PRE_LLM_0234",
+        "page": 37,
+        "snippet": "23  https://cearlatinoamericano.pe/blog/brecha-infraestructura-explicada"
+      }
+    },
+    {
+      "item_uid": "OMIT_19",
+      "candidato": "7_cesara",
+      "temp_chunk_id": "PRE_LLM_0001",
+      "page": 1,
+      "section": "Más Inversión Privada y Más Justicia Social",
+      "column": "Cuerpo General",
+      "word_count": 2,
+      "raw_text": "DICIEMBRE 2025",
+      "prev_chunk": {
+        "temp_chunk_id": "PRE_LLM_0000",
+        "page": 1,
+        "snippet": "<unknown>"
+      },
+      "next_chunk": {
+        "temp_chunk_id": "PRE_LLM_0002",
+        "page": 2,
+        "snippet": "Alianza  para  el  Progreso  (APP)  es  una  organización  política  cuya  existencia  se enmarca en el sistema democrático del Perú. En el año en el que se presenta este Plan de Gobierno para las elecciones presidenciales de 2026, dicho si..."
+      }
+    },
+    {
+      "item_uid": "OMIT_20",
+      "candidato": "7_cesara",
+      "temp_chunk_id": "PRE_LLM_0132",
+      "page": 27,
+      "section": "Principales Componentes",
+      "column": "Cuerpo General",
+      "word_count": 9,
+      "raw_text": " Pavimentos Económicos\n Cunetas\n Sardineles\n Badenes",
+      "prev_chunk": {
+        "temp_chunk_id": "PRE_LLM_0131",
+        "page": 27,
+        "snippet": "Construcción de:"
+      },
+      "next_chunk": {
+        "temp_chunk_id": "PRE_LLM_0133",
+        "page": 28,
+        "snippet": "Inversión  de mil  millones  de soles  que serán  destinadas  a las  municipalidades para tener un rápido impacto."
+      }
+    },
+    {
+      "item_uid": "OMIT_21",
+      "candidato": "7_cesara",
+      "temp_chunk_id": "PRE_LLM_0211",
+      "page": 59,
+      "section": "Indicadores",
+      "column": "Cuerpo General",
+      "word_count": 6,
+      "raw_text": "Ejecutar Plan Emergencia Modernización Mercados Abastos",
+      "prev_chunk": {
+        "temp_chunk_id": "PRE_LLM_0210",
+        "page": 59,
+        "snippet": "| N°   | Nombre                                                                                          | Definición                                                                                                                           ..."
+      },
+      "next_chunk": {
+        "temp_chunk_id": "PRE_LLM_0212",
+        "page": 59,
+        "snippet": "|   N° | Nombre                                                     | Definición                                                                         | Fórmula                                                        | Unidad de medida   |..."
+      }
+    },
+    {
+      "item_uid": "OMIT_22",
+      "candidato": "7_cesara",
+      "temp_chunk_id": "PRE_LLM_0233",
+      "page": 68,
+      "section": "Metas",
+      "column": "Cuerpo General",
+      "word_count": 6,
+      "raw_text": "Reformar Sistema Nacional Gestión Riesgos Desastres",
+      "prev_chunk": {
+        "temp_chunk_id": "PRE_LLM_0232",
+        "page": 67,
+        "snippet": "|   N° | Nombre del indicador                     | Línea base   | Meta 2026- 2027   | Meta 2027- 2028   | Meta 2028- 2029   | Meta 2029- 2030   | Meta 2030- 2031   |\n|------|------------------------------------------|--------------|-------..."
+      },
+      "next_chunk": {
+        "temp_chunk_id": "PRE_LLM_0234",
+        "page": 68,
+        "snippet": "Metas"
+      }
+    },
+    {
+      "item_uid": "OMIT_23",
+      "candidato": "8_cerron",
+      "temp_chunk_id": "PRE_LLM_0000",
+      "page": 1,
+      "section": "Sin Sección",
+      "column": "Cuerpo General",
+      "word_count": 1,
+      "raw_text": "<unknown>",
+      "prev_chunk": null,
+      "next_chunk": {
+        "temp_chunk_id": "PRE_LLM_0001",
+        "page": 2,
+        "snippet": "Compatriotas:"
+      }
+    },
+    {
+      "item_uid": "OMIT_24",
+      "candidato": "8_cerron",
+      "temp_chunk_id": "PRE_LLM_0001",
+      "page": 2,
+      "section": "PRESENTACIÓN DEL PLAN DE GOBIERNO",
+      "column": "Cuerpo General",
+      "word_count": 1,
+      "raw_text": "Compatriotas:",
+      "prev_chunk": {
+        "temp_chunk_id": "PRE_LLM_0000",
+        "page": 1,
+        "snippet": "<unknown>"
+      },
+      "next_chunk": {
+        "temp_chunk_id": "PRE_LLM_0002",
+        "page": 2,
+        "snippet": "Hoy  presento  ante  ustedes  nuestro  plan  de  gobierno,  que  refleja  el  pensamiento ideológico, político y programático del Partido Político Nacional Perú Libre. Lo hago con profundo respeto por nuestro país y con la convicción de que..."
+      }
+    }
+  ],
+  "manifest_sha256": "9d7f7ca0bb21e3babf21444f9948413f361824b6b816f0ea481652bc9161d03e"
+}

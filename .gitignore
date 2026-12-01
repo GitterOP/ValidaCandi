@@ -22,3 +22,7 @@ __pycache__/
 .DS_Store
 Thumbs.db
 
+# Salidas renderizadas derivadas de PDFs (se regeneran desde el manifest)
+B_ETAPA1_pdf2json/pre_piloto/output/
+B_ETAPA1_pdf2json/muestreo/output/
+

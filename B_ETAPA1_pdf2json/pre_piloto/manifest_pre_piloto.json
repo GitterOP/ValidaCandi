@@ -1,0 +1,406 @@
+{
+  "manifest_version": "1.0-prepiloto",
+  "created_at_utc": "2026-12-01T18:58:38Z",
+  "seed": 42,
+  "dpi": 140,
+  "source_dir": "/home/jd/Escritorio/CodeCursos",
+  "insumos_sha256": {
+    "Planes/1_keiko.pdf": "13b4b503ddcab985471efa1ca02ee482c4c88ceb11412bbcc725e2947bbbad56",
+    "Resultados/Estructura/1_keiko.json": "8de97e64b927bd85ee4f5f4274557e95342ee640158001e8ba1104f2511b892a",
+    "Planes/2_rla.pdf": "dbf6e862cd6203c348ad3ebe34002f008e72c20174ea1b7cfc2b5ea4d8f48f51",
+    "Resultados/Estructura/2_rla.json": "dfff1e9fec439f5ca5f131f0bc55130de1a1c461351fc25b824379f723f226ee",
+    "Planes/3_carlosal.pdf": "8578ab293d4fab0d9cb981f85e91acbee1a93dd9c41c8e1961107a60043cd1e3",
+    "Resultados/Estructura/3_carlosal.json": "ced3e27c080a7281c89dc91e5122876ed41bceb4c972277d31f0f74b3f4e8db9",
+    "Planes/4_chau.pdf": "dc310417af000f8d46b12aae17c6a67503ea149b26182d1360e36e660c0551db",
+    "Resultados/Estructura/4_chau.json": "694c63f6c521994a49c2f14166877826341ff12d03ddef87f1b436027e3458b0",
+    "Planes/5_jorgeni.pdf": "8c88dd4b7fecffc662132836a97b46609d5645cf9c4b47d6453244e5a6cc2aaf",
+    "Resultados/Estructura/5_jorgeni.json": "5501f539c0cf2a7d17047ea6e9404f2838860f072ed9a7815b8ce87553717177",
+    "Planes/6_robertosa.pdf": "11631094168ea245f9858164b5afcbd2d26cba2219a6ac30bf1ae4f561cc9b52",
+    "Resultados/Estructura/6_robertosa.json": "99f0e2dc6419febd30921eadc95d8c348491a8330d259f4d1b922242505f1303",
+    "Planes/7_cesara.pdf": "ed2b9d7367e5b1975fba1694e51c15c5d25ac4492ecac098f06d1100af5b7232",
+    "Resultados/Estructura/7_cesara.json": "f267fa9bc057cce6def9b71fb90a2b33710005981667c59e6289947291a7ec6d",
+    "Planes/8_cerron.pdf": "1a599a9a3cbc79441ade90b214da62f00f9fef27e0a2a4feebd21a358db2c50b",
+    "Resultados/Estructura/8_cerron.json": "9d59a3893de454535472c551f600c3db9d6ffc168daadc66b5646f6f1acbe887"
+  },
+  "paginas": [
+    {
+      "page_uid": "PAG_01",
+      "candidato": "4_chau",
+      "pdf_relpath": "Planes/4_chau.pdf",
+      "json_relpath": "Resultados/Estructura/4_chau.json",
+      "page": 151,
+      "total_pages_pdf": 215,
+      "estrato": "A",
+      "criterio_seleccion": "frontera_lote_15_sin_seccion",
+      "num_chunks_directos": 1
+    },
+    {
+      "page_uid": "PAG_02",
+      "candidato": "2_rla",
+      "pdf_relpath": "Planes/2_rla.pdf",
+      "json_relpath": "Resultados/Estructura/2_rla.json",
+      "page": 3,
+      "total_pages_pdf": 25,
+      "estrato": "A",
+      "criterio_seleccion": "pagina_con_tabla_markdown",
+      "num_chunks_directos": 1
+    },
+    {
+      "page_uid": "PAG_03",
+      "candidato": "8_cerron",
+      "pdf_relpath": "Planes/8_cerron.pdf",
+      "json_relpath": "Resultados/Estructura/8_cerron.json",
+      "page": 12,
+      "total_pages_pdf": 66,
+      "estrato": "A",
+      "criterio_seleccion": "pagina_ausente_y_codificacion_heredada",
+      "num_chunks_directos": 0
+    },
+    {
+      "page_uid": "PAG_04",
+      "candidato": "7_cesara",
+      "pdf_relpath": "Planes/7_cesara.pdf",
+      "json_relpath": "Resultados/Estructura/7_cesara.json",
+      "page": 22,
+      "total_pages_pdf": 79,
+      "estrato": "A",
+      "criterio_seleccion": "pagina_ausente_con_posible_colapso_multipagina",
+      "num_chunks_directos": 0
+    },
+    {
+      "page_uid": "PAG_05",
+      "candidato": "5_jorgeni",
+      "pdf_relpath": "Planes/5_jorgeni.pdf",
+      "json_relpath": "Resultados/Estructura/5_jorgeni.json",
+      "page": 32,
+      "total_pages_pdf": 102,
+      "estrato": "B",
+      "criterio_seleccion": "aleatorio_simple_uniforme",
+      "num_chunks_directos": 5
+    },
+    {
+      "page_uid": "PAG_06",
+      "candidato": "1_keiko",
+      "pdf_relpath": "Planes/1_keiko.pdf",
+      "json_relpath": "Resultados/Estructura/1_keiko.json",
+      "page": 29,
+      "total_pages_pdf": 138,
+      "estrato": "B",
+      "criterio_seleccion": "aleatorio_simple_uniforme",
+      "num_chunks_directos": 4
+    },
+    {
+      "page_uid": "PAG_07",
+      "candidato": "6_robertosa",
+      "pdf_relpath": "Planes/6_robertosa.pdf",
+      "json_relpath": "Resultados/Estructura/6_robertosa.json",
+      "page": 29,
+      "total_pages_pdf": 74,
+      "estrato": "B",
+      "criterio_seleccion": "aleatorio_simple_uniforme",
+      "num_chunks_directos": 7
+    },
+    {
+      "page_uid": "PAG_08",
+      "candidato": "3_carlosal",
+      "pdf_relpath": "Planes/3_carlosal.pdf",
+      "json_relpath": "Resultados/Estructura/3_carlosal.json",
+      "page": 48,
+      "total_pages_pdf": 53,
+      "estrato": "B",
+      "criterio_seleccion": "aleatorio_simple_uniforme",
+      "num_chunks_directos": 3
+    }
+  ],
+  "bloque_c": [
+    {
+      "item_uid": "OMIT_01",
+      "candidato": "1_keiko",
+      "temp_chunk_id": "PRE_LLM_0000",
+      "page": 1,
+      "section": "Sin Sección",
+      "column": "Cuerpo General",
+      "word_count": 1,
+      "raw_text": "<unknown>",
+      "prev_chunk": null,
+      "next_chunk": {
+        "temp_chunk_id": "PRE_LLM_0001",
+        "page": 2,
+        "snippet": "La historia reciente del Perú nos brinda lecciones  que  debemos  repasar  con responsabilidad para no repetir los errores del pasado y, al mismo tiempo, rescatar los aciertos  que  nos  permitieron  avanzar  como  nación.  Hoy,  en  medio ..."
+      }
+    },
+    {
+      "item_uid": "OMIT_02",
+      "candidato": "1_keiko",
+      "temp_chunk_id": "PRE_LLM_0008",
+      "page": 4,
+      "section": "MENSAJE DE KEIKO",
+      "column": "Cuerpo General",
+      "word_count": 4,
+      "raw_text": "Queridos peruanos y peruanas:",
+      "prev_chunk": {
+        "temp_chunk_id": "PRE_LLM_0007",
+        "page": 3,
+        "snippet": "1 Para la corrección de estilo del presente documento se utilizaron herramientas de inteligencia artificial, tales como ChatGPT, NotebookLM, Gemini y Canva IA"
+      },
+      "next_chunk": {
+        "temp_chunk_id": "PRE_LLM_0009",
+        "page": 4,
+        "snippet": "El Perú ya demostró que cuando hay decisión y unión, no hay crisis que no podamos superar. A inicios de los años noventa enfrentamos el terrorismo, una hiperinflación y más de la mitad de la población en pobreza. Con orden, trabajo y coraje..."
+      }
+    },
+    {
+      "item_uid": "OMIT_03",
+      "candidato": "2_rla",
+      "temp_chunk_id": "PRE_LLM_0000",
+      "page": 1,
+      "section": "PLAN DE GOBIERNO 2026-2031",
+      "column": "Cuerpo General",
+      "word_count": 1,
+      "raw_text": "<unknown>",
+      "prev_chunk": null,
+      "next_chunk": {
+        "temp_chunk_id": "PRE_LLM_0001",
+        "page": 2,
+        "snippet": "El  Partido  se  define  como  una  organización  política  humanista  y  cristiana,  que persigue el desarrollo integral  de  la  persona y  la  familia,  sobre  la  base  del  bien común del  pueblo  peruano,  de  acuerdo  con  los  princ..."
+      }
+    },
+    {
+      "item_uid": "OMIT_04",
+      "candidato": "3_carlosal",
+      "temp_chunk_id": "PRE_LLM_0033",
+      "page": 12,
+      "section": "2. Visión del plan de gobierno",
+      "column": "Cuerpo General",
+      "word_count": 5,
+      "raw_text": "Equipo de Plan de Gobierno",
+      "prev_chunk": {
+        "temp_chunk_id": "PRE_LLM_0032",
+        "page": 11,
+        "snippet": "Lo  hacemos  con  transparencia  para  recibir  críticas  y  mejorar,  y tomando  las  mejores  experiencias  de  países  exitosos  -en  cada problemática-para  que  no  tengamos  que  inventar  la  rueda  sino peruanizar buenas prácticas y..."
+      },
+      "next_chunk": {
+        "temp_chunk_id": "PRE_LLM_0034",
+        "page": 12,
+        "snippet": "10"
+      }
+    },
+    {
+      "item_uid": "OMIT_05",
+      "candidato": "3_carlosal",
+      "temp_chunk_id": "PRE_LLM_0045",
+      "page": 15,
+      "section": "3. Principales propuestas de gobierno",
+      "column": "Cuerpo General",
+      "word_count": 5,
+      "raw_text": "Equipo de Plan de Gobierno",
+      "prev_chunk": {
+        "temp_chunk_id": "PRE_LLM_0044",
+        "page": 15,
+        "snippet": "13"
+      },
+      "next_chunk": {
+        "temp_chunk_id": "PRE_LLM_0046",
+        "page": 16,
+        "snippet": "El equipo de Plan de Gobierno liderado por el candidato presidencial ha elaborado un plan de trabajo para enfrentar exitosamente el quinquenio 2026-2031. Dando cabal cumplimiento a la obligación de ley de la autoridad electoral, presentamos..."
+      }
+    },
+    {
+      "item_uid": "OMIT_06",
+      "candidato": "4_chau",
+      "temp_chunk_id": "PRE_LLM_0100",
+      "page": 22,
+      "section": "AHORA EDUCACIÓN",
+      "column": "Cuerpo General",
+      "word_count": 7,
+      "raw_text": "Vamos a trabajar sobre 03 problemas identificados:",
+      "prev_chunk": {
+        "temp_chunk_id": "PRE_LLM_0099",
+        "page": 22,
+        "snippet": "En el 2031, el Perú contará con un sistema educativo, que garantice aprendizajes reales con profundo sentido transformador que fortalezca el talento de cada estudiante y genere igualdad de oportunidades para todos en todos los territorios a..."
+      },
+      "next_chunk": {
+        "temp_chunk_id": "PRE_LLM_0101",
+        "page": 22,
+        "snippet": "Problema 1: Baja Calidad, acceso, permanencia y conclusión en la Educación Básica."
+      }
+    },
+    {
+      "item_uid": "OMIT_07",
+      "candidato": "4_chau",
+      "temp_chunk_id": "PRE_LLM_0743",
+      "page": 214,
+      "section": "V.1. SISTEMA DE SEGUIMIENTO DEL PLAN DE GOBIERNO",
+      "column": "Cuerpo General",
+      "word_count": 7,
+      "raw_text": "Matriz de seguimiento por sector y territorio",
+      "prev_chunk": {
+        "temp_chunk_id": "PRE_LLM_0742",
+        "page": 214,
+        "snippet": "Este sistema se sustentará en los siguientes componentes:"
+      },
+      "next_chunk": {
+        "temp_chunk_id": "PRE_LLM_0744",
+        "page": 214,
+        "snippet": "Cada sector y nivel de gobierno contará con una matriz de seguimiento que incluirá:"
+      }
+    },
+    {
+      "item_uid": "OMIT_08",
+      "candidato": "5_jorgeni",
+      "temp_chunk_id": "PRE_LLM_0402",
+      "page": 85,
+      "section": "5. Articulación con el Estado",
+      "column": "Cuerpo General",
+      "word_count": 5,
+      "raw_text": "Integración con la política amazónica",
+      "prev_chunk": {
+        "temp_chunk_id": "PRE_LLM_0401",
+        "page": 85,
+        "snippet": "Garantía de intangibilidad absoluta, sin actividades extractivas o infraestructura, y protocolos de protección estrictos."
+      },
+      "next_chunk": {
+        "temp_chunk_id": "PRE_LLM_0403",
+        "page": 85,
+        "snippet": "La gobernanza indígena se articula transversalmente con todos los objetivos estratégicos de la política nacional (bosques, infraestructura, bioeconomía, seguridad, financiamiento)."
+      }
+    },
+    {
+      "item_uid": "OMIT_09",
+      "candidato": "5_jorgeni",
+      "temp_chunk_id": "PRE_LLM_0480",
+      "page": 92,
+      "section": "Objetivo Estratégico",
+      "column": "Cuerpo General",
+      "word_count": 1,
+      "raw_text": "%",
+      "prev_chunk": {
+        "temp_chunk_id": "PRE_LLM_0479",
+        "page": 92,
+        "snippet": "8. Promover la industria nacional para la defensa"
+      },
+      "next_chunk": {
+        "temp_chunk_id": "PRE_LLM_0481",
+        "page": 92,
+        "snippet": "de"
+      }
+    },
+    {
+      "item_uid": "OMIT_10",
+      "candidato": "6_robertosa",
+      "temp_chunk_id": "PRE_LLM_0192",
+      "page": 33,
+      "section": "Acceso limitado e inequitativo a soluciones habitacionales adecuadas.",
+      "column": "Cuerpo General",
+      "word_count": 2,
+      "raw_text": "11  https://grade.org.pe/wp-content/uploads/EspinozaFort_GRADEADI_expansionurbana.pdf",
+      "prev_chunk": {
+        "temp_chunk_id": "PRE_LLM_0191",
+        "page": 33,
+        "snippet": "Impulsar la incorporación del derecho a la vivienda digna, segura y en un entorno seguro en la nueva Constitución.\nImpulsar la participación del Banco de la Nación en préstamos para la construcción y créditos hipotecarios.\nConstrucción de v..."
+      },
+      "next_chunk": {
+        "temp_chunk_id": "PRE_LLM_0193",
+        "page": 33,
+        "snippet": "12  https://observatorio.ceplan.gob.pe/ficha/ts_6_mvcs"
+      }
+    },
+    {
+      "item_uid": "OMIT_11",
+      "candidato": "6_robertosa",
+      "temp_chunk_id": "PRE_LLM_0221",
+      "page": 36,
+      "section": "7. Revolución  productiva  sostenible,  con  innovación  tecnológica  y  saberes ancestrales",
+      "column": "Cuerpo General",
+      "word_count": 2,
+      "raw_text": "18  https://portal.concytec.gob.pe/images/publicaciones/censo_2016/libro_censo_nacional.pdf",
+      "prev_chunk": {
+        "temp_chunk_id": "PRE_LLM_0220",
+        "page": 36,
+        "snippet": "En términos presupuestales,  entre  2014  y  2023  el  gasto  promedio  anual  en  gestión prospectiva fue de 57,23 millones de dólares; en gestión correctiva, 328,39 millones; y en gestión reactiva (compensatoria y potencialmente transform..."
+      },
+      "next_chunk": {
+        "temp_chunk_id": "PRE_LLM_0222",
+        "page": 36,
+        "snippet": "19  https://peru.oxfam.org/lo-%C3%BAltimo/publicaciones/cuando-el-poder-extractivo-captura-el-estado"
+      }
+    },
+    {
+      "item_uid": "OMIT_12",
+      "candidato": "7_cesara",
+      "temp_chunk_id": "PRE_LLM_0146",
+      "page": 33,
+      "section": "Indicadores",
+      "column": "Cuerpo General",
+      "word_count": 6,
+      "raw_text": "Desarrollar Estrategia e Inteligencia Seguridad Ciudadana",
+      "prev_chunk": {
+        "temp_chunk_id": "PRE_LLM_0145",
+        "page": 32,
+        "snippet": "|   N° | Nombre                                                                       | Definición                                                                                                           | Fórmula                          ..."
+      },
+      "next_chunk": {
+        "temp_chunk_id": "PRE_LLM_0147",
+        "page": 33,
+        "snippet": "|   N° | Nombre                                                                 | Definición                                                                                                                                                    ..."
+      }
+    },
+    {
+      "item_uid": "OMIT_13",
+      "candidato": "7_cesara",
+      "temp_chunk_id": "PRE_LLM_0234",
+      "page": 68,
+      "section": "Metas",
+      "column": "Cuerpo General",
+      "word_count": 1,
+      "raw_text": "Metas",
+      "prev_chunk": {
+        "temp_chunk_id": "PRE_LLM_0233",
+        "page": 68,
+        "snippet": "Reformar Sistema Nacional Gestión Riesgos Desastres"
+      },
+      "next_chunk": {
+        "temp_chunk_id": "PRE_LLM_0235",
+        "page": 68,
+        "snippet": "|   Nº | Nombre del indicador                        | Línea base   | Meta 2026- 2027   | Meta 2027- 2028   | Meta 2028- 2029   | Meta 2030- 2031   |\n|------|---------------------------------------------|--------------|-------------------|-..."
+      }
+    },
+    {
+      "item_uid": "OMIT_14",
+      "candidato": "8_cerron",
+      "temp_chunk_id": "PRE_LLM_0000",
+      "page": 1,
+      "section": "Sin Sección",
+      "column": "Cuerpo General",
+      "word_count": 1,
+      "raw_text": "<unknown>",
+      "prev_chunk": null,
+      "next_chunk": {
+        "temp_chunk_id": "PRE_LLM_0001",
+        "page": 2,
+        "snippet": "Compatriotas:"
+      }
+    },
+    {
+      "item_uid": "OMIT_15",
+      "candidato": "8_cerron",
+      "temp_chunk_id": "PRE_LLM_0001",
+      "page": 2,
+      "section": "PRESENTACIÓN DEL PLAN DE GOBIERNO",
+      "column": "Cuerpo General",
+      "word_count": 1,
+      "raw_text": "Compatriotas:",
+      "prev_chunk": {
+        "temp_chunk_id": "PRE_LLM_0000",
+        "page": 1,
+        "snippet": "<unknown>"
+      },
+      "next_chunk": {
+        "temp_chunk_id": "PRE_LLM_0002",
+        "page": 2,
+        "snippet": "Hoy  presento  ante  ustedes  nuestro  plan  de  gobierno,  que  refleja  el  pensamiento ideológico, político y programático del Partido Político Nacional Perú Libre. Lo hago con profundo respeto por nuestro país y con la convicción de que..."
+      }
+    }
+  ],
+  "manifest_sha256": "177ea9958e50ddcfccf8bacf194b52135a650d3f12831391588250237c2e33ed"
+}
