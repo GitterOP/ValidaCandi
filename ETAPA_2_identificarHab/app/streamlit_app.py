@@ -91,12 +91,18 @@ def _descargar_clips_desde_secrets(
     return (str(dir_cache) if ok else None), errores
 
 
-def _render_reproductor_microclip(ruta_mp3: Path, clip_uid: str, duracion_s: float) -> None:
+def _render_reproductor_microclip(
+    ruta_mp3: Path,
+    clip_uid: str,
+    duracion_s: float,
+    bg_color: str = "#f8fafc",
+    border_color: str = "#d0d7de",
+) -> None:
     """Renderiza reproductor HTML5 compacto con controles -3s, +3s y velocidad."""
     audio_b64 = base64.b64encode(ruta_mp3.read_bytes()).decode("ascii")
     dur_lim = max(12.0, float(duracion_s) + 1.0)
     html = f"""
-    <div style="border:1px solid #d0d7de;border-radius:8px;padding:8px 12px;background:#f8fafc;">
+    <div style="border:1.5px solid {border_color};border-radius:8px;padding:8px 12px;background:{bg_color};">
       <audio id="player_{clip_uid}" controls style="width:100%;height:34px;">
         <source src="data:audio/mp3;base64,{audio_b64}" type="audio/mpeg" />
       </audio>
@@ -298,9 +304,6 @@ def main() -> None:
     progreso = calcular_progreso(manifest, anotaciones)
 
     with st.sidebar:
-        anotador = st.text_input("Identificador de anotador", value=st.session_state["anotador"])
-        st.session_state["anotador"] = anotador
-
         if dir_clips is None:
             for err in errores_clips[:4]:
                 st.warning(err)
@@ -439,34 +442,69 @@ def main() -> None:
     par_refs = manifest.get("referencias_voz", {}).get(video_actual["candidato_id"], {})
     if par_refs:
         with st.expander(f"Referencias de voz de {nombre_cand} (Externo y Local)", expanded=True):
+            st.markdown(
+                "<div style='background:#fefce8;border:1px solid #eab308;border-radius:6px;"
+                "padding:6px 10px;margin-bottom:10px;font-size:13px;color:#713f12;'>"
+                "<strong>Panel de referencia:</strong> escucha estas voces reales de "
+                f"<strong>{html_lib.escape(nombre_cand)}</strong> para comparar (no se anotan)."
+                "</div>",
+                unsafe_allow_html=True,
+            )
             col_ext, col_loc = st.columns(2)
             with col_ext:
                 ext = par_refs.get("externo")
                 if ext:
                     canal_txt = html_lib.escape(str(ext.get("canal") or "YouTube"))
                     st.markdown(
-                        f"**[Externo]** YouTube ({canal_txt}) — "
-                        f"{ext['t_inicio']:.0f}s a {ext['t_fin']:.0f}s ({ext['duracion']:.1f} s)"
+                        "<div style='background:#eff6ff;border-left:4px solid #3b82f6;"
+                        "padding:6px 10px;border-radius:6px;margin-bottom:6px;font-size:13px;color:#1e3a8a;'>"
+                        f"<span style='background:#1d4ed8;color:#fff;padding:1px 6px;border-radius:4px;"
+                        f"font-size:11px;font-weight:600;'>EXTERNO</span> "
+                        f"YouTube ({canal_txt}) — {ext['t_inicio']:.0f}s a {ext['t_fin']:.0f}s ({ext['duracion']:.1f} s)"
+                        "</div>",
+                        unsafe_allow_html=True,
                     )
                     ruta_ext = dir_clips / ext["archivo_clip"]
                     if ruta_ext.is_file():
-                        _render_reproductor_microclip(ruta_ext, f"ref_ext_{vuid}", ext["duracion"])
+                        _render_reproductor_microclip(
+                            ruta_ext,
+                            f"ref_ext_{vuid}",
+                            ext["duracion"],
+                            bg_color="#eff6ff",
+                            border_color="#3b82f6",
+                        )
                     else:
                         st.warning(f"Falta audio externo: {ext['archivo_clip']}")
             with col_loc:
                 loc = par_refs.get("local")
                 if loc:
                     st.markdown(
-                        f"**[Local]** Entrevista fuera del piloto — "
-                        f"{loc['t_inicio']:.1f}s a {loc['t_fin']:.1f}s ({loc['duracion']:.1f} s)"
+                        "<div style='background:#ecfdf5;border-left:4px solid #10b981;"
+                        "padding:6px 10px;border-radius:6px;margin-bottom:6px;font-size:13px;color:#065f46;'>"
+                        "<span style='background:#047857;color:#fff;padding:1px 6px;border-radius:4px;"
+                        "font-size:11px;font-weight:600;'>LOCAL</span> "
+                        f"Entrevista fuera del piloto — {loc['t_inicio']:.1f}s a {loc['t_fin']:.1f}s ({loc['duracion']:.1f} s)"
+                        "</div>",
+                        unsafe_allow_html=True,
                     )
                     ruta_loc = dir_clips / loc["archivo_clip"]
                     if ruta_loc.is_file():
-                        _render_reproductor_microclip(ruta_loc, f"ref_loc_{vuid}", loc["duracion"])
+                        _render_reproductor_microclip(
+                            ruta_loc,
+                            f"ref_loc_{vuid}",
+                            loc["duracion"],
+                            bg_color="#ecfdf5",
+                            border_color="#10b981",
+                        )
                     else:
                         st.warning(f"Falta audio local: {loc['archivo_clip']}")
                     if loc.get("texto"):
-                        st.caption(str(loc["texto"]))
+                        st.markdown(
+                            "<div style='background:#ecfdf5;border:1px solid #a7f3d0;border-radius:6px;"
+                            f"padding:6px 8px;margin-top:4px;font-size:12px;color:#064e3b;'>"
+                            f"{html_lib.escape(str(loc['texto']))}</div>",
+                            unsafe_allow_html=True,
+                        )
 
     with st.expander("Guia rapida de anotacion (Rubrica v1.0)", expanded=False):
         st.markdown(
