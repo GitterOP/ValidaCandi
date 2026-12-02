@@ -571,14 +571,17 @@ def main() -> None:
 
             mc_vals = dict(anot_tag.get("microclips_es_candidato", {}))
             if nueva_etiqueta == "mixto":
-                st.caption(f"Marca en cuales micro-clips habla {nombre_cand}:")
+                st.caption(
+                    f"Marca en cuales micro-clips habla {nombre_cand} "
+                    "(dejalo en blanco si la mezcla ocurre dentro de todos los clips):"
+                )
                 cols_chk = st.columns(len(tag_meta["microclips"]))
                 for col_k, clip in zip(cols_chk, tag_meta["microclips"]):
                     cuid = clip["clip_uid"]
                     pos_lbl = POSICION_TEXTO.get(clip["posicion"], clip["posicion"])
                     with col_k:
                         mc_vals[cuid] = st.checkbox(
-                            f"{pos_lbl}: es {nombre_cand}",
+                            f"{pos_lbl}: habla {nombre_cand}",
                             value=bool(mc_vals.get(cuid, False)),
                             key=f"chk_{tuid}_{cuid}",
                         )

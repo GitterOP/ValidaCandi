@@ -130,9 +130,18 @@ def test_validacion_anotacion_mixto_y_no_determinable() -> None:
     }
     validar_anotacion(base, manifest=m, exigir_completo=True)
 
-    # Mixto invalido si todos son True en >=2 micro-clips
+    # Mixto valido incluso si todos son True o todos False (mezcla interna en todos los clips)
+    mixto_todos_true = copy.deepcopy(base)
+    mixto_todos_true["anotaciones"]["VID_01__T01"]["microclips_es_candidato"]["VID_01__T01__M2"] = True
+    validar_anotacion(mixto_todos_true, manifest=m, exigir_completo=True)
+
+    mixto_todos_false = copy.deepcopy(base)
+    mixto_todos_false["anotaciones"]["VID_01__T01"]["microclips_es_candidato"]["VID_01__T01__M1"] = False
+    validar_anotacion(mixto_todos_false, manifest=m, exigir_completo=True)
+
+    # Mixto invalido si faltan llaves de clip_uid respecto al manifest
     inval_mixto = copy.deepcopy(base)
-    inval_mixto["anotaciones"]["VID_01__T01"]["microclips_es_candidato"]["VID_01__T01__M2"] = True
+    inval_mixto["anotaciones"]["VID_01__T01"]["microclips_es_candidato"] = {"OTRO": True}
     with pytest.raises(EsquemaInvalidoError):
         validar_anotacion(inval_mixto, manifest=m, exigir_completo=True)
 

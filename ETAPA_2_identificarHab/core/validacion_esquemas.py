@@ -221,17 +221,12 @@ def validar_anotacion(
             if etiqueta == "mixto":
                 if not isinstance(mc_map, dict) or not mc_map:
                     raise EsquemaInvalidoError(f"{tuid}: 'mixto' requiere 'microclips_es_candidato'.")
-                valores = [bool(v) for v in mc_map.values()]
                 if tags_manifest:
                     esperados = {c["clip_uid"] for c in tags_manifest[tuid]["microclips"]}
                     if set(mc_map.keys()) != esperados:
                         raise EsquemaInvalidoError(
                             f"{tuid}: llaves de microclips_es_candidato no coinciden con el manifest."
                         )
-                if len(valores) >= 2 and (all(valores) or not any(valores)):
-                    raise EsquemaInvalidoError(
-                        f"{tuid}: si marca 'mixto' con >=2 clips debe haber al menos un si y un no."
-                    )
 
             if etiqueta == "no_determinable":
                 if motivo not in MOTIVOS_NO_DETERMINABLE:

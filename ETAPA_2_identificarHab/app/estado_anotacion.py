@@ -70,15 +70,7 @@ def validar_tag_para_completar(
         return False, "Selecciona una categoria para este hablante."
 
     if etiqueta == "mixto":
-        mc_map = anot_tag.get("microclips_es_candidato", {})
-        microclips = tag_meta.get("microclips", [])
-        if len(microclips) >= 2:
-            vals = [bool(mc_map.get(c["clip_uid"], False)) for c in microclips]
-            if all(vals) or not any(vals):
-                return (
-                    False,
-                    "En 'Mixto', marca al menos un micro-clip como candidato y al menos uno como no candidato.",
-                )
+        return True, ""
 
     if etiqueta == "no_determinable":
         motivo = str(anot_tag.get("motivo_no_determinable") or "")

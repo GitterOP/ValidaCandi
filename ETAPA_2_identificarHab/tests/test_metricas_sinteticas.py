@@ -97,6 +97,12 @@ def test_fraccion_mixto_y_metricas_confusion() -> None:
     assert fraccion_candidato_tag(tag_meta, anot, "optimista") == 1.0
     assert fraccion_candidato_tag(tag_meta, anot, "estricto") == 0.0
 
+    # Si mezcla interna ocurre en todos los clips (todos False o todos True), fraccional -> 0.5
+    anot_blank = {"etiqueta": "mixto", "microclips_es_candidato": {"M1": False, "M2": False, "M3": False}}
+    anot_all = {"etiqueta": "mixto", "microclips_es_candidato": {"M1": True, "M2": True, "M3": True}}
+    assert fraccion_candidato_tag(tag_meta, anot_blank, "fraccional") == 0.5
+    assert fraccion_candidato_tag(tag_meta, anot_all, "fraccional") == 0.5
+
     m = metricas_desde_confusion(tp=800.0, fp=200.0, fn=100.0, tn=900.0)
     assert m["precision"] == 0.8
     assert round(m["recall"] or 0.0, 4) == round(8 / 9, 4)

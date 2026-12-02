@@ -34,7 +34,8 @@ def fraccion_candidato_tag(
         clips = tag_meta.get("microclips", [])
         if clips and isinstance(mc_map, dict):
             n_cand = sum(1 for c in clips if bool(mc_map.get(c["clip_uid"], False)))
-            return float(n_cand) / float(len(clips))
+            if 0 < n_cand < len(clips):
+                return float(n_cand) / float(len(clips))
         return 0.5
     raise ValueError(f"Etiqueta desconocida para calculo de metricas: {etiqueta!r}")
 
