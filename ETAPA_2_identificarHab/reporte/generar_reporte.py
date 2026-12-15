@@ -23,17 +23,11 @@ def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
     return parser.parse_args(argv)
 
 
-def _fmt_pct(valor: float | None) -> str:
-    if valor is None:
-        return "N/D"
-    return f"{100.0 * float(valor):.2f}%"
-
-
 def _fmt_ic(valor: float | None, ic: list[float] | None) -> str:
     if valor is None:
         return "N/D"
     if not ic or len(ic) != 2:
-        return _fmt_pct(valor)
+        return f"{100.0 * float(valor):.2f}%"
     return f"{100.0 * float(valor):.2f}% [{100.0 * ic[0]:.2f}%, {100.0 * ic[1]:.2f}%]"
 
 
@@ -49,9 +43,13 @@ def construir_informe_markdown(
 ) -> str:
     traz = resumen["trazabilidad"]
     capa_a = resumen["capa_a_censal"]
-    capa_b = resumen["capa_b_metricas"]
+    comb = resumen["capa_b_metricas"]["combinado"]
     causas = resumen.get("causas_raiz", {})
     proy = resumen.get("esfuerzo_y_proyeccion_censo", {})
+
+    m_pal = comb["palabras_ge10"]
+    ic_pal = comb.get("ic95", {}).get("palabras_ge10", {})
+    total_pal_causas = sum(int(info.get("palabras_ge10", 0)) for info in causas.values())
 
     lineas: list[str] = [
         "# Informe de Validacion — Etapa 2: Identificacion de Hablantes (`general.py`)",
@@ -61,6 +59,7 @@ def construir_informe_markdown(
         "| Elemento | Valor |",
         "|:---------|:------|",
         f"| Fecha de calculo | `{traz['fecha_calculo_utc']}` |",
+        f"| Cobertura evaluada | {comb['n_videos']} entrevistas ({comb['n_tags_evaluables']} tags evaluables) |",
         f"| `sha256_manifest` | `{traz['sha256_manifest']}` |",
         f"| Archivo de anotacion | `{traz['archivo_anotacion']}` |",
         f"| `sha256_anotacion` | `{traz['sha256_anotacion']}` |",
@@ -68,86 +67,37 @@ def construir_informe_markdown(
         f"| Fuentes `CodeCursos` intactas | `{'Si' if traz.get('fuentes_validadas_ok') else 'No'}` |",
         f"| Corrida parcial | `{'Si' if traz.get('parcial') else 'No'}` |",
         f"| Bootstrap | B = {traz.get('n_bootstrap', 10000)} (semilla `{traz.get('semilla_bootstrap', 20261201)}`) |",
-        f"| Tiempo total / medio por entrevista | {proy.get('tiempo_total_piloto_min', 0.0)} min ({proy.get('media_por_video_seg', 0.0)} s/video, {proy.get('media_por_tag_seg', 0.0)} s/tag) |",
+        f"| Tiempo total / medio de anotacion | {proy.get('tiempo_total_piloto_min', 0.0)} min ({proy.get('media_por_video_seg', 0.0)} s/video, {proy.get('media_por_tag_seg', 0.0)} s/tag) |",
         "",
         "---",
         "",
-        "## 2. Auditoria censal automatica (Capa A — 80 entrevistas)",
+        "## 2. Resultado principal (unificado, palabras `>= 10`, criterio `fraccional`)",
         "",
-        "| Indicador | Valor |",
-        "|:----------|:------|",
-        f"| Entrevistas procesadas | {capa_a['total_archivos']} ({capa_a['total_intervenciones']} intervenciones) |",
-        f"| Pares `(video, Speaker_Tag)` totales / no vacios | {capa_a['total_pares_tag']} / {capa_a['total_pares_no_vacios']} |",
-        f"| Tags elegibles para Paso 4 (`>= 10` pal.) | {capa_a['total_pares_elegibles']} ({capa_a['total_pares_elegibles_cand']} marcados `Es_Candidato == 1`) |",
-        f"| Tags solo `< 10` palabras (excluidos en Paso 4) | {capa_a['total_pares_solo_lt10']} |",
-        f"| Tags vacios (`\"\"`) | {capa_a['archivos_con_tag_vacio']} archivos ({capa_a['interv_tag_vacio']} interv., {capa_a['palabras_tag_vacio']} pal.) |",
-        f"| Archivos con tags exclusivos tras bloque 60 (`head(60)`) | {capa_a['archivos_after60']} ({capa_a['tags_after60_elegibles']} tags elegibles, {capa_a['palabras_after60_elegibles']} pal.) |",
-        f"| Archivos con tags sin mapear | {capa_a['archivos_con_unmapped']} ({capa_a['tags_unmapped_ge100w']} tags `>= 100` pal., {capa_a['palabras_unmapped_ge100w']} pal.) |",
-        f"| Archivos con `> 1` tag `Es_Candidato == 1` | {capa_a['archivos_multi_cand_tag']} |",
-        f"| Filas `Es_Candidato == 1` descartadas por filtro rol Paso 4 | {capa_a['filas_cand_filtradas_rol']} |",
+        "| Precision [IC 95 %] | Recall [IC 95 %] | F1 [IC 95 %] |",
+        "|:--------------------|:-----------------|:-------------|",
+        (
+            f"| {_fmt_ic(m_pal['precision'], ic_pal.get('precision'))} | "
+            f"{_fmt_ic(m_pal['recall'], ic_pal.get('recall'))} | "
+            f"{_fmt_ic(m_pal['f1'], ic_pal.get('f1'))} |"
+        ),
+        "",
+        (
+            f"- **Conteo ponderado de palabras (`>= 10` pal./interv.):** "
+            f"TP = {m_pal['tp']} | FP = {m_pal['fp']} | FN = {m_pal['fn']} | TN = {m_pal['tn']}."
+        ),
         "",
         "---",
         "",
-        "## 3. Resultados primarios (Capa B)",
+        "## 3. Desglose de causas raiz",
         "",
-        "| Grupo | Vista | Precision [IC 95 %] | Recall [IC 95 %] | F1 [IC 95 %] | Exactitud [IC 95 %] |",
-        "|:------|:------|:--------------------|:-----------------|:-------------|:--------------------|",
+        "| Causa raiz | Tags | Palabras (`>= 10` pal./interv.) | % palabras |",
+        "|:-----------|-----:|--------------------------------:|-----------:|",
     ]
 
-    for clave, nombre_g in (("bloque_b", "Bloque B (aleatorio)"), ("bloque_a", "Bloque A (riesgo)"), ("combinado", "Combinado")):
-        g = capa_b.get(clave)
-        if not g:
-            continue
-        ic_g = g.get("ic95", {})
-        for vista_k, vista_lbl in (("palabras_ge10", "Palabras (>=10)"), ("tags", "Tags")):
-            m = g[vista_k]
-            ic_v = ic_g.get(vista_k, {})
-            lineas.append(
-                f"| {nombre_g} | {vista_lbl} | "
-                f"{_fmt_ic(m['precision'], ic_v.get('precision'))} | "
-                f"{_fmt_ic(m['recall'], ic_v.get('recall'))} | "
-                f"{_fmt_ic(m['f1'], ic_v.get('f1'))} | "
-                f"{_fmt_ic(m['exactitud'], ic_v.get('exactitud'))} |"
-            )
-
-    comb_ent = capa_b["combinado"]["nivel_entrevista"]
-    lineas.extend(
-        [
-            "",
-            f"- **Nivel entrevista (combinado):** {comb_ent['n_videos_perfectos']}/{capa_b['combinado']['n_videos']} "
-            f"entrevistas sin error ({comb_ent['pct_videos_perfectos']}%) | "
-            f"Error severo (`>= 500` palabras FP o FN): {comb_ent['n_videos_error_severo_500w']} "
-            f"({comb_ent['pct_videos_error_severo_500w']}%).",
-            "",
-            "### Sensibilidad por tratamiento de tags `mixto` (Combinado, vista palabras)",
-            "",
-            "| Escenario | Precision | Recall | F1 |",
-            "|:----------|:----------|:-------|:---|",
-        ]
-    )
-
-    sens = capa_b["combinado"].get("sensibilidad_mixto", {})
-    for esc in ("fraccional", "optimista", "estricto"):
-        if esc not in sens:
-            continue
-        mp = sens[esc].get("palabras_ge10", sens[esc])
-        lineas.append(
-            f"| `{esc}` | {_fmt_pct(mp['precision'])} | {_fmt_pct(mp['recall'])} | {_fmt_pct(mp['f1'])} |"
-        )
-
-    lineas.extend(
-        [
-            "",
-            "---",
-            "",
-            "## 4. Desglose de causas raiz",
-            "",
-            "| Causa raiz | Tags | Palabras (`>= 10` pal./interv.) |",
-            "|:-----------|-----:|--------------------------------:|",
-        ]
-    )
     for causa, info in sorted(causas.items(), key=lambda kv: -kv[1]["palabras_ge10"]):
-        lineas.append(f"| `{causa}` | {info['n_tags']} | {info['palabras_ge10']} |")
+        pal_c = int(info["palabras_ge10"])
+        pct_c = (100.0 * pal_c / total_pal_causas) if total_pal_causas > 0 else 0.0
+        lineas.append(f"| `{causa}` | {info['n_tags']} | {pal_c} | {pct_c:.2f}% |")
 
     peores_tags = sorted(
         [r for r in filas_tags if float(r.get("fp_palabras") or 0) + float(r.get("fn_palabras") or 0) > 0],
@@ -159,7 +109,7 @@ def construir_informe_markdown(
             "",
             "---",
             "",
-            "## 5. Casos criticos y proyeccion hacia censo completo",
+            "## 4. Casos criticos",
             "",
         ]
     )
@@ -180,6 +130,17 @@ def construir_informe_markdown(
 
     lineas.extend(
         [
+            "",
+            "---",
+            "",
+            "## 5. Resumen censal automatico (Capa A — 80 entrevistas) y proyeccion",
+            "",
+            "| Indicador | Valor |",
+            "|:----------|:------|",
+            f"| Universo elegible (`>= 10` pal.) | {capa_a['total_archivos']} entrevistas, {capa_a['total_pares_elegibles']} tags ({capa_a['total_pares_elegibles_cand']} marcados `Es_Candidato == 1`) |",
+            f"| Tags sin mapear | {capa_a['archivos_con_unmapped']} archivos ({capa_a['tags_unmapped_ge100w']} tags `>= 100` pal., {capa_a['palabras_unmapped_ge100w']} pal.) |",
+            f"| Tags exclusivos tras bloque 60 (`head(60)`) | {capa_a['archivos_after60']} archivos ({capa_a['tags_after60_elegibles']} tags elegibles, {capa_a['palabras_after60_elegibles']} pal.) |",
+            f"| Tags vacios y multi-tag | {capa_a['archivos_con_tag_vacio']} archivos con tag vacio ({capa_a['palabras_tag_vacio']} pal.); {capa_a['archivos_multi_cand_tag']} archivos con `> 1` tag candidato |",
             "",
             f"- **Proyeccion censo ({proy.get('videos_restantes_censo', 0)} videos / {proy.get('tags_restantes_censo', 0)} tags restantes):** "
             f"~{proy.get('horas_estimadas_restantes_por_video', 0.0)} h (estimacion por entrevista) / "

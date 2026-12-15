@@ -1,0 +1,17 @@
+video_uid,stem,candidato_id,estrato,criterio_seleccion,n_tags_elegibles,palabras_ge10_total,tp_palabras,fp_palabras,fn_palabras,tn_palabras,precision_palabras,recall_palabras,f1_palabras,tags_erroneos,tags_mixtos,video_perfecto,error_severo_500w,tiempo_anotacion_seg
+VID_01,71_8_cerron,8_cerron,A,riesgo_prioritario:unmapped_ge50w+tag_after60_elig+many_speakers_ge5,8,6001,2214.0,0.0,0.0,3787.0,1.0,1.0,1.0,0,0,True,False,1276.51
+VID_02,35_4_chau,4_chau,B,aleatorio_simple_sin_reemplazo,2,3641,2431.0,0.0,806.67,403.33,1.0,0.750849,0.857697,1,1,False,True,90.89
+VID_03,46_5_jorgeni,5_jorgeni,B,aleatorio_simple_sin_reemplazo,3,9566,7573.0,0.0,661.0,1332.0,1.0,0.919723,0.958183,1,1,False,True,116.05
+VID_04,11_2_rla,2_rla,B,aleatorio_simple_sin_reemplazo,2,4741,3121.0,0.0,1080.0,540.0,1.0,0.742918,0.852499,1,1,False,True,96.29
+VID_05,4_1_keiko,1_keiko,A,riesgo_prioritario:unmapped_ge50w+multi_cand_tag+tag_after60_elig+many_speakers_ge5,12,13278,6699.5,15.5,300.67,6262.33,0.997692,0.957049,0.976948,2,2,False,False,420.57
+VID_06,16_2_rla,2_rla,A,riesgo_prioritario:unmapped_ge50w+multi_cand_tag+tag_after60_elig+many_speakers_ge5,9,8470,4896.0,0.0,287.67,3286.33,1.0,0.944505,0.971461,1,1,False,False,336.78
+VID_07,22_3_carlosal,3_carlosal,A,riesgo_prioritario:unmapped_ge50w+tag_after60_elig+many_speakers_ge5,15,9787,6002.0,0.0,25.0,3760.0,1.0,0.995852,0.997922,1,0,False,False,559.19
+VID_08,38_4_chau,4_chau,A,riesgo_prioritario:multi_cand_tag+many_speakers_ge5,9,10208,3966.67,1728.33,0.0,4513.0,0.696517,1.0,0.821114,1,1,False,True,801.29
+VID_09,59_6_robertosa,6_robertosa,B,aleatorio_simple_sin_reemplazo,2,5434,2905.33,1452.67,0.0,1076.0,0.666667,1.0,0.8,1,1,False,True,145.34
+VID_10,78_8_cerron,8_cerron,B,aleatorio_simple_sin_reemplazo,8,6059,2214.0,0.0,0.0,3845.0,1.0,1.0,1.0,0,0,True,False,302.08
+VID_11,60_6_robertosa,6_robertosa,A,riesgo_prioritario:unmapped_ge50w+low_cand_share+tag_after60_elig+many_speakers_ge5,25,8419,2206.0,0.0,0.0,6213.0,1.0,1.0,1.0,0,0,True,False,706.91
+VID_12,29_3_carlosal,3_carlosal,B,aleatorio_simple_sin_reemplazo,3,6708,852.67,426.33,5409.0,20.0,0.666667,0.136172,0.226152,2,1,False,True,114.05
+VID_13,41_5_jorgeni,5_jorgeni,A,riesgo_prioritario:unmapped_ge50w+tag_after60_elig+many_speakers_ge5,15,9357,5218.0,0.0,452.67,3686.33,1.0,0.920174,0.958428,1,1,False,False,700.23
+VID_14,62_7_cesara,7_cesara,A,riesgo_prioritario:unmapped_ge50w+tag_after60_elig+many_speakers_ge5,11,7433,3697.0,0.0,0.0,3736.0,1.0,1.0,1.0,0,0,True,False,267.05
+VID_15,2_1_keiko,1_keiko,B,aleatorio_simple_sin_reemplazo,13,7814,4417.0,0.0,0.0,3397.0,1.0,1.0,1.0,0,0,True,False,213.81
+VID_16,70_7_cesara,7_cesara,B,aleatorio_simple_sin_reemplazo,11,7101,2422.67,1211.33,0.0,3467.0,0.666667,1.0,0.8,1,1,False,True,269.5

@@ -1,0 +1,618 @@
+{
+  "trazabilidad": {
+    "sha256_manifest": "8ecb6148754ffd4ee9f07059004cb53115965582774df69eb40f2f102e0eb6f0",
+    "archivo_anotacion": "/home/jd/Escritorio/ValidaCandi/ETAPA_2_identificarHab/gold/anot_jd_2026-12-11_n148 (2).json",
+    "sha256_anotacion": "a76f8a5786eca89eb01fcf6c4b4a5efeea668c99087d69cf24e52531545fcf19",
+    "anotador": "jd",
+    "version_guia": "1.0",
+    "fuentes_validadas_ok": true,
+    "parcial": false,
+    "n_bootstrap": 10000,
+    "semilla_bootstrap": 20261201,
+    "fecha_calculo_utc": "2026-12-14T19:11:50Z"
+  },
+  "capa_a_censal": {
+    "total_archivos": 80,
+    "total_intervenciones": 9705,
+    "total_pares_tag": 438,
+    "total_pares_no_vacios": 405,
+    "total_pares_elegibles": 360,
+    "total_pares_elegibles_cand": 86,
+    "total_pares_solo_lt10": 45,
+    "archivos_con_tag_vacio": 33,
+    "interv_tag_vacio": 75,
+    "palabras_tag_vacio": 170,
+    "archivos_after60": 32,
+    "tags_after60_total": 89,
+    "tags_after60_elegibles": 69,
+    "palabras_after60_elegibles": 8737,
+    "archivos_con_unmapped": 35,
+    "tags_unmapped_no_vacios": 118,
+    "tags_unmapped_ge100w": 27,
+    "palabras_unmapped_ge100w": 14500,
+    "archivos_zero_cand": 0,
+    "archivos_multi_cand_tag": 8,
+    "archivos_low_cand_share_25": 3,
+    "filas_cand_filtradas_rol": 0,
+    "por_candidato": {
+      "1_keiko": {
+        "videos": 10,
+        "intervenciones": 1057,
+        "intervenciones_cand": 440,
+        "tags_elegibles": 62,
+        "tags_elegibles_cand": 12,
+        "palabras_total": 74619,
+        "palabras_cand": 40393
+      },
+      "2_rla": {
+        "videos": 10,
+        "intervenciones": 1929,
+        "intervenciones_cand": 910,
+        "tags_elegibles": 30,
+        "tags_elegibles_cand": 10,
+        "palabras_total": 99471,
+        "palabras_cand": 74925
+      },
+      "3_carlosal": {
+        "videos": 10,
+        "intervenciones": 1244,
+        "intervenciones_cand": 574,
+        "tags_elegibles": 44,
+        "tags_elegibles_cand": 11,
+        "palabras_total": 64332,
+        "palabras_cand": 39055
+      },
+      "4_chau": {
+        "videos": 10,
+        "intervenciones": 919,
+        "intervenciones_cand": 434,
+        "tags_elegibles": 35,
+        "tags_elegibles_cand": 12,
+        "palabras_total": 72041,
+        "palabras_cand": 44809
+      },
+      "5_jorgeni": {
+        "videos": 10,
+        "intervenciones": 938,
+        "intervenciones_cand": 424,
+        "tags_elegibles": 34,
+        "tags_elegibles_cand": 10,
+        "palabras_total": 80060,
+        "palabras_cand": 59829
+      },
+      "6_robertosa": {
+        "videos": 10,
+        "intervenciones": 930,
+        "intervenciones_cand": 311,
+        "tags_elegibles": 50,
+        "tags_elegibles_cand": 10,
+        "palabras_total": 64835,
+        "palabras_cand": 36072
+      },
+      "7_cesara": {
+        "videos": 10,
+        "intervenciones": 1797,
+        "intervenciones_cand": 676,
+        "tags_elegibles": 63,
+        "tags_elegibles_cand": 10,
+        "palabras_total": 46811,
+        "palabras_cand": 23592
+      },
+      "8_cerron": {
+        "videos": 10,
+        "intervenciones": 891,
+        "intervenciones_cand": 399,
+        "tags_elegibles": 42,
+        "tags_elegibles_cand": 11,
+        "palabras_total": 57617,
+        "palabras_cand": 33460
+      }
+    }
+  },
+  "capa_b_metricas": {
+    "combinado": {
+      "n_videos": 16,
+      "n_tags_totales": 148,
+      "n_tags_evaluables": 148,
+      "n_tags_no_determinables": 0,
+      "palabras_ge10": {
+        "precision": 0.926387,
+        "recall": 0.870844,
+        "f1": 0.897757,
+        "exactitud": 0.888267,
+        "tp": 60835.833,
+        "fp": 4834.167,
+        "fn": 9022.667,
+        "tn": 49324.333
+      },
+      "tags": {
+        "precision": 0.903509,
+        "recall": 0.774436,
+        "f1": 0.834008,
+        "exactitud": 0.953829,
+        "tp": 17.167,
+        "fp": 1.833,
+        "fn": 5.0,
+        "tn": 124.0
+      },
+      "nivel_entrevista": {
+        "n_videos_perfectos": 5,
+        "pct_videos_perfectos": 31.25,
+        "n_videos_error_severo_500w": 7,
+        "pct_videos_error_severo_500w": 43.75
+      },
+      "ic95": {
+        "palabras_ge10": {
+          "precision": [
+            0.851902,
+            0.98682
+          ],
+          "recall": [
+            0.713844,
+            0.969185
+          ],
+          "f1": [
+            0.798049,
+            0.962247
+          ],
+          "exactitud": [
+            0.778059,
+            0.959439
+          ]
+        },
+        "tags": {
+          "precision": [
+            0.843137,
+            0.960784
+          ],
+          "recall": [
+            0.675325,
+            0.87931
+          ],
+          "f1": [
+            0.767022,
+            0.897196
+          ],
+          "exactitud": [
+            0.914061,
+            0.977643
+          ]
+        }
+      },
+      "sensibilidad_mixto": {
+        "fraccional": {
+          "palabras_ge10": {
+            "precision": 0.926387,
+            "recall": 0.870844,
+            "f1": 0.897757,
+            "exactitud": 0.888267,
+            "tp": 60835.833,
+            "fp": 4834.167,
+            "fn": 9022.667,
+            "tn": 49324.333
+          },
+          "tags": {
+            "precision": 0.903509,
+            "recall": 0.774436,
+            "f1": 0.834008,
+            "exactitud": 0.953829,
+            "tp": 17.167,
+            "fp": 1.833,
+            "fn": 5.0,
+            "tn": 124.0
+          }
+        },
+        "optimista": {
+          "n_videos": 16,
+          "n_tags_totales": 148,
+          "n_tags_evaluables": 148,
+          "n_tags_no_determinables": 0,
+          "palabras_ge10": {
+            "precision": 1.0,
+            "recall": 0.923577,
+            "f1": 0.96027,
+            "exactitud": 0.956183,
+            "tp": 65670.0,
+            "fp": 0.0,
+            "fn": 5434.0,
+            "tn": 52913.0
+          },
+          "tags": {
+            "precision": 1.0,
+            "recall": 0.904762,
+            "f1": 0.95,
+            "exactitud": 0.986486,
+            "tp": 19.0,
+            "fp": 0.0,
+            "fn": 2.0,
+            "tn": 127.0
+          },
+          "nivel_entrevista": {
+            "n_videos_perfectos": 5,
+            "pct_videos_perfectos": 31.25,
+            "n_videos_error_severo_500w": 7,
+            "pct_videos_error_severo_500w": 43.75
+          }
+        },
+        "estricto": {
+          "n_videos": 16,
+          "n_tags_totales": 148,
+          "n_tags_evaluables": 148,
+          "n_tags_no_determinables": 0,
+          "palabras_ge10": {
+            "precision": 0.779397,
+            "recall": 0.798462,
+            "f1": 0.788814,
+            "exactitud": 0.779014,
+            "tp": 51183.0,
+            "fp": 14487.0,
+            "fn": 12919.0,
+            "tn": 45428.0
+          },
+          "tags": {
+            "precision": 0.736842,
+            "recall": 0.636364,
+            "f1": 0.682927,
+            "exactitud": 0.912162,
+            "tp": 14.0,
+            "fp": 5.0,
+            "fn": 8.0,
+            "tn": 121.0
+          },
+          "nivel_entrevista": {
+            "n_videos_perfectos": 5,
+            "pct_videos_perfectos": 31.25,
+            "n_videos_error_severo_500w": 7,
+            "pct_videos_error_severo_500w": 43.75
+          }
+        }
+      }
+    },
+    "bloque_b": {
+      "n_videos": 8,
+      "n_tags_totales": 44,
+      "n_tags_evaluables": 44,
+      "n_tags_no_determinables": 0,
+      "palabras_ge10": {
+        "precision": 0.893536,
+        "recall": 0.765244,
+        "f1": 0.824429,
+        "exactitud": 0.783664,
+        "tp": 25936.667,
+        "fp": 3090.333,
+        "fn": 7956.667,
+        "tn": 14080.333
+      },
+      "tags": {
+        "precision": 0.875,
+        "recall": 0.724138,
+        "f1": 0.792453,
+        "exactitud": 0.916667,
+        "tp": 7.0,
+        "fp": 1.0,
+        "fn": 2.667,
+        "tn": 33.333
+      },
+      "nivel_entrevista": {
+        "n_videos_perfectos": 2,
+        "pct_videos_perfectos": 25.0,
+        "n_videos_error_severo_500w": 6,
+        "pct_videos_error_severo_500w": 75.0
+      },
+      "ic95": {
+        "palabras_ge10": {
+          "precision": [
+            0.765843,
+            0.987914
+          ],
+          "recall": [
+            0.496404,
+            0.958383
+          ],
+          "f1": [
+            0.624201,
+            0.942063
+          ],
+          "exactitud": [
+            0.556609,
+            0.929321
+          ]
+        },
+        "tags": {
+          "precision": [
+            0.75,
+            0.958333
+          ],
+          "recall": [
+            0.588235,
+            0.909091
+          ],
+          "f1": [
+            0.678571,
+            0.897959
+          ],
+          "exactitud": [
+            0.763889,
+            0.973958
+          ]
+        }
+      },
+      "sensibilidad_mixto": {
+        "fraccional": {
+          "palabras_ge10": {
+            "precision": 0.893536,
+            "recall": 0.765244,
+            "f1": 0.824429,
+            "exactitud": 0.783664,
+            "tp": 25936.667,
+            "fp": 3090.333,
+            "fn": 7956.667,
+            "tn": 14080.333
+          },
+          "tags": {
+            "precision": 0.875,
+            "recall": 0.724138,
+            "f1": 0.792453,
+            "exactitud": 0.916667,
+            "tp": 7.0,
+            "fp": 1.0,
+            "fn": 2.667,
+            "tn": 33.333
+          }
+        },
+        "optimista": {
+          "n_videos": 8,
+          "n_tags_totales": 44,
+          "n_tags_evaluables": 44,
+          "n_tags_no_determinables": 0,
+          "palabras_ge10": {
+            "precision": 1.0,
+            "recall": 0.842926,
+            "f1": 0.914769,
+            "exactitud": 0.894074,
+            "tp": 29027.0,
+            "fp": 0.0,
+            "fn": 5409.0,
+            "tn": 16628.0
+          },
+          "tags": {
+            "precision": 1.0,
+            "recall": 0.888889,
+            "f1": 0.941176,
+            "exactitud": 0.977273,
+            "tp": 8.0,
+            "fp": 0.0,
+            "fn": 1.0,
+            "tn": 35.0
+          },
+          "nivel_entrevista": {
+            "n_videos_perfectos": 2,
+            "pct_videos_perfectos": 25.0,
+            "n_videos_error_severo_500w": 6,
+            "pct_videos_error_severo_500w": 75.0
+          }
+        },
+        "estricto": {
+          "n_videos": 8,
+          "n_tags_totales": 44,
+          "n_tags_evaluables": 44,
+          "n_tags_no_determinables": 0,
+          "palabras_ge10": {
+            "precision": 0.680608,
+            "recall": 0.659017,
+            "f1": 0.669638,
+            "exactitud": 0.618263,
+            "tp": 19756.0,
+            "fp": 9271.0,
+            "fn": 10222.0,
+            "tn": 11815.0
+          },
+          "tags": {
+            "precision": 0.625,
+            "recall": 0.555556,
+            "f1": 0.588235,
+            "exactitud": 0.840909,
+            "tp": 5.0,
+            "fp": 3.0,
+            "fn": 4.0,
+            "tn": 32.0
+          },
+          "nivel_entrevista": {
+            "n_videos_perfectos": 2,
+            "pct_videos_perfectos": 25.0,
+            "n_videos_error_severo_500w": 6,
+            "pct_videos_error_severo_500w": 75.0
+          }
+        }
+      }
+    },
+    "bloque_a": {
+      "n_videos": 8,
+      "n_tags_totales": 104,
+      "n_tags_evaluables": 104,
+      "n_tags_no_determinables": 0,
+      "palabras_ge10": {
+        "precision": 0.95241,
+        "recall": 0.97036,
+        "f1": 0.961301,
+        "exactitud": 0.961484,
+        "tp": 34899.167,
+        "fp": 1743.833,
+        "fn": 1066.0,
+        "tn": 35244.0
+      },
+      "tags": {
+        "precision": 0.924242,
+        "recall": 0.813333,
+        "f1": 0.865248,
+        "exactitud": 0.969551,
+        "tp": 10.167,
+        "fp": 0.833,
+        "fn": 2.333,
+        "tn": 90.667
+      },
+      "nivel_entrevista": {
+        "n_videos_perfectos": 3,
+        "pct_videos_perfectos": 37.5,
+        "n_videos_error_severo_500w": 1,
+        "pct_videos_error_severo_500w": 12.5
+      },
+      "ic95": {
+        "palabras_ge10": {
+          "precision": [
+            0.858034,
+            1.0
+          ],
+          "recall": [
+            0.94896,
+            0.990537
+          ],
+          "f1": [
+            0.914607,
+            0.991627
+          ],
+          "exactitud": [
+            0.91696,
+            0.992343
+          ]
+        },
+        "tags": {
+          "precision": [
+            0.871795,
+            1.0
+          ],
+          "recall": [
+            0.685714,
+            0.938462
+          ],
+          "f1": [
+            0.797203,
+            0.945455
+          ],
+          "exactitud": [
+            0.943033,
+            0.990909
+          ]
+        }
+      },
+      "sensibilidad_mixto": {
+        "fraccional": {
+          "palabras_ge10": {
+            "precision": 0.95241,
+            "recall": 0.97036,
+            "f1": 0.961301,
+            "exactitud": 0.961484,
+            "tp": 34899.167,
+            "fp": 1743.833,
+            "fn": 1066.0,
+            "tn": 35244.0
+          },
+          "tags": {
+            "precision": 0.924242,
+            "recall": 0.813333,
+            "f1": 0.865248,
+            "exactitud": 0.969551,
+            "tp": 10.167,
+            "fp": 0.833,
+            "fn": 2.333,
+            "tn": 90.667
+          }
+        },
+        "optimista": {
+          "n_videos": 8,
+          "n_tags_totales": 104,
+          "n_tags_evaluables": 104,
+          "n_tags_no_determinables": 0,
+          "palabras_ge10": {
+            "precision": 1.0,
+            "recall": 0.999318,
+            "f1": 0.999659,
+            "exactitud": 0.999657,
+            "tp": 36643.0,
+            "fp": 0.0,
+            "fn": 25.0,
+            "tn": 36285.0
+          },
+          "tags": {
+            "precision": 1.0,
+            "recall": 0.916667,
+            "f1": 0.956522,
+            "exactitud": 0.990385,
+            "tp": 11.0,
+            "fp": 0.0,
+            "fn": 1.0,
+            "tn": 92.0
+          },
+          "nivel_entrevista": {
+            "n_videos_perfectos": 3,
+            "pct_videos_perfectos": 37.5,
+            "n_videos_error_severo_500w": 1,
+            "pct_videos_error_severo_500w": 12.5
+          }
+        },
+        "estricto": {
+          "n_videos": 8,
+          "n_tags_totales": 104,
+          "n_tags_evaluables": 104,
+          "n_tags_no_determinables": 0,
+          "palabras_ge10": {
+            "precision": 0.857654,
+            "recall": 0.920965,
+            "f1": 0.888182,
+            "exactitud": 0.891533,
+            "tp": 31427.0,
+            "fp": 5216.0,
+            "fn": 2697.0,
+            "tn": 33613.0
+          },
+          "tags": {
+            "precision": 0.818182,
+            "recall": 0.692308,
+            "f1": 0.75,
+            "exactitud": 0.942308,
+            "tp": 9.0,
+            "fp": 2.0,
+            "fn": 4.0,
+            "tn": 89.0
+          },
+          "nivel_entrevista": {
+            "n_videos_perfectos": 3,
+            "pct_videos_perfectos": 37.5,
+            "n_videos_error_severo_500w": 1,
+            "pct_videos_error_severo_500w": 12.5
+          }
+        }
+      }
+    }
+  },
+  "causas_raiz": {
+    "acierto": {
+      "n_tags": 135,
+      "palabras_ge10": 96611
+    },
+    "corte_head60": {
+      "n_tags": 1,
+      "palabras_ge10": 25
+    },
+    "impureza_diarizacion": {
+      "n_tags": 11,
+      "palabras_ge10": 21972
+    },
+    "omision_llm_mapping": {
+      "n_tags": 1,
+      "palabras_ge10": 5409
+    }
+  },
+  "esfuerzo_y_proyeccion_censo": {
+    "videos_cronometrados": 16,
+    "tiempo_total_piloto_seg": 6416.54,
+    "tiempo_total_piloto_min": 106.94,
+    "media_por_video_seg": 401.03,
+    "mediana_por_video_seg": 285.79,
+    "media_por_tag_seg": 43.35,
+    "videos_restantes_censo": 64,
+    "tags_restantes_censo": 212,
+    "horas_estimadas_restantes_por_video": 7.13,
+    "horas_estimadas_restantes_por_tag": 2.55
+  }
+}

@@ -258,4 +258,13 @@ def test_pipeline_metricas_y_reporte_completo(tmp_path: Path) -> None:
         ]
     )
     assert rc2 == 0
-    assert "Informe de Validacion" in out_rep.read_text(encoding="utf-8")
+    rep_txt = out_rep.read_text(encoding="utf-8")
+    assert "Informe de Validacion" in rep_txt
+    assert "Precision [IC 95 %]" in rep_txt
+    assert "Recall [IC 95 %]" in rep_txt
+    assert "F1 [IC 95 %]" in rep_txt
+    assert "Desglose de causas raiz" in rep_txt
+    assert "Casos criticos" in rep_txt
+    assert "Resumen censal" in rep_txt
+    for excluido in ("Bloque B", "Bloque A", "Combinado", "Palabras (>=10)", "Exactitud", "optimista", "estricto", "Sensibilidad"):
+        assert excluido not in rep_txt

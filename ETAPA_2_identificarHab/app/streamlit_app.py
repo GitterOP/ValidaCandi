@@ -194,9 +194,16 @@ def _resolver_dir_clips(
     dir_tmp = Path(tempfile.gettempdir()) / "validacandi_etapa2_clips" / sha[:16]
 
     if zip_subido is not None:
+        zip_key = f"{sha}:{zip_subido.name}:{zip_subido.size}"
+        if st.session_state.get("ultimo_zip_extraido") == zip_key:
+            ok_prev, _ = verificar_directorio_clips(manifest, dir_tmp)
+            if ok_prev:
+                st.session_state["dir_clips_activo"] = str(dir_tmp)
+                return dir_tmp, []
         zip_bytes = zip_subido.getvalue()
         ok_zip, err_zip = extraer_zip_y_verificar(zip_bytes, manifest, dir_tmp)
         if ok_zip:
+            st.session_state["ultimo_zip_extraido"] = zip_key
             st.session_state["dir_clips_activo"] = str(dir_tmp)
             return dir_tmp, []
         return None, err_zip
@@ -261,16 +268,22 @@ def main() -> None:
         st.caption("Validacion de identidad del candidato foco")
 
         zip_subido = st.file_uploader(
-            "Subir ZIP de micro-clips (clips_piloto.zip)",
+            "Subir ZIP de micro-clips (clips_piloto.zip / clips_ampliacion.zip)",
             type=["zip"],
             key="uploader_zip_etapa2",
         )
 
-        manifest_auto = None
         if zip_subido is not None:
-            manifest_auto = autodetectar_manifest_desde_zip(zip_subido.getvalue(), manifests)
-            if manifest_auto is not None:
-                st.session_state["manifest_sha_sel"] = manifest_auto["sha256_manifest"]
+            zip_digest = f"{zip_subido.name}:{zip_subido.size}"
+            if st.session_state.get("ultimo_zip_autodetectado") != zip_digest:
+                manifest_auto = autodetectar_manifest_desde_zip(zip_subido.getvalue(), manifests)
+                if manifest_auto is not None:
+                    st.session_state["lote_activo_sel"] = manifest_auto["sha256_manifest"]
+                    st.session_state["ultimo_zip_autodetectado"] = zip_digest
+                else:
+                    st.error("El ZIP subido no coincide con ningun manifest disponible.")
+        else:
+            st.session_state.pop("ultimo_zip_autodetectado", None)
 
         if len(manifests) > 1:
             etiquetas_m = {
@@ -281,16 +294,14 @@ def main() -> None:
                 for m in manifests
             }
             shas = list(etiquetas_m.keys())
-            sha_sel = st.session_state.get("manifest_sha_sel", shas[0])
-            if sha_sel not in shas:
-                sha_sel = shas[0]
+            if st.session_state.get("lote_activo_sel") not in shas:
+                st.session_state["lote_activo_sel"] = shas[0]
             sha_elegido = st.selectbox(
                 "Lote activo",
                 options=shas,
-                index=shas.index(sha_sel),
+                key="lote_activo_sel",
                 format_func=lambda s: etiquetas_m[s],
             )
-            st.session_state["manifest_sha_sel"] = sha_elegido
             manifest = next(m for m in manifests if m["sha256_manifest"] == sha_elegido)
         else:
             manifest = manifests[0]

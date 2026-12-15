@@ -1,0 +1,1704 @@
+{
+  "version_esquema": "1.0",
+  "version_guia": "1.0",
+  "version_app": "1.0",
+  "sha256_manifest": "8ecb6148754ffd4ee9f07059004cb53115965582774df69eb40f2f102e0eb6f0",
+  "fase": "piloto",
+  "anotador": "jd",
+  "fecha_exportacion_utc": "2026-12-11T03:00:19Z",
+  "progreso": {
+    "total_videos": 16,
+    "videos_completos": 16,
+    "total_tags": 148,
+    "tags_anotados": 148
+  },
+  "videos_tiempo_seg": {
+    "VID_01": 1276.51,
+    "VID_02": 90.89,
+    "VID_03": 116.05,
+    "VID_04": 96.29,
+    "VID_05": 420.57,
+    "VID_06": 336.78,
+    "VID_07": 559.19,
+    "VID_08": 801.29,
+    "VID_09": 145.34,
+    "VID_10": 302.08,
+    "VID_11": 706.91,
+    "VID_12": 114.05,
+    "VID_13": 700.23,
+    "VID_14": 267.05,
+    "VID_15": 213.81,
+    "VID_16": 269.5
+  },
+  "anotaciones": {
+    "VID_01__T01": {
+      "etiqueta": "otro",
+      "microclips_es_candidato": {
+        "VID_01__T01__M1": false,
+        "VID_01__T01__M2": false,
+        "VID_01__T01__M3": false
+      },
+      "motivo_no_determinable": "",
+      "notas": "",
+      "completado": true,
+      "updated_at_utc": "2026-12-11T02:31:56Z"
+    },
+    "VID_01__T02": {
+      "etiqueta": "otro",
+      "microclips_es_candidato": {
+        "VID_01__T02__M1": false,
+        "VID_01__T02__M2": true
+      },
+      "motivo_no_determinable": "",
+      "notas": "",
+      "completado": true,
+      "updated_at_utc": "2026-12-11T02:32:20Z"
+    },
+    "VID_01__T03": {
+      "etiqueta": "otro",
+      "microclips_es_candidato": {
+        "VID_01__T03__M1": true,
+        "VID_01__T03__M2": false,
+        "VID_01__T03__M3": false
+      },
+      "motivo_no_determinable": "",
+      "notas": "",
+      "completado": true,
+      "updated_at_utc": "2026-12-11T02:32:54Z"
+    },
+    "VID_01__T04": {
+      "etiqueta": "otro",
+      "microclips_es_candidato": {
+        "VID_01__T04__M1": false
+      },
+      "motivo_no_determinable": "",
+      "notas": "",
+      "completado": true,
+      "updated_at_utc": "2026-12-11T02:33:00Z"
+    },
+    "VID_01__T05": {
+      "etiqueta": "otro",
+      "microclips_es_candidato": {
+        "VID_01__T05__M1": false,
+        "VID_01__T05__M2": false,
+        "VID_01__T05__M3": false
+      },
+      "motivo_no_determinable": "",
+      "notas": "",
+      "completado": true,
+      "updated_at_utc": "2026-12-11T02:33:11Z"
+    },
+    "VID_01__T06": {
+      "etiqueta": "otro",
+      "microclips_es_candidato": {
+        "VID_01__T06__M1": false,
+        "VID_01__T06__M2": false,
+        "VID_01__T06__M3": false
+      },
+      "motivo_no_determinable": "",
+      "notas": "",
+      "completado": true,
+      "updated_at_utc": "2026-12-11T02:34:48Z"
+    },
+    "VID_01__T07": {
+      "etiqueta": "candidato",
+      "microclips_es_candidato": {
+        "VID_01__T07__M1": false,
+        "VID_01__T07__M2": false,
+        "VID_01__T07__M3": false
+      },
+      "motivo_no_determinable": "",
+      "notas": "",
+      "completado": true,
+      "updated_at_utc": "2026-12-11T02:35:09Z"
+    },
+    "VID_01__T08": {
+      "etiqueta": "otro",
+      "microclips_es_candidato": {
+        "VID_01__T08__M1": false,
+        "VID_01__T08__M2": false,
+        "VID_01__T08__M3": false
+      },
+      "motivo_no_determinable": "",
+      "notas": "",
+      "completado": true,
+      "updated_at_utc": "2026-12-11T02:36:04Z"
+    },
+    "VID_02__T01": {
+      "etiqueta": "mixto",
+      "microclips_es_candidato": {
+        "VID_02__T01__M1": false,
+        "VID_02__T01__M2": true,
+        "VID_02__T01__M3": true
+      },
+      "motivo_no_determinable": "",
+      "notas": "",
+      "completado": true,
+      "updated_at_utc": "2026-12-04T18:24:05Z"
+    },
+    "VID_02__T02": {
+      "etiqueta": "candidato",
+      "microclips_es_candidato": {
+        "VID_02__T02__M1": false,
+        "VID_02__T02__M2": false,
+        "VID_02__T02__M3": false
+      },
+      "motivo_no_determinable": "",
+      "notas": "",
+      "completado": true,
+      "updated_at_utc": "2026-12-04T18:24:32Z"
+    },
+    "VID_03__T01": {
+      "etiqueta": "otro",
+      "microclips_es_candidato": {
+        "VID_03__T01__M1": false
+      },
+      "motivo_no_determinable": "",
+      "notas": "No habla ninguna persona solo se escucha musica",
+      "completado": true,
+      "updated_at_utc": "2026-12-04T18:25:42Z"
+    },
+    "VID_03__T02": {
+      "etiqueta": "candidato",
+      "microclips_es_candidato": {
+        "VID_03__T02__M1": false,
+        "VID_03__T02__M2": false,
+        "VID_03__T02__M3": false
+      },
+      "motivo_no_determinable": "",
+      "notas": "",
+      "completado": true,
+      "updated_at_utc": "2026-12-04T18:26:07Z"
+    },
+    "VID_03__T03": {
+      "etiqueta": "mixto",
+      "microclips_es_candidato": {
+        "VID_03__T03__M1": false,
+        "VID_03__T03__M2": false,
+        "VID_03__T03__M3": true
+      },
+      "motivo_no_determinable": "",
+      "notas": "",
+      "completado": true,
+      "updated_at_utc": "2026-12-04T18:26:24Z"
+    },
+    "VID_04__T01": {
+      "etiqueta": "candidato",
+      "microclips_es_candidato": {
+        "VID_04__T01__M1": false,
+        "VID_04__T01__M2": false,
+        "VID_04__T01__M3": false
+      },
+      "motivo_no_determinable": "",
+      "notas": "",
+      "completado": true,
+      "updated_at_utc": "2026-12-04T18:27:30Z"
+    },
+    "VID_04__T02": {
+      "etiqueta": "mixto",
+      "microclips_es_candidato": {
+        "VID_04__T02__M1": true,
+        "VID_04__T02__M2": false,
+        "VID_04__T02__M3": true
+      },
+      "motivo_no_determinable": "",
+      "notas": "",
+      "completado": true,
+      "updated_at_utc": "2026-12-04T18:28:04Z"
+    },
+    "VID_05__T01": {
+      "etiqueta": "otro",
+      "microclips_es_candidato": {
+        "VID_05__T01__M1": false,
+        "VID_05__T01__M2": false,
+        "VID_05__T01__M3": false
+      },
+      "motivo_no_determinable": "",
+      "notas": "",
+      "completado": true,
+      "updated_at_utc": "2026-12-04T18:29:18Z"
+    },
+    "VID_05__T02": {
+      "etiqueta": "candidato",
+      "microclips_es_candidato": {
+        "VID_05__T02__M1": false,
+        "VID_05__T02__M2": false,
+        "VID_05__T02__M3": false
+      },
+      "motivo_no_determinable": "",
+      "notas": "",
+      "completado": true,
+      "updated_at_utc": "2026-12-04T18:29:52Z"
+    },
+    "VID_05__T03": {
+      "etiqueta": "otro",
+      "microclips_es_candidato": {
+        "VID_05__T03__M1": false
+      },
+      "motivo_no_determinable": "",
+      "notas": "",
+      "completado": true,
+      "updated_at_utc": "2026-12-04T18:30:12Z"
+    },
+    "VID_05__T04": {
+      "etiqueta": "otro",
+      "microclips_es_candidato": {
+        "VID_05__T04__M1": false,
+        "VID_05__T04__M2": false,
+        "VID_05__T04__M3": false
+      },
+      "motivo_no_determinable": "",
+      "notas": "",
+      "completado": true,
+      "updated_at_utc": "2026-12-04T18:30:47Z"
+    },
+    "VID_05__T05": {
+      "etiqueta": "candidato",
+      "microclips_es_candidato": {
+        "VID_05__T05__M1": false,
+        "VID_05__T05__M2": false,
+        "VID_05__T05__M3": false
+      },
+      "motivo_no_determinable": "",
+      "notas": "",
+      "completado": true,
+      "updated_at_utc": "2026-12-04T18:31:23Z"
+    },
+    "VID_05__T06": {
+      "etiqueta": "mixto",
+      "microclips_es_candidato": {
+        "VID_05__T06__M1": false,
+        "VID_05__T06__M2": true
+      },
+      "motivo_no_determinable": "",
+      "notas": "",
+      "completado": true,
+      "updated_at_utc": "2026-12-04T18:31:55Z"
+    },
+    "VID_05__T07": {
+      "etiqueta": "otro",
+      "microclips_es_candidato": {
+        "VID_05__T07__M1": false,
+        "VID_05__T07__M2": false
+      },
+      "motivo_no_determinable": "",
+      "notas": "",
+      "completado": true,
+      "updated_at_utc": "2026-12-04T18:32:51Z"
+    },
+    "VID_05__T08": {
+      "etiqueta": "otro",
+      "microclips_es_candidato": {
+        "VID_05__T08__M1": false
+      },
+      "motivo_no_determinable": "",
+      "notas": "",
+      "completado": true,
+      "updated_at_utc": "2026-12-04T18:33:10Z"
+    },
+    "VID_05__T09": {
+      "etiqueta": "otro",
+      "microclips_es_candidato": {
+        "VID_05__T09__M1": false,
+        "VID_05__T09__M2": false
+      },
+      "motivo_no_determinable": "",
+      "notas": "",
+      "completado": true,
+      "updated_at_utc": "2026-12-04T18:33:28Z"
+    },
+    "VID_05__T10": {
+      "etiqueta": "otro",
+      "microclips_es_candidato": {
+        "VID_05__T10__M1": false,
+        "VID_05__T10__M2": false,
+        "VID_05__T10__M3": false
+      },
+      "motivo_no_determinable": "",
+      "notas": "",
+      "completado": true,
+      "updated_at_utc": "2026-12-04T18:34:09Z"
+    },
+    "VID_05__T11": {
+      "etiqueta": "mixto",
+      "microclips_es_candidato": {
+        "VID_05__T11__M1": false,
+        "VID_05__T11__M2": true,
+        "VID_05__T11__M3": true
+      },
+      "motivo_no_determinable": "",
+      "notas": "",
+      "completado": true,
+      "updated_at_utc": "2026-12-04T18:34:41Z"
+    },
+    "VID_05__T12": {
+      "etiqueta": "otro",
+      "microclips_es_candidato": {
+        "VID_05__T12__M1": false
+      },
+      "motivo_no_determinable": "",
+      "notas": "",
+      "completado": true,
+      "updated_at_utc": "2026-12-04T18:35:02Z"
+    },
+    "VID_06__T01": {
+      "etiqueta": "mixto",
+      "microclips_es_candidato": {
+        "VID_06__T01__M1": false,
+        "VID_06__T01__M2": true,
+        "VID_06__T01__M3": false
+      },
+      "motivo_no_determinable": "",
+      "notas": "",
+      "completado": true,
+      "updated_at_utc": "2026-12-04T18:35:38Z"
+    },
+    "VID_06__T02": {
+      "etiqueta": "otro",
+      "microclips_es_candidato": {
+        "VID_06__T02__M1": false,
+        "VID_06__T02__M2": false
+      },
+      "motivo_no_determinable": "",
+      "notas": "",
+      "completado": true,
+      "updated_at_utc": "2026-12-04T18:36:06Z"
+    },
+    "VID_06__T03": {
+      "etiqueta": "otro",
+      "microclips_es_candidato": {
+        "VID_06__T03__M1": false,
+        "VID_06__T03__M2": false,
+        "VID_06__T03__M3": false
+      },
+      "motivo_no_determinable": "",
+      "notas": "",
+      "completado": true,
+      "updated_at_utc": "2026-12-04T18:36:30Z"
+    },
+    "VID_06__T04": {
+      "etiqueta": "otro",
+      "microclips_es_candidato": {
+        "VID_06__T04__M1": false,
+        "VID_06__T04__M2": false,
+        "VID_06__T04__M3": false
+      },
+      "motivo_no_determinable": "",
+      "notas": "",
+      "completado": true,
+      "updated_at_utc": "2026-12-04T18:37:22Z"
+    },
+    "VID_06__T05": {
+      "etiqueta": "otro",
+      "microclips_es_candidato": {
+        "VID_06__T05__M1": false,
+        "VID_06__T05__M2": false
+      },
+      "motivo_no_determinable": "",
+      "notas": "",
+      "completado": true,
+      "updated_at_utc": "2026-12-04T18:37:41Z"
+    },
+    "VID_06__T06": {
+      "etiqueta": "candidato",
+      "microclips_es_candidato": {
+        "VID_06__T06__M1": false,
+        "VID_06__T06__M2": true,
+        "VID_06__T06__M3": false
+      },
+      "motivo_no_determinable": "",
+      "notas": "",
+      "completado": true,
+      "updated_at_utc": "2026-12-04T18:38:52Z"
+    },
+    "VID_06__T07": {
+      "etiqueta": "otro",
+      "microclips_es_candidato": {
+        "VID_06__T07__M1": false,
+        "VID_06__T07__M2": false,
+        "VID_06__T07__M3": false
+      },
+      "motivo_no_determinable": "",
+      "notas": "",
+      "completado": true,
+      "updated_at_utc": "2026-12-04T18:39:29Z"
+    },
+    "VID_06__T08": {
+      "etiqueta": "otro",
+      "microclips_es_candidato": {
+        "VID_06__T08__M1": false,
+        "VID_06__T08__M2": false,
+        "VID_06__T08__M3": false
+      },
+      "motivo_no_determinable": "",
+      "notas": "",
+      "completado": true,
+      "updated_at_utc": "2026-12-04T18:40:24Z"
+    },
+    "VID_06__T09": {
+      "etiqueta": "otro",
+      "microclips_es_candidato": {
+        "VID_06__T09__M1": false
+      },
+      "motivo_no_determinable": "",
+      "notas": "",
+      "completado": true,
+      "updated_at_utc": "2026-12-04T18:40:39Z"
+    },
+    "VID_07__T01": {
+      "etiqueta": "otro",
+      "microclips_es_candidato": {
+        "VID_07__T01__M1": false,
+        "VID_07__T01__M2": false,
+        "VID_07__T01__M3": false
+      },
+      "motivo_no_determinable": "",
+      "notas": "",
+      "completado": true,
+      "updated_at_utc": "2026-12-04T18:41:54Z"
+    },
+    "VID_07__T02": {
+      "etiqueta": "otro",
+      "microclips_es_candidato": {
+        "VID_07__T02__M1": false,
+        "VID_07__T02__M2": false
+      },
+      "motivo_no_determinable": "",
+      "notas": "",
+      "completado": true,
+      "updated_at_utc": "2026-12-04T18:42:40Z"
+    },
+    "VID_07__T03": {
+      "etiqueta": "otro",
+      "microclips_es_candidato": {
+        "VID_07__T03__M1": false
+      },
+      "motivo_no_determinable": "",
+      "notas": "",
+      "completado": true,
+      "updated_at_utc": "2026-12-04T18:42:46Z"
+    },
+    "VID_07__T04": {
+      "etiqueta": "otro",
+      "microclips_es_candidato": {
+        "VID_07__T04__M1": false
+      },
+      "motivo_no_determinable": "",
+      "notas": "",
+      "completado": true,
+      "updated_at_utc": "2026-12-04T18:43:01Z"
+    },
+    "VID_07__T05": {
+      "etiqueta": "otro",
+      "microclips_es_candidato": {
+        "VID_07__T05__M1": false,
+        "VID_07__T05__M2": false
+      },
+      "motivo_no_determinable": "",
+      "notas": "",
+      "completado": true,
+      "updated_at_utc": "2026-12-04T18:43:12Z"
+    },
+    "VID_07__T06": {
+      "etiqueta": "otro",
+      "microclips_es_candidato": {
+        "VID_07__T06__M1": false
+      },
+      "motivo_no_determinable": "",
+      "notas": "",
+      "completado": true,
+      "updated_at_utc": "2026-12-04T18:43:17Z"
+    },
+    "VID_07__T07": {
+      "etiqueta": "otro",
+      "microclips_es_candidato": {
+        "VID_07__T07__M1": false,
+        "VID_07__T07__M2": false,
+        "VID_07__T07__M3": true
+      },
+      "motivo_no_determinable": "",
+      "notas": "",
+      "completado": true,
+      "updated_at_utc": "2026-12-04T18:43:47Z"
+    },
+    "VID_07__T08": {
+      "etiqueta": "otro",
+      "microclips_es_candidato": {
+        "VID_07__T08__M1": false,
+        "VID_07__T08__M2": false,
+        "VID_07__T08__M3": false
+      },
+      "motivo_no_determinable": "",
+      "notas": "",
+      "completado": true,
+      "updated_at_utc": "2026-12-04T18:44:15Z"
+    },
+    "VID_07__T09": {
+      "etiqueta": "otro",
+      "microclips_es_candidato": {
+        "VID_07__T09__M1": false,
+        "VID_07__T09__M2": false
+      },
+      "motivo_no_determinable": "",
+      "notas": "",
+      "completado": true,
+      "updated_at_utc": "2026-12-04T18:44:34Z"
+    },
+    "VID_07__T10": {
+      "etiqueta": "otro",
+      "microclips_es_candidato": {
+        "VID_07__T10__M1": false,
+        "VID_07__T10__M2": false,
+        "VID_07__T10__M3": false
+      },
+      "motivo_no_determinable": "",
+      "notas": "",
+      "completado": true,
+      "updated_at_utc": "2026-12-04T18:45:15Z"
+    },
+    "VID_07__T11": {
+      "etiqueta": "candidato",
+      "microclips_es_candidato": {
+        "VID_07__T11__M1": false
+      },
+      "motivo_no_determinable": "",
+      "notas": "",
+      "completado": true,
+      "updated_at_utc": "2026-12-04T18:45:20Z"
+    },
+    "VID_07__T12": {
+      "etiqueta": "otro",
+      "microclips_es_candidato": {
+        "VID_07__T12__M1": false,
+        "VID_07__T12__M2": false,
+        "VID_07__T12__M3": false
+      },
+      "motivo_no_determinable": "",
+      "notas": "",
+      "completado": true,
+      "updated_at_utc": "2026-12-04T18:45:53Z"
+    },
+    "VID_07__T13": {
+      "etiqueta": "otro",
+      "microclips_es_candidato": {
+        "VID_07__T13__M1": false
+      },
+      "motivo_no_determinable": "",
+      "notas": "",
+      "completado": true,
+      "updated_at_utc": "2026-12-04T18:46:00Z"
+    },
+    "VID_07__T14": {
+      "etiqueta": "candidato",
+      "microclips_es_candidato": {
+        "VID_07__T14__M1": false,
+        "VID_07__T14__M2": false,
+        "VID_07__T14__M3": false
+      },
+      "motivo_no_determinable": "",
+      "notas": "",
+      "completado": true,
+      "updated_at_utc": "2026-12-04T18:49:06Z"
+    },
+    "VID_07__T15": {
+      "etiqueta": "otro",
+      "microclips_es_candidato": {
+        "VID_07__T15__M1": false
+      },
+      "motivo_no_determinable": "",
+      "notas": "",
+      "completado": true,
+      "updated_at_utc": "2026-12-04T18:49:44Z"
+    },
+    "VID_08__T01": {
+      "etiqueta": "otro",
+      "microclips_es_candidato": {
+        "VID_08__T01__M1": false
+      },
+      "motivo_no_determinable": "",
+      "notas": "",
+      "completado": true,
+      "updated_at_utc": "2026-12-04T18:50:57Z"
+    },
+    "VID_08__T02": {
+      "etiqueta": "otro",
+      "microclips_es_candidato": {
+        "VID_08__T02__M1": false,
+        "VID_08__T02__M2": false,
+        "VID_08__T02__M3": false
+      },
+      "motivo_no_determinable": "",
+      "notas": "",
+      "completado": true,
+      "updated_at_utc": "2026-12-04T18:53:16Z"
+    },
+    "VID_08__T03": {
+      "etiqueta": "otro",
+      "microclips_es_candidato": {
+        "VID_08__T03__M1": false,
+        "VID_08__T03__M2": false
+      },
+      "motivo_no_determinable": "",
+      "notas": "",
+      "completado": true,
+      "updated_at_utc": "2026-12-04T18:54:15Z"
+    },
+    "VID_08__T04": {
+      "etiqueta": "otro",
+      "microclips_es_candidato": {
+        "VID_08__T04__M1": false,
+        "VID_08__T04__M2": false,
+        "VID_08__T04__M3": false
+      },
+      "motivo_no_determinable": "",
+      "notas": "",
+      "completado": true,
+      "updated_at_utc": "2026-12-04T18:54:54Z"
+    },
+    "VID_08__T05": {
+      "etiqueta": "candidato",
+      "microclips_es_candidato": {
+        "VID_08__T05__M1": false,
+        "VID_08__T05__M2": false,
+        "VID_08__T05__M3": false
+      },
+      "motivo_no_determinable": "",
+      "notas": "",
+      "completado": true,
+      "updated_at_utc": "2026-12-04T18:55:35Z"
+    },
+    "VID_08__T06": {
+      "etiqueta": "otro",
+      "microclips_es_candidato": {
+        "VID_08__T06__M1": false,
+        "VID_08__T06__M2": false,
+        "VID_08__T06__M3": false
+      },
+      "motivo_no_determinable": "",
+      "notas": "",
+      "completado": true,
+      "updated_at_utc": "2026-12-04T18:55:58Z"
+    },
+    "VID_08__T07": {
+      "etiqueta": "otro",
+      "microclips_es_candidato": {
+        "VID_08__T07__M1": false,
+        "VID_08__T07__M2": false,
+        "VID_08__T07__M3": false
+      },
+      "motivo_no_determinable": "",
+      "notas": "",
+      "completado": true,
+      "updated_at_utc": "2026-12-04T19:01:35Z"
+    },
+    "VID_08__T08": {
+      "etiqueta": "otro",
+      "microclips_es_candidato": {
+        "VID_08__T08__M1": false,
+        "VID_08__T08__M2": false,
+        "VID_08__T08__M3": false
+      },
+      "motivo_no_determinable": "",
+      "notas": "",
+      "completado": true,
+      "updated_at_utc": "2026-12-04T19:02:37Z"
+    },
+    "VID_08__T09": {
+      "etiqueta": "mixto",
+      "microclips_es_candidato": {
+        "VID_08__T09__M1": true,
+        "VID_08__T09__M2": false,
+        "VID_08__T09__M3": true
+      },
+      "motivo_no_determinable": "",
+      "notas": "",
+      "completado": true,
+      "updated_at_utc": "2026-12-04T19:03:17Z"
+    },
+    "VID_09__T01": {
+      "etiqueta": "otro",
+      "microclips_es_candidato": {
+        "VID_09__T01__M1": false,
+        "VID_09__T01__M2": false,
+        "VID_09__T01__M3": false
+      },
+      "motivo_no_determinable": "",
+      "notas": "",
+      "completado": true,
+      "updated_at_utc": "2026-12-08T23:30:25Z"
+    },
+    "VID_09__T02": {
+      "etiqueta": "mixto",
+      "microclips_es_candidato": {
+        "VID_09__T02__M1": true,
+        "VID_09__T02__M2": false,
+        "VID_09__T02__M3": true
+      },
+      "motivo_no_determinable": "",
+      "notas": "",
+      "completado": true,
+      "updated_at_utc": "2026-12-08T23:31:16Z"
+    },
+    "VID_10__T01": {
+      "etiqueta": "candidato",
+      "microclips_es_candidato": {
+        "VID_10__T01__M1": false,
+        "VID_10__T01__M2": false,
+        "VID_10__T01__M3": false
+      },
+      "motivo_no_determinable": "",
+      "notas": "",
+      "completado": true,
+      "updated_at_utc": "2026-12-08T23:32:27Z"
+    },
+    "VID_10__T02": {
+      "etiqueta": "otro",
+      "microclips_es_candidato": {
+        "VID_10__T02__M1": false,
+        "VID_10__T02__M2": false,
+        "VID_10__T02__M3": false
+      },
+      "motivo_no_determinable": "",
+      "notas": "",
+      "completado": true,
+      "updated_at_utc": "2026-12-08T23:33:14Z"
+    },
+    "VID_10__T03": {
+      "etiqueta": "otro",
+      "microclips_es_candidato": {
+        "VID_10__T03__M1": false,
+        "VID_10__T03__M2": false,
+        "VID_10__T03__M3": false
+      },
+      "motivo_no_determinable": "",
+      "notas": "",
+      "completado": true,
+      "updated_at_utc": "2026-12-08T23:33:31Z"
+    },
+    "VID_10__T04": {
+      "etiqueta": "otro",
+      "microclips_es_candidato": {
+        "VID_10__T04__M1": false,
+        "VID_10__T04__M2": false,
+        "VID_10__T04__M3": false
+      },
+      "motivo_no_determinable": "",
+      "notas": "",
+      "completado": true,
+      "updated_at_utc": "2026-12-08T23:34:36Z"
+    },
+    "VID_10__T05": {
+      "etiqueta": "otro",
+      "microclips_es_candidato": {
+        "VID_10__T05__M1": false,
+        "VID_10__T05__M2": false,
+        "VID_10__T05__M3": false
+      },
+      "motivo_no_determinable": "",
+      "notas": "",
+      "completado": true,
+      "updated_at_utc": "2026-12-08T23:34:47Z"
+    },
+    "VID_10__T06": {
+      "etiqueta": "otro",
+      "microclips_es_candidato": {
+        "VID_10__T06__M1": false,
+        "VID_10__T06__M2": false,
+        "VID_10__T06__M3": false
+      },
+      "motivo_no_determinable": "",
+      "notas": "",
+      "completado": true,
+      "updated_at_utc": "2026-12-08T23:35:15Z"
+    },
+    "VID_10__T07": {
+      "etiqueta": "otro",
+      "microclips_es_candidato": {
+        "VID_10__T07__M1": false
+      },
+      "motivo_no_determinable": "",
+      "notas": "",
+      "completado": true,
+      "updated_at_utc": "2026-12-08T23:35:31Z"
+    },
+    "VID_10__T08": {
+      "etiqueta": "otro",
+      "microclips_es_candidato": {
+        "VID_10__T08__M1": false,
+        "VID_10__T08__M2": false,
+        "VID_10__T08__M3": false
+      },
+      "motivo_no_determinable": "",
+      "notas": "",
+      "completado": true,
+      "updated_at_utc": "2026-12-08T23:36:30Z"
+    },
+    "VID_11__T01": {
+      "etiqueta": "otro",
+      "microclips_es_candidato": {
+        "VID_11__T01__M1": false,
+        "VID_11__T01__M2": false,
+        "VID_11__T01__M3": false
+      },
+      "motivo_no_determinable": "",
+      "notas": "",
+      "completado": true,
+      "updated_at_utc": "2026-12-08T23:37:14Z"
+    },
+    "VID_11__T02": {
+      "etiqueta": "otro",
+      "microclips_es_candidato": {
+        "VID_11__T02__M1": false,
+        "VID_11__T02__M2": false,
+        "VID_11__T02__M3": false
+      },
+      "motivo_no_determinable": "",
+      "notas": "",
+      "completado": true,
+      "updated_at_utc": "2026-12-08T23:37:37Z"
+    },
+    "VID_11__T03": {
+      "etiqueta": "otro",
+      "microclips_es_candidato": {
+        "VID_11__T03__M1": false,
+        "VID_11__T03__M2": false,
+        "VID_11__T03__M3": false
+      },
+      "motivo_no_determinable": "",
+      "notas": "",
+      "completado": true,
+      "updated_at_utc": "2026-12-08T23:37:56Z"
+    },
+    "VID_11__T04": {
+      "etiqueta": "otro",
+      "microclips_es_candidato": {
+        "VID_11__T04__M1": false,
+        "VID_11__T04__M2": false,
+        "VID_11__T04__M3": false
+      },
+      "motivo_no_determinable": "",
+      "notas": "",
+      "completado": true,
+      "updated_at_utc": "2026-12-08T23:38:48Z"
+    },
+    "VID_11__T05": {
+      "etiqueta": "otro",
+      "microclips_es_candidato": {
+        "VID_11__T05__M1": false
+      },
+      "motivo_no_determinable": "",
+      "notas": "",
+      "completado": true,
+      "updated_at_utc": "2026-12-10T15:34:40Z"
+    },
+    "VID_11__T06": {
+      "etiqueta": "otro",
+      "microclips_es_candidato": {
+        "VID_11__T06__M1": false,
+        "VID_11__T06__M2": false
+      },
+      "motivo_no_determinable": "",
+      "notas": "",
+      "completado": true,
+      "updated_at_utc": "2026-12-10T15:34:58Z"
+    },
+    "VID_11__T07": {
+      "etiqueta": "otro",
+      "microclips_es_candidato": {
+        "VID_11__T07__M1": false,
+        "VID_11__T07__M2": false,
+        "VID_11__T07__M3": false
+      },
+      "motivo_no_determinable": "",
+      "notas": "",
+      "completado": true,
+      "updated_at_utc": "2026-12-10T15:35:55Z"
+    },
+    "VID_11__T08": {
+      "etiqueta": "otro",
+      "microclips_es_candidato": {
+        "VID_11__T08__M1": false,
+        "VID_11__T08__M2": false
+      },
+      "motivo_no_determinable": "",
+      "notas": "",
+      "completado": true,
+      "updated_at_utc": "2026-12-10T15:36:42Z"
+    },
+    "VID_11__T09": {
+      "etiqueta": "otro",
+      "microclips_es_candidato": {
+        "VID_11__T09__M1": false
+      },
+      "motivo_no_determinable": "",
+      "notas": "",
+      "completado": true,
+      "updated_at_utc": "2026-12-10T15:37:04Z"
+    },
+    "VID_11__T10": {
+      "etiqueta": "otro",
+      "microclips_es_candidato": {
+        "VID_11__T10__M1": false
+      },
+      "motivo_no_determinable": "",
+      "notas": "",
+      "completado": true,
+      "updated_at_utc": "2026-12-10T15:37:12Z"
+    },
+    "VID_11__T11": {
+      "etiqueta": "otro",
+      "microclips_es_candidato": {
+        "VID_11__T11__M1": false,
+        "VID_11__T11__M2": false
+      },
+      "motivo_no_determinable": "",
+      "notas": "",
+      "completado": true,
+      "updated_at_utc": "2026-12-10T15:37:20Z"
+    },
+    "VID_11__T12": {
+      "etiqueta": "candidato",
+      "microclips_es_candidato": {
+        "VID_11__T12__M1": false,
+        "VID_11__T12__M2": false,
+        "VID_11__T12__M3": false
+      },
+      "motivo_no_determinable": "",
+      "notas": "",
+      "completado": true,
+      "updated_at_utc": "2026-12-10T15:38:13Z"
+    },
+    "VID_11__T13": {
+      "etiqueta": "otro",
+      "microclips_es_candidato": {
+        "VID_11__T13__M1": false,
+        "VID_11__T13__M2": false,
+        "VID_11__T13__M3": false
+      },
+      "motivo_no_determinable": "",
+      "notas": "",
+      "completado": true,
+      "updated_at_utc": "2026-12-10T15:38:38Z"
+    },
+    "VID_11__T14": {
+      "etiqueta": "otro",
+      "microclips_es_candidato": {
+        "VID_11__T14__M1": false,
+        "VID_11__T14__M2": false,
+        "VID_11__T14__M3": false
+      },
+      "motivo_no_determinable": "",
+      "notas": "",
+      "completado": true,
+      "updated_at_utc": "2026-12-10T15:39:29Z"
+    },
+    "VID_11__T15": {
+      "etiqueta": "otro",
+      "microclips_es_candidato": {
+        "VID_11__T15__M1": false,
+        "VID_11__T15__M2": false,
+        "VID_11__T15__M3": false
+      },
+      "motivo_no_determinable": "",
+      "notas": "",
+      "completado": true,
+      "updated_at_utc": "2026-12-10T15:39:59Z"
+    },
+    "VID_11__T16": {
+      "etiqueta": "otro",
+      "microclips_es_candidato": {
+        "VID_11__T16__M1": false,
+        "VID_11__T16__M2": false
+      },
+      "motivo_no_determinable": "",
+      "notas": "",
+      "completado": true,
+      "updated_at_utc": "2026-12-10T15:40:10Z"
+    },
+    "VID_11__T17": {
+      "etiqueta": "otro",
+      "microclips_es_candidato": {
+        "VID_11__T17__M1": false,
+        "VID_11__T17__M2": false,
+        "VID_11__T17__M3": false
+      },
+      "motivo_no_determinable": "",
+      "notas": "",
+      "completado": true,
+      "updated_at_utc": "2026-12-10T15:40:45Z"
+    },
+    "VID_11__T18": {
+      "etiqueta": "otro",
+      "microclips_es_candidato": {
+        "VID_11__T18__M1": false,
+        "VID_11__T18__M2": false,
+        "VID_11__T18__M3": false
+      },
+      "motivo_no_determinable": "",
+      "notas": "",
+      "completado": true,
+      "updated_at_utc": "2026-12-10T15:41:17Z"
+    },
+    "VID_11__T19": {
+      "etiqueta": "otro",
+      "microclips_es_candidato": {
+        "VID_11__T19__M1": false,
+        "VID_11__T19__M2": false,
+        "VID_11__T19__M3": false
+      },
+      "motivo_no_determinable": "",
+      "notas": "Propaganda",
+      "completado": true,
+      "updated_at_utc": "2026-12-10T15:42:10Z"
+    },
+    "VID_11__T20": {
+      "etiqueta": "otro",
+      "microclips_es_candidato": {
+        "VID_11__T20__M1": false
+      },
+      "motivo_no_determinable": "",
+      "notas": "",
+      "completado": true,
+      "updated_at_utc": "2026-12-10T15:42:17Z"
+    },
+    "VID_11__T21": {
+      "etiqueta": "otro",
+      "microclips_es_candidato": {
+        "VID_11__T21__M1": false,
+        "VID_11__T21__M2": false
+      },
+      "motivo_no_determinable": "",
+      "notas": "",
+      "completado": true,
+      "updated_at_utc": "2026-12-10T15:42:27Z"
+    },
+    "VID_11__T22": {
+      "etiqueta": "otro",
+      "microclips_es_candidato": {
+        "VID_11__T22__M1": false,
+        "VID_11__T22__M2": false
+      },
+      "motivo_no_determinable": "",
+      "notas": "",
+      "completado": true,
+      "updated_at_utc": "2026-12-10T15:42:42Z"
+    },
+    "VID_11__T23": {
+      "etiqueta": "otro",
+      "microclips_es_candidato": {
+        "VID_11__T23__M1": false,
+        "VID_11__T23__M2": false,
+        "VID_11__T23__M3": false
+      },
+      "motivo_no_determinable": "",
+      "notas": "",
+      "completado": true,
+      "updated_at_utc": "2026-12-10T15:43:08Z"
+    },
+    "VID_11__T24": {
+      "etiqueta": "otro",
+      "microclips_es_candidato": {
+        "VID_11__T24__M1": false
+      },
+      "motivo_no_determinable": "",
+      "notas": "",
+      "completado": true,
+      "updated_at_utc": "2026-12-10T15:43:19Z"
+    },
+    "VID_11__T25": {
+      "etiqueta": "otro",
+      "microclips_es_candidato": {
+        "VID_11__T25__M1": false
+      },
+      "motivo_no_determinable": "",
+      "notas": "",
+      "completado": true,
+      "updated_at_utc": "2026-12-10T15:43:27Z"
+    },
+    "VID_12__T01": {
+      "etiqueta": "candidato",
+      "microclips_es_candidato": {
+        "VID_12__T01__M1": false,
+        "VID_12__T01__M2": false,
+        "VID_12__T01__M3": false
+      },
+      "motivo_no_determinable": "",
+      "notas": "",
+      "completado": true,
+      "updated_at_utc": "2026-12-10T15:44:34Z"
+    },
+    "VID_12__T02": {
+      "etiqueta": "otro",
+      "microclips_es_candidato": {
+        "VID_12__T02__M1": false
+      },
+      "motivo_no_determinable": "",
+      "notas": "Imitacion ",
+      "completado": true,
+      "updated_at_utc": "2026-12-10T15:44:55Z"
+    },
+    "VID_12__T03": {
+      "etiqueta": "mixto",
+      "microclips_es_candidato": {
+        "VID_12__T03__M1": true,
+        "VID_12__T03__M2": false,
+        "VID_12__T03__M3": true
+      },
+      "motivo_no_determinable": "",
+      "notas": "",
+      "completado": true,
+      "updated_at_utc": "2026-12-10T15:45:20Z"
+    },
+    "VID_13__T01": {
+      "etiqueta": "candidato",
+      "microclips_es_candidato": {
+        "VID_13__T01__M1": false,
+        "VID_13__T01__M2": false,
+        "VID_13__T01__M3": false
+      },
+      "motivo_no_determinable": "",
+      "notas": "",
+      "completado": true,
+      "updated_at_utc": "2026-12-11T02:40:53Z"
+    },
+    "VID_13__T02": {
+      "etiqueta": "otro",
+      "microclips_es_candidato": {
+        "VID_13__T02__M1": false
+      },
+      "motivo_no_determinable": "",
+      "notas": "",
+      "completado": true,
+      "updated_at_utc": "2026-12-11T02:41:12Z"
+    },
+    "VID_13__T03": {
+      "etiqueta": "otro",
+      "microclips_es_candidato": {
+        "VID_13__T03__M1": false,
+        "VID_13__T03__M2": false
+      },
+      "motivo_no_determinable": "",
+      "notas": "Es una propaganda ",
+      "completado": true,
+      "updated_at_utc": "2026-12-11T02:41:35Z"
+    },
+    "VID_13__T04": {
+      "etiqueta": "otro",
+      "microclips_es_candidato": {
+        "VID_13__T04__M1": false,
+        "VID_13__T04__M2": false,
+        "VID_13__T04__M3": false
+      },
+      "motivo_no_determinable": "",
+      "notas": "",
+      "completado": true,
+      "updated_at_utc": "2026-12-11T02:42:18Z"
+    },
+    "VID_13__T05": {
+      "etiqueta": "otro",
+      "microclips_es_candidato": {
+        "VID_13__T05__M1": false,
+        "VID_13__T05__M2": false,
+        "VID_13__T05__M3": false
+      },
+      "motivo_no_determinable": "",
+      "notas": "",
+      "completado": true,
+      "updated_at_utc": "2026-12-11T02:42:48Z"
+    },
+    "VID_13__T06": {
+      "etiqueta": "otro",
+      "microclips_es_candidato": {
+        "VID_13__T06__M1": false,
+        "VID_13__T06__M2": false
+      },
+      "motivo_no_determinable": "",
+      "notas": "",
+      "completado": true,
+      "updated_at_utc": "2026-12-11T02:43:34Z"
+    },
+    "VID_13__T07": {
+      "etiqueta": "otro",
+      "microclips_es_candidato": {
+        "VID_13__T07__M1": false,
+        "VID_13__T07__M2": false,
+        "VID_13__T07__M3": false
+      },
+      "motivo_no_determinable": "",
+      "notas": "",
+      "completado": true,
+      "updated_at_utc": "2026-12-11T02:44:06Z"
+    },
+    "VID_13__T08": {
+      "etiqueta": "otro",
+      "microclips_es_candidato": {
+        "VID_13__T08__M1": false
+      },
+      "motivo_no_determinable": "",
+      "notas": "",
+      "completado": true,
+      "updated_at_utc": "2026-12-11T02:45:48Z"
+    },
+    "VID_13__T09": {
+      "etiqueta": "otro",
+      "microclips_es_candidato": {
+        "VID_13__T09__M1": false,
+        "VID_13__T09__M2": false
+      },
+      "motivo_no_determinable": "",
+      "notas": "",
+      "completado": true,
+      "updated_at_utc": "2026-12-11T02:46:02Z"
+    },
+    "VID_13__T10": {
+      "etiqueta": "otro",
+      "microclips_es_candidato": {
+        "VID_13__T10__M1": false
+      },
+      "motivo_no_determinable": "",
+      "notas": "",
+      "completado": true,
+      "updated_at_utc": "2026-12-11T02:46:14Z"
+    },
+    "VID_13__T11": {
+      "etiqueta": "otro",
+      "microclips_es_candidato": {
+        "VID_13__T11__M1": false,
+        "VID_13__T11__M2": false
+      },
+      "motivo_no_determinable": "",
+      "notas": "",
+      "completado": true,
+      "updated_at_utc": "2026-12-11T02:46:28Z"
+    },
+    "VID_13__T12": {
+      "etiqueta": "otro",
+      "microclips_es_candidato": {
+        "VID_13__T12__M1": false,
+        "VID_13__T12__M2": false,
+        "VID_13__T12__M3": false
+      },
+      "motivo_no_determinable": "",
+      "notas": "",
+      "completado": true,
+      "updated_at_utc": "2026-12-11T02:46:56Z"
+    },
+    "VID_13__T13": {
+      "etiqueta": "otro",
+      "microclips_es_candidato": {
+        "VID_13__T13__M1": false
+      },
+      "motivo_no_determinable": "",
+      "notas": "",
+      "completado": true,
+      "updated_at_utc": "2026-12-11T02:47:06Z"
+    },
+    "VID_13__T14": {
+      "etiqueta": "mixto",
+      "microclips_es_candidato": {
+        "VID_13__T14__M1": false,
+        "VID_13__T14__M2": true,
+        "VID_13__T14__M3": false
+      },
+      "motivo_no_determinable": "",
+      "notas": "",
+      "completado": true,
+      "updated_at_utc": "2026-12-11T02:47:29Z"
+    },
+    "VID_13__T15": {
+      "etiqueta": "otro",
+      "microclips_es_candidato": {
+        "VID_13__T15__M1": false
+      },
+      "motivo_no_determinable": "",
+      "notas": "",
+      "completado": true,
+      "updated_at_utc": "2026-12-11T02:47:39Z"
+    },
+    "VID_14__T01": {
+      "etiqueta": "otro",
+      "microclips_es_candidato": {
+        "VID_14__T01__M1": false,
+        "VID_14__T01__M2": false,
+        "VID_14__T01__M3": false
+      },
+      "motivo_no_determinable": "",
+      "notas": "",
+      "completado": true,
+      "updated_at_utc": "2026-12-11T02:49:13Z"
+    },
+    "VID_14__T02": {
+      "etiqueta": "otro",
+      "microclips_es_candidato": {
+        "VID_14__T02__M1": false
+      },
+      "motivo_no_determinable": "",
+      "notas": "",
+      "completado": true,
+      "updated_at_utc": "2026-12-11T02:49:24Z"
+    },
+    "VID_14__T03": {
+      "etiqueta": "otro",
+      "microclips_es_candidato": {
+        "VID_14__T03__M1": false
+      },
+      "motivo_no_determinable": "",
+      "notas": "",
+      "completado": true,
+      "updated_at_utc": "2026-12-11T02:49:36Z"
+    },
+    "VID_14__T04": {
+      "etiqueta": "otro",
+      "microclips_es_candidato": {
+        "VID_14__T04__M1": false,
+        "VID_14__T04__M2": false,
+        "VID_14__T04__M3": false
+      },
+      "motivo_no_determinable": "",
+      "notas": "",
+      "completado": true,
+      "updated_at_utc": "2026-12-11T02:50:07Z"
+    },
+    "VID_14__T05": {
+      "etiqueta": "otro",
+      "microclips_es_candidato": {
+        "VID_14__T05__M1": false,
+        "VID_14__T05__M2": false,
+        "VID_14__T05__M3": false
+      },
+      "motivo_no_determinable": "",
+      "notas": "",
+      "completado": true,
+      "updated_at_utc": "2026-12-11T02:50:28Z"
+    },
+    "VID_14__T06": {
+      "etiqueta": "otro",
+      "microclips_es_candidato": {
+        "VID_14__T06__M1": false,
+        "VID_14__T06__M2": false
+      },
+      "motivo_no_determinable": "",
+      "notas": "",
+      "completado": true,
+      "updated_at_utc": "2026-12-11T02:50:49Z"
+    },
+    "VID_14__T07": {
+      "etiqueta": "candidato",
+      "microclips_es_candidato": {
+        "VID_14__T07__M1": false,
+        "VID_14__T07__M2": false,
+        "VID_14__T07__M3": false
+      },
+      "motivo_no_determinable": "",
+      "notas": "",
+      "completado": true,
+      "updated_at_utc": "2026-12-11T02:50:59Z"
+    },
+    "VID_14__T08": {
+      "etiqueta": "otro",
+      "microclips_es_candidato": {
+        "VID_14__T08__M1": false
+      },
+      "motivo_no_determinable": "",
+      "notas": "",
+      "completado": true,
+      "updated_at_utc": "2026-12-11T02:51:28Z"
+    },
+    "VID_14__T09": {
+      "etiqueta": "otro",
+      "microclips_es_candidato": {
+        "VID_14__T09__M1": false
+      },
+      "motivo_no_determinable": "",
+      "notas": "",
+      "completado": true,
+      "updated_at_utc": "2026-12-11T02:51:40Z"
+    },
+    "VID_14__T10": {
+      "etiqueta": "otro",
+      "microclips_es_candidato": {
+        "VID_14__T10__M1": false
+      },
+      "motivo_no_determinable": "",
+      "notas": "",
+      "completado": true,
+      "updated_at_utc": "2026-12-11T02:51:46Z"
+    },
+    "VID_14__T11": {
+      "etiqueta": "otro",
+      "microclips_es_candidato": {
+        "VID_14__T11__M1": false,
+        "VID_14__T11__M2": false,
+        "VID_14__T11__M3": false
+      },
+      "motivo_no_determinable": "",
+      "notas": "",
+      "completado": true,
+      "updated_at_utc": "2026-12-11T02:51:56Z"
+    },
+    "VID_15__T01": {
+      "etiqueta": "otro",
+      "microclips_es_candidato": {
+        "VID_15__T01__M1": false,
+        "VID_15__T01__M2": false,
+        "VID_15__T01__M3": false
+      },
+      "motivo_no_determinable": "",
+      "notas": "",
+      "completado": true,
+      "updated_at_utc": "2026-12-11T02:52:58Z"
+    },
+    "VID_15__T02": {
+      "etiqueta": "otro",
+      "microclips_es_candidato": {
+        "VID_15__T02__M1": false,
+        "VID_15__T02__M2": false,
+        "VID_15__T02__M3": false
+      },
+      "motivo_no_determinable": "",
+      "notas": "",
+      "completado": true,
+      "updated_at_utc": "2026-12-11T02:53:26Z"
+    },
+    "VID_15__T03": {
+      "etiqueta": "otro",
+      "microclips_es_candidato": {
+        "VID_15__T03__M1": false,
+        "VID_15__T03__M2": false,
+        "VID_15__T03__M3": false
+      },
+      "motivo_no_determinable": "",
+      "notas": "",
+      "completado": true,
+      "updated_at_utc": "2026-12-11T02:53:51Z"
+    },
+    "VID_15__T04": {
+      "etiqueta": "otro",
+      "microclips_es_candidato": {
+        "VID_15__T04__M1": false
+      },
+      "motivo_no_determinable": "",
+      "notas": "",
+      "completado": true,
+      "updated_at_utc": "2026-12-11T02:54:04Z"
+    },
+    "VID_15__T05": {
+      "etiqueta": "otro",
+      "microclips_es_candidato": {
+        "VID_15__T05__M1": false,
+        "VID_15__T05__M2": false
+      },
+      "motivo_no_determinable": "",
+      "notas": "",
+      "completado": true,
+      "updated_at_utc": "2026-12-11T02:54:14Z"
+    },
+    "VID_15__T06": {
+      "etiqueta": "otro",
+      "microclips_es_candidato": {
+        "VID_15__T06__M1": false
+      },
+      "motivo_no_determinable": "",
+      "notas": "",
+      "completado": true,
+      "updated_at_utc": "2026-12-11T02:54:24Z"
+    },
+    "VID_15__T07": {
+      "etiqueta": "otro",
+      "microclips_es_candidato": {
+        "VID_15__T07__M1": false
+      },
+      "motivo_no_determinable": "",
+      "notas": "",
+      "completado": true,
+      "updated_at_utc": "2026-12-11T02:54:28Z"
+    },
+    "VID_15__T08": {
+      "etiqueta": "otro",
+      "microclips_es_candidato": {
+        "VID_15__T08__M1": false
+      },
+      "motivo_no_determinable": "",
+      "notas": "",
+      "completado": true,
+      "updated_at_utc": "2026-12-11T02:54:34Z"
+    },
+    "VID_15__T09": {
+      "etiqueta": "otro",
+      "microclips_es_candidato": {
+        "VID_15__T09__M1": false
+      },
+      "motivo_no_determinable": "",
+      "notas": "",
+      "completado": true,
+      "updated_at_utc": "2026-12-11T02:54:42Z"
+    },
+    "VID_15__T10": {
+      "etiqueta": "otro",
+      "microclips_es_candidato": {
+        "VID_15__T10__M1": false
+      },
+      "motivo_no_determinable": "",
+      "notas": "",
+      "completado": true,
+      "updated_at_utc": "2026-12-11T02:54:45Z"
+    },
+    "VID_15__T11": {
+      "etiqueta": "otro",
+      "microclips_es_candidato": {
+        "VID_15__T11__M1": false
+      },
+      "motivo_no_determinable": "",
+      "notas": "",
+      "completado": true,
+      "updated_at_utc": "2026-12-11T02:55:02Z"
+    },
+    "VID_15__T12": {
+      "etiqueta": "otro",
+      "microclips_es_candidato": {
+        "VID_15__T12__M1": false
+      },
+      "motivo_no_determinable": "",
+      "notas": "",
+      "completado": true,
+      "updated_at_utc": "2026-12-11T02:55:07Z"
+    },
+    "VID_15__T13": {
+      "etiqueta": "candidato",
+      "microclips_es_candidato": {
+        "VID_15__T13__M1": false,
+        "VID_15__T13__M2": false,
+        "VID_15__T13__M3": false
+      },
+      "motivo_no_determinable": "",
+      "notas": "",
+      "completado": true,
+      "updated_at_utc": "2026-12-11T02:55:36Z"
+    },
+    "VID_16__T01": {
+      "etiqueta": "otro",
+      "microclips_es_candidato": {
+        "VID_16__T01__M1": false
+      },
+      "motivo_no_determinable": "",
+      "notas": "",
+      "completado": true,
+      "updated_at_utc": "2026-12-11T02:56:05Z"
+    },
+    "VID_16__T02": {
+      "etiqueta": "mixto",
+      "microclips_es_candidato": {
+        "VID_16__T02__M1": false,
+        "VID_16__T02__M2": true,
+        "VID_16__T02__M3": true
+      },
+      "motivo_no_determinable": "",
+      "notas": "",
+      "completado": true,
+      "updated_at_utc": "2026-12-11T02:56:24Z"
+    },
+    "VID_16__T03": {
+      "etiqueta": "otro",
+      "microclips_es_candidato": {
+        "VID_16__T03__M1": false,
+        "VID_16__T03__M2": false,
+        "VID_16__T03__M3": false
+      },
+      "motivo_no_determinable": "",
+      "notas": "",
+      "completado": true,
+      "updated_at_utc": "2026-12-11T02:56:53Z"
+    },
+    "VID_16__T04": {
+      "etiqueta": "otro",
+      "microclips_es_candidato": {
+        "VID_16__T04__M1": false
+      },
+      "motivo_no_determinable": "",
+      "notas": "",
+      "completado": true,
+      "updated_at_utc": "2026-12-11T02:57:01Z"
+    },
+    "VID_16__T05": {
+      "etiqueta": "otro",
+      "microclips_es_candidato": {
+        "VID_16__T05__M1": false,
+        "VID_16__T05__M2": false,
+        "VID_16__T05__M3": false
+      },
+      "motivo_no_determinable": "",
+      "notas": "",
+      "completado": true,
+      "updated_at_utc": "2026-12-11T02:57:33Z"
+    },
+    "VID_16__T06": {
+      "etiqueta": "otro",
+      "microclips_es_candidato": {
+        "VID_16__T06__M1": false,
+        "VID_16__T06__M2": false,
+        "VID_16__T06__M3": false
+      },
+      "motivo_no_determinable": "",
+      "notas": "",
+      "completado": true,
+      "updated_at_utc": "2026-12-11T02:58:27Z"
+    },
+    "VID_16__T07": {
+      "etiqueta": "otro",
+      "microclips_es_candidato": {
+        "VID_16__T07__M1": false,
+        "VID_16__T07__M2": false,
+        "VID_16__T07__M3": false
+      },
+      "motivo_no_determinable": "",
+      "notas": "",
+      "completado": true,
+      "updated_at_utc": "2026-12-11T02:58:52Z"
+    },
+    "VID_16__T08": {
+      "etiqueta": "otro",
+      "microclips_es_candidato": {
+        "VID_16__T08__M1": false,
+        "VID_16__T08__M2": false,
+        "VID_16__T08__M3": false
+      },
+      "motivo_no_determinable": "",
+      "notas": "",
+      "completado": true,
+      "updated_at_utc": "2026-12-11T02:59:09Z"
+    },
+    "VID_16__T09": {
+      "etiqueta": "otro",
+      "microclips_es_candidato": {
+        "VID_16__T09__M1": false,
+        "VID_16__T09__M2": false,
+        "VID_16__T09__M3": false
+      },
+      "motivo_no_determinable": "",
+      "notas": "",
+      "completado": true,
+      "updated_at_utc": "2026-12-11T02:59:44Z"
+    },
+    "VID_16__T10": {
+      "etiqueta": "otro",
+      "microclips_es_candidato": {
+        "VID_16__T10__M1": false
+      },
+      "motivo_no_determinable": "",
+      "notas": "",
+      "completado": true,
+      "updated_at_utc": "2026-12-11T03:00:06Z"
+    },
+    "VID_16__T11": {
+      "etiqueta": "otro",
+      "microclips_es_candidato": {
+        "VID_16__T11__M1": false,
+        "VID_16__T11__M2": false
+      },
+      "motivo_no_determinable": "",
+      "notas": "",
+      "completado": true,
+      "updated_at_utc": "2026-12-11T03:00:18Z"
+    }
+  }
+}

@@ -23,8 +23,9 @@ DIR_CLIPS_LOCAL_DEFAULT = _ETAPA_DIR / "muestreo" / "clips"
 
 _ORDEN_FASES = {
     "piloto": 0,
-    "censo_restante": 1,
-    "censo": 2,
+    "ampliacion": 1,
+    "censo_restante": 2,
+    "censo": 3,
 }
 
 

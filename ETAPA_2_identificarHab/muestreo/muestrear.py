@@ -113,12 +113,40 @@ def _seleccionar_entrevistas_piloto(
     return seleccionadas
 
 
+def _seleccionar_entrevistas_ampliacion(
+    entrevistas: list[dict[str, Any]],
+    stems_excluir: set[str],
+    semilla: int,
+    videos_por_candidato: int,
+) -> list[tuple[dict[str, Any], str, str]]:
+    """Selecciona ``videos_por_candidato`` aleatorios por candidato excluyendo el piloto."""
+    rng = random.Random(semilla + 31)
+    por_candidato: dict[str, list[dict[str, Any]]] = {}
+    for ent in entrevistas:
+        if ent["stem"] not in stems_excluir:
+            por_candidato.setdefault(ent["candidato_id"], []).append(ent)
+
+    seleccionadas: list[tuple[dict[str, Any], str, str]] = []
+    for cid in sorted(por_candidato):
+        pool = sorted(por_candidato[cid], key=lambda e: e["stem"])
+        if len(pool) < videos_por_candidato:
+            raise ValueError(
+                f"Candidato {cid} solo tiene {len(pool)} entrevistas restantes (< {videos_por_candidato})."
+            )
+        elegidos = rng.sample(pool, videos_por_candidato)
+        for ent in sorted(elegidos, key=lambda e: e["stem"]):
+            seleccionadas.append((ent, "B", "ampliacion_aleatoria_sin_reemplazo"))
+
+    return seleccionadas
+
+
 def construir_manifest(
     repo_fuente: Path,
     modo: str = "piloto",
     semilla: int = 20261201,
     videos_b: int = 1,
     videos_a: int = 1,
+    videos_por_candidato: int = 3,
     max_microclips: int = 3,
     duracion_clip: float = 10.0,
     duracion_max_completa: float = 12.0,
@@ -126,12 +154,31 @@ def construir_manifest(
     min_palabras: int = 10,
     manifest_piloto_excluir: Path | None = None,
 ) -> dict[str, Any]:
-    """Construye el manifest completo para ``piloto``, ``censo_restante`` o ``censo``."""
+    """Construye el manifest completo para ``piloto``, ``ampliacion``, ``censo_restante`` o ``censo``."""
     entrevistas = _recolectar_entrevistas_emparejadas(repo_fuente, min_palabras=min_palabras)
+    offset_vid = 0
+    sha_excluido = ""
 
     if modo == "piloto":
         elegidas = _seleccionar_entrevistas_piloto(
             entrevistas, semilla=semilla, videos_b=videos_b, videos_a=videos_a
+        )
+    elif modo == "ampliacion":
+        if manifest_piloto_excluir is None or not manifest_piloto_excluir.is_file():
+            raise FileNotFoundError(
+                "El modo 'ampliacion' requiere --manifest-piloto con un archivo valido."
+            )
+        with manifest_piloto_excluir.open("r", encoding="utf-8") as fh:
+            mp = json.load(fh)
+        validar_manifest(mp, verificar_hash=False)
+        stems_piloto = {v["stem"] for v in mp["videos"]}
+        offset_vid = len(mp["videos"])
+        sha_excluido = str(mp.get("sha256_manifest") or "")
+        elegidas = _seleccionar_entrevistas_ampliacion(
+            entrevistas,
+            stems_excluir=stems_piloto,
+            semilla=semilla,
+            videos_por_candidato=videos_por_candidato,
         )
     elif modo == "censo":
         elegidas = [(e, "CENSO", "censo_completo") for e in sorted(entrevistas, key=lambda x: x["stem"])]
@@ -158,7 +205,7 @@ def construir_manifest(
     total_microclips = 0
 
     for idx_v, (ent, estrato, criterio) in enumerate(elegidas_barajadas, start=1):
-        video_uid = f"VID_{idx_v:02d}"
+        video_uid = f"VID_{offset_vid + idx_v:02d}"
         stem = ent["stem"]
         ruta_csv = ent["ruta_csv"]
         ruta_json = ent["ruta_json"]
@@ -249,6 +296,8 @@ def construir_manifest(
         "parametros": {
             "videos_b_por_candidato": videos_b if modo == "piloto" else 0,
             "videos_a_por_candidato": videos_a if modo == "piloto" else 0,
+            "videos_por_candidato": videos_por_candidato if modo == "ampliacion" else 0,
+            "manifest_excluido_sha256": sha_excluido,
             "min_palabras_intervencion": min_palabras,
             "max_microclips_por_tag": max_microclips,
             "duracion_clip_s": duracion_clip,
@@ -271,13 +320,14 @@ def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
     parser.add_argument("--salida", type=Path, default=SALIDA_DEFAULT)
     parser.add_argument(
         "--modo",
-        choices=["piloto", "censo_restante", "censo"],
+        choices=["piloto", "ampliacion", "censo_restante", "censo"],
         default="piloto",
     )
     parser.add_argument("--manifest-piloto", type=Path, default=None)
     parser.add_argument("--semilla", type=int, default=20261201)
     parser.add_argument("--videos-b", type=int, default=1)
     parser.add_argument("--videos-a", type=int, default=1)
+    parser.add_argument("--videos-por-candidato", type=int, default=3)
     parser.add_argument("--max-microclips", type=int, default=3)
     parser.add_argument("--duracion-clip", type=float, default=10.0)
     parser.add_argument("--duracion-max-completa", type=float, default=12.0)
@@ -297,6 +347,9 @@ def main(argv: list[str] | None = None) -> int:
     if args.modo == "piloto" and (args.videos_b + args.videos_a) < 1:
         print("ERROR: El modo piloto requiere al menos 1 video por candidato.")
         return 2
+    if args.modo == "ampliacion" and args.videos_por_candidato < 1:
+        print("ERROR: El modo ampliacion requiere al menos 1 video por candidato.")
+        return 2
 
     try:
         manifest = construir_manifest(
@@ -305,6 +358,7 @@ def main(argv: list[str] | None = None) -> int:
             semilla=args.semilla,
             videos_b=args.videos_b,
             videos_a=args.videos_a,
+            videos_por_candidato=args.videos_por_candidato,
             max_microclips=args.max_microclips,
             duracion_clip=args.duracion_clip,
             duracion_max_completa=args.duracion_max_completa,

@@ -1,0 +1,4266 @@
+{
+  "version_esquema": "1.0",
+  "fase": "ampliacion",
+  "fecha_generacion": "2026-12-14T19:31:06Z",
+  "semilla": 20261201,
+  "repositorio_fuente": "/home/jd/Escritorio/CodeCursos",
+  "parametros": {
+    "videos_b_por_candidato": 0,
+    "videos_a_por_candidato": 0,
+    "videos_por_candidato": 3,
+    "manifest_excluido_sha256": "8ecb6148754ffd4ee9f07059004cb53115965582774df69eb40f2f102e0eb6f0",
+    "min_palabras_intervencion": 10,
+    "max_microclips_por_tag": 3,
+    "duracion_clip_s": 10.0,
+    "duracion_max_completa_s": 12.0,
+    "duracion_min_s": 2.0
+  },
+  "resumen_muestra": {
+    "total_videos": 24,
+    "bloque_b": 24,
+    "bloque_a": 0,
+    "total_tags_elegibles": 84,
+    "total_microclips": 211,
+    "total_referencias_voz": 16
+  },
+  "videos": [
+    {
+      "video_uid": "VID_17",
+      "orden_anotacion": 1,
+      "stem": "37_4_chau",
+      "video_id": 37,
+      "candidato_id": "4_chau",
+      "candidato_nombre": "Alfonso López Chau",
+      "estrato": "B",
+      "criterio_seleccion": "ampliacion_aleatoria_sin_reemplazo",
+      "riesgos_detectados": [],
+      "csv_relpath": "Resultados/Consolidado/37_4_chau.csv",
+      "json_relpath": "Resultados/Diario/37_4_chau.json",
+      "wav_relpath": "Resultados/Audios/37_4_chau.wav",
+      "sha256_csv": "3d0195e5f1732a95f651af8c6af5cb7aac89be4edbb6ed6fb55ac5e080bf2dec",
+      "sha256_json": "4d7cd34734b9ff1b82eb4e2bff379ebf99bde69667ab841a9540fb2b3d609065",
+      "sha256_wav": "9a8381bd150a11f6d521ed14dcc0704050177e3efd3fd8cd3aca82b532563efe",
+      "duracion_audio_s": 1752.939,
+      "n_intervenciones_total": 34,
+      "n_tags_elegibles": 3,
+      "tags": [
+        {
+          "tag_uid": "VID_17__T01",
+          "alias_ui": "Hablante 1",
+          "speaker_tag": "SPEAKER_01",
+          "n_interv_total": 15,
+          "n_interv_ge10": 13,
+          "palabras_total": 485,
+          "palabras_ge10": 476,
+          "first_block_idx": 0,
+          "pred_speaker_name": "León Moya (Periodista/Conductor)",
+          "pred_es_candidato": 0,
+          "microclips": [
+            {
+              "clip_uid": "VID_17__T01__M1",
+              "posicion": "inicio",
+              "id_intervencion": 0,
+              "t_inicio": 3.457,
+              "t_fin": 13.457,
+              "duracion": 10.0,
+              "texto_clip": "el ritmo que has tenido, ¿verdad? ¿Te has ido? ¿No has dormido? ¿Te has ido a Quillabamba? ¿Has regresado? ¿Te has ido al sur? ¿Estás acá de vuelta? O",
+              "archivo_clip": "VID_17__T01__M1.mp3",
+              "sha256_clip": "d58d80385d7bd799cc3d270ec95f5124d4e56b155f6772184005c98b55b73b7c"
+            },
+            {
+              "clip_uid": "VID_17__T01__M2",
+              "posicion": "medio",
+              "id_intervencion": 14,
+              "t_inicio": 810.58,
+              "t_fin": 819.542,
+              "duracion": 8.962,
+              "texto_clip": "Pero claro, claro, porque además ya es otra dinámica, ¿no? Por ejemplo, ahora yo veo tu discurso y digo, estaba muy cansado, pero escuché lo que dijiste ahora en el evento de mujeres.",
+              "archivo_clip": "VID_17__T01__M2.mp3",
+              "sha256_clip": "344503988c5552cc128e002ae54bf26fdd2726b70b4d23c035f47e0170fd5163"
+            },
+            {
+              "clip_uid": "VID_17__T01__M3",
+              "posicion": "fin",
+              "id_intervencion": 32,
+              "t_inicio": 1618.214,
+              "t_fin": 1625.64,
+              "duracion": 7.426,
+              "texto_clip": "Pero, este... Faltan cinco semanas en esa derecha que a pesar de todo no cae. Tampoco sube, no baja, porque están así.",
+              "archivo_clip": "VID_17__T01__M3.mp3",
+              "sha256_clip": "740c875ceca79b0b687936f2c0e4ff585d82daf1142871c97af4de6a6204d465"
+            }
+          ]
+        },
+        {
+          "tag_uid": "VID_17__T02",
+          "alias_ui": "Hablante 2",
+          "speaker_tag": "SPEAKER_03",
+          "n_interv_total": 2,
+          "n_interv_ge10": 1,
+          "palabras_total": 21,
+          "palabras_ge10": 19,
+          "first_block_idx": 20,
+          "pred_speaker_name": "Participante (Nombre no identificado en el texto)",
+          "pred_es_candidato": 0,
+          "microclips": [
+            {
+              "clip_uid": "VID_17__T02__M1",
+              "posicion": "inicio",
+              "id_intervencion": 22,
+              "t_inicio": 1117.708,
+              "t_fin": 1124.215,
+              "duracion": 6.507,
+              "texto_clip": "No deberé florecer a mis hijos. ¿Te imaginas? Además, los hijos tuvieron que ver cómo mataban a sus padres.",
+              "archivo_clip": "VID_17__T02__M1.mp3",
+              "sha256_clip": "d42e55d355abd5588246a769b05876cc7f111e404f203fc00bae23800a2df003"
+            }
+          ]
+        },
+        {
+          "tag_uid": "VID_17__T03",
+          "alias_ui": "Hablante 3",
+          "speaker_tag": "SPEAKER_02",
+          "n_interv_total": 17,
+          "n_interv_ge10": 16,
+          "palabras_total": 3412,
+          "palabras_ge10": 3408,
+          "first_block_idx": 1,
+          "pred_speaker_name": "Luis López Chau (Candidato Ahora Nación / Profesor de Ciencias Políticas)",
+          "pred_es_candidato": 1,
+          "microclips": [
+            {
+              "clip_uid": "VID_17__T03__M1",
+              "posicion": "inicio",
+              "id_intervencion": 1,
+              "t_inicio": 68.183,
+              "t_fin": 78.183,
+              "duracion": 10.0,
+              "texto_clip": "ir de Cusco a la convención y la gente estaba parada en distintos puntos que no estaban...",
+              "archivo_clip": "VID_17__T03__M1.mp3",
+              "sha256_clip": "740b4ba1339e1412786f808070e306f13d7fbc89fd1b9b008c83ef6a7642e40f"
+            },
+            {
+              "clip_uid": "VID_17__T03__M2",
+              "posicion": "medio",
+              "id_intervencion": 17,
+              "t_inicio": 876.602,
+              "t_fin": 886.602,
+              "duracion": 10.0,
+              "texto_clip": "el candidato a la región, hablando de ellos, habló un profesor que hacía de maestro de ceremonia, salió del libreto y habló",
+              "archivo_clip": "VID_17__T03__M2.mp3",
+              "sha256_clip": "b92f9b7db3987f17afc8d7e5849badf8cb6f88cabffcbbc38d52dd999d2d425e"
+            },
+            {
+              "clip_uid": "VID_17__T03__M3",
+              "posicion": "fin",
+              "id_intervencion": 33,
+              "t_inicio": 1684.51,
+              "t_fin": 1694.51,
+              "duracion": 10.0,
+              "texto_clip": "al pueblo a hacer lo mismo porque sigue el ejemplo y por eso se dice que envilecer el alma de un pueblo es peor que robar una",
+              "archivo_clip": "VID_17__T03__M3.mp3",
+              "sha256_clip": "a2966e21ca5f2b4f06654f26ee25184f3514da5e8be6975f0a210bbb762e00ca"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "video_uid": "VID_18",
+      "orden_anotacion": 2,
+      "stem": "74_8_cerron",
+      "video_id": 74,
+      "candidato_id": "8_cerron",
+      "candidato_nombre": "Vladimir Cerrón",
+      "estrato": "B",
+      "criterio_seleccion": "ampliacion_aleatoria_sin_reemplazo",
+      "riesgos_detectados": [
+        "unmapped_ge50w",
+        "tag_after60_elig"
+      ],
+      "csv_relpath": "Resultados/Consolidado/74_8_cerron.csv",
+      "json_relpath": "Resultados/Diario/74_8_cerron.json",
+      "wav_relpath": "Resultados/Audios/74_8_cerron.wav",
+      "sha256_csv": "ecccf37c747d0490f496746a1f42235c289de402639566795d80b237e69a395e",
+      "sha256_json": "53808bba9065b76773499deff4191733710dc616c33befcc03087e31e8eda715",
+      "sha256_wav": "721da34c34f71c0f31c674bb690bc04560dc2448eb17e36d3bc64548fc53b4c6",
+      "duracion_audio_s": 1586.283,
+      "n_intervenciones_total": 74,
+      "n_tags_elegibles": 3,
+      "tags": [
+        {
+          "tag_uid": "VID_18__T01",
+          "alias_ui": "Hablante 1",
+          "speaker_tag": "SPEAKER_00",
+          "n_interv_total": 37,
+          "n_interv_ge10": 31,
+          "palabras_total": 1477,
+          "palabras_ge10": 1436,
+          "first_block_idx": 0,
+          "pred_speaker_name": "Periodista (Entrevistadora)",
+          "pred_es_candidato": 0,
+          "microclips": [
+            {
+              "clip_uid": "VID_18__T01__M1",
+              "posicion": "inicio",
+              "id_intervencion": 0,
+              "t_inicio": 0.009,
+              "t_fin": 4.192,
+              "duracion": 4.183,
+              "texto_clip": "Muy buenas noches y gracias reiteradas por estar con nosotros esta noche.",
+              "archivo_clip": "VID_18__T01__M1.mp3",
+              "sha256_clip": "1766bb4e1df047c6a0979c321d4f2143258b4aaa224ed40b5d24664f537eb8cc"
+            },
+            {
+              "clip_uid": "VID_18__T01__M2",
+              "posicion": "medio",
+              "id_intervencion": 40,
+              "t_inicio": 477.586,
+              "t_fin": 482.711,
+              "duracion": 5.125,
+              "texto_clip": "¿De qué depende que llegue el momento preciso? Porque entiendo que el Poder Judicial ha ampliado la investigación en su contra.",
+              "archivo_clip": "VID_18__T01__M2.mp3",
+              "sha256_clip": "5d4531ce8c7a606ef616a9a77fa35f9a87ba1b76ca6c2b425fbf800f41fd31dc"
+            },
+            {
+              "clip_uid": "VID_18__T01__M3",
+              "posicion": "fin",
+              "id_intervencion": 73,
+              "t_inicio": 1574.318,
+              "t_fin": 1585.787,
+              "duracion": 11.469,
+              "texto_clip": "De acuerdo, yo le agradezco su participación en el programa. Ha sido Vladimir Serrón, candidato a la presidencia de la República por Perú Libre. Muchas gracias y buenas noches. Muchísimas gracias a usted. Buenas noches. Buenas noches.",
+              "archivo_clip": "VID_18__T01__M3.mp3",
+              "sha256_clip": "9e1ade60bc7ffeae71a2a47be286ce426cd06c81f091bfdef38349aab2d10dd3"
+            }
+          ]
+        },
+        {
+          "tag_uid": "VID_18__T02",
+          "alias_ui": "Hablante 2",
+          "speaker_tag": "SPEAKER_01",
+          "n_interv_total": 36,
+          "n_interv_ge10": 32,
+          "palabras_total": 1691,
+          "palabras_ge10": 1674,
+          "first_block_idx": 1,
+          "pred_speaker_name": "Vladimir Cerrón (Presidente de Perú Libre / Candidato a la Presidencia)",
+          "pred_es_candidato": 1,
+          "microclips": [
+            {
+              "clip_uid": "VID_18__T02__M1",
+              "posicion": "inicio",
+              "id_intervencion": 1,
+              "t_inicio": 5.293,
+              "t_fin": 9.016,
+              "duracion": 3.723,
+              "texto_clip": "A usted, muy buenas noches señorita periodista y un saludo a todo el pueblo peruano.",
+              "archivo_clip": "VID_18__T02__M1.mp3",
+              "sha256_clip": "cc28805dd11b695f929fe7135872cf8d48fc3b17c06c30c29cdea608ede7b5a9"
+            },
+            {
+              "clip_uid": "VID_18__T02__M2",
+              "posicion": "medio",
+              "id_intervencion": 39,
+              "t_inicio": 471.721,
+              "t_fin": 477.266,
+              "duracion": 5.545,
+              "texto_clip": "En este momento no. Más adelante hará el momento preciso para explicarlo.",
+              "archivo_clip": "VID_18__T02__M2.mp3",
+              "sha256_clip": "c616228658e88285575b37ce055d986af1d7a1613a60f982dfb06ebe57205213"
+            },
+            {
+              "clip_uid": "VID_18__T02__M3",
+              "posicion": "fin",
+              "id_intervencion": 72,
+              "t_inicio": 1551.758,
+              "t_fin": 1561.758,
+              "duracion": 10.0,
+              "texto_clip": "que no es así. Y también descarto cualquier ayuda de la Policía Nacional del Perú. Entonces, eso es la realidad y que el partido se",
+              "archivo_clip": "VID_18__T02__M3.mp3",
+              "sha256_clip": "596fa54bbed87ffe49e655775d8bb48f3699894fb991d64939b7b0c4b180144c"
+            }
+          ]
+        },
+        {
+          "tag_uid": "VID_18__T03",
+          "alias_ui": "Hablante 3",
+          "speaker_tag": "SPEAKER_02",
+          "n_interv_total": 1,
+          "n_interv_ge10": 1,
+          "palabras_total": 58,
+          "palabras_ge10": 58,
+          "first_block_idx": 60,
+          "pred_speaker_name": "SPEAKER_02",
+          "pred_es_candidato": 0,
+          "microclips": [
+            {
+              "clip_uid": "VID_18__T03__M1",
+              "posicion": "inicio",
+              "id_intervencion": 60,
+              "t_inicio": 1082.469,
+              "t_fin": 1092.469,
+              "duracion": 10.0,
+              "texto_clip": "escuchar. Soy",
+              "archivo_clip": "VID_18__T03__M1.mp3",
+              "sha256_clip": "a8d1ac061c914638cb2025e5f90643eb24c62c98fea886866bf92391763c98b0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "video_uid": "VID_19",
+      "orden_anotacion": 3,
+      "stem": "64_7_cesara",
+      "video_id": 64,
+      "candidato_id": "7_cesara",
+      "candidato_nombre": "César Acuña",
+      "estrato": "B",
+      "criterio_seleccion": "ampliacion_aleatoria_sin_reemplazo",
+      "riesgos_detectados": [
+        "many_speakers_ge5"
+      ],
+      "csv_relpath": "Resultados/Consolidado/64_7_cesara.csv",
+      "json_relpath": "Resultados/Diario/64_7_cesara.json",
+      "wav_relpath": "Resultados/Audios/64_7_cesara.wav",
+      "sha256_csv": "e192ab9ed4636847c07c1db44c74a5b265e696b3894871634078438cd3c98598",
+      "sha256_json": "d52e3a176d32c69b6274724cca1539d53678d572143b1b5ac05f77afcf531f9a",
+      "sha256_wav": "f2de1f9c33b68398a5925e54c9e3fa723af0d8ef0c4bdd220b68864a6d7a3ae2",
+      "duracion_audio_s": 593.2,
+      "n_intervenciones_total": 43,
+      "n_tags_elegibles": 7,
+      "tags": [
+        {
+          "tag_uid": "VID_19__T01",
+          "alias_ui": "Hablante 1",
+          "speaker_tag": "SPEAKER_02",
+          "n_interv_total": 2,
+          "n_interv_ge10": 2,
+          "palabras_total": 38,
+          "palabras_ge10": 38,
+          "first_block_idx": 3,
+          "pred_speaker_name": "Apoyante de Acuña",
+          "pred_es_candidato": 0,
+          "microclips": [
+            {
+              "clip_uid": "VID_19__T01__M1",
+              "posicion": "inicio",
+              "id_intervencion": 3,
+              "t_inicio": 25.065,
+              "t_fin": 33.589,
+              "duracion": 8.524,
+              "texto_clip": "El presente y el futuro del país. Es cierto. Gente, Acuña, el único presidente, el único futuro presidente que va a pensar realmente en los jóvenes.",
+              "archivo_clip": "VID_19__T01__M1.mp3",
+              "sha256_clip": "f917272064cb84ced78c3994d6f4e3e25a0e3e5cdcfde795932869bff0538174"
+            },
+            {
+              "clip_uid": "VID_19__T01__M2",
+              "posicion": "fin",
+              "id_intervencion": 23,
+              "t_inicio": 316.37,
+              "t_fin": 320.633,
+              "duracion": 4.263,
+              "texto_clip": "Claro, más bien yo no sabía que pagaba el señor Acuña, avísenme.",
+              "archivo_clip": "VID_19__T01__M2.mp3",
+              "sha256_clip": "b27f6ff221970cb429b3369b5ebc42a8c961dc163627ad8f17a9ef503b94a571"
+            }
+          ]
+        },
+        {
+          "tag_uid": "VID_19__T02",
+          "alias_ui": "Hablante 2",
+          "speaker_tag": "SPEAKER_03",
+          "n_interv_total": 2,
+          "n_interv_ge10": 1,
+          "palabras_total": 56,
+          "palabras_ge10": 54,
+          "first_block_idx": 25,
+          "pred_speaker_name": "Joven Participante",
+          "pred_es_candidato": 0,
+          "microclips": [
+            {
+              "clip_uid": "VID_19__T02__M1",
+              "posicion": "inicio",
+              "id_intervencion": 31,
+              "t_inicio": 418.046,
+              "t_fin": 428.046,
+              "duracion": 10.0,
+              "texto_clip": "alguna gratificación, algún bono de casa que podamos tener? Porque yo personalmente este año... ¡Hasta que aseguras tu bono! ¡Hasta que aseguras tu casa! ¡Hasta",
+              "archivo_clip": "VID_19__T02__M1.mp3",
+              "sha256_clip": "da1a09514cff4376a8ece0a9cb4bb5e6665d1212d409bce1190f46eed8f7a197"
+            }
+          ]
+        },
+        {
+          "tag_uid": "VID_19__T03",
+          "alias_ui": "Hablante 3",
+          "speaker_tag": "SPEAKER_00",
+          "n_interv_total": 1,
+          "n_interv_ge10": 1,
+          "palabras_total": 42,
+          "palabras_ge10": 42,
+          "first_block_idx": 21,
+          "pred_speaker_name": "Entrevistador (Pregunta sobre influencers)",
+          "pred_es_candidato": 0,
+          "microclips": [
+            {
+              "clip_uid": "VID_19__T03__M1",
+              "posicion": "inicio",
+              "id_intervencion": 21,
+              "t_inicio": 295.11,
+              "t_fin": 305.11,
+              "duracion": 10.0,
+              "texto_clip": "Sacha? ¿Cuánto usted le está dando a Sacha por...? Quizás esta publicidad, ¿no? ¿O cuánto es lo que usted también le está pagando a otros streamers o influencers que",
+              "archivo_clip": "VID_19__T03__M1.mp3",
+              "sha256_clip": "343f7aa7718dee2efc1b7059f10a4b43e8a3310af7b068c25fb6657e0004c223"
+            }
+          ]
+        },
+        {
+          "tag_uid": "VID_19__T04",
+          "alias_ui": "Hablante 4",
+          "speaker_tag": "SPEAKER_05",
+          "n_interv_total": 1,
+          "n_interv_ge10": 1,
+          "palabras_total": 14,
+          "palabras_ge10": 14,
+          "first_block_idx": 22,
+          "pred_speaker_name": "Influencer/Participante",
+          "pred_es_candidato": 0,
+          "microclips": [
+            {
+              "clip_uid": "VID_19__T04__M1",
+              "posicion": "inicio",
+              "id_intervencion": 22,
+              "t_inicio": 307.706,
+              "t_fin": 316.17,
+              "duracion": 8.464,
+              "texto_clip": "Pero imagínate, ¿no? ¿Cómo yo puedo pagar a esos jóvenes que apoyan a Acuña?",
+              "archivo_clip": "VID_19__T04__M1.mp3",
+              "sha256_clip": "b868a665fddca0d6ec3452613ab811a17243365cd5473facf1d69385e87e99db"
+            }
+          ]
+        },
+        {
+          "tag_uid": "VID_19__T05",
+          "alias_ui": "Hablante 5",
+          "speaker_tag": "SPEAKER_04",
+          "n_interv_total": 17,
+          "n_interv_ge10": 13,
+          "palabras_total": 440,
+          "palabras_ge10": 423,
+          "first_block_idx": 2,
+          "pred_speaker_name": "Jorge del Castillo (Entrevistador Principal/Político)",
+          "pred_es_candidato": 0,
+          "microclips": [
+            {
+              "clip_uid": "VID_19__T05__M1",
+              "posicion": "inicio",
+              "id_intervencion": 2,
+              "t_inicio": 19.166,
+              "t_fin": 23.23,
+              "duracion": 4.064,
+              "texto_clip": "Yo no soy como los sobones de los otros influencers. Esos sí son CPPs.",
+              "archivo_clip": "VID_19__T05__M1.mp3",
+              "sha256_clip": "403b7b0ecacfa22f3bfa07d218ade18a33db6ca21f2bf403841e03ef093c3c43"
+            },
+            {
+              "clip_uid": "VID_19__T05__M2",
+              "posicion": "medio",
+              "id_intervencion": 17,
+              "t_inicio": 196.22,
+              "t_fin": 205.483,
+              "duracion": 9.263,
+              "texto_clip": "Saliendo ahora que vamos en la parte de salud, ¿qué tan cierto es lo que dicen los medios de que usted controle salud y que la familia de su nuera se habría beneficiado con contratos?",
+              "archivo_clip": "VID_19__T05__M2.mp3",
+              "sha256_clip": "629cea42583225b4ec19f4fcc3fa5259288c92d10eb0575124406bda9f771227"
+            },
+            {
+              "clip_uid": "VID_19__T05__M3",
+              "posicion": "fin",
+              "id_intervencion": 41,
+              "t_inicio": 557.566,
+              "t_fin": 565.493,
+              "duracion": 7.927,
+              "texto_clip": "Claro, pero es que si hemos confiado tanto en usted, ¿No cree que debería sacarse el ancho por apoyar la libertad?",
+              "archivo_clip": "VID_19__T05__M3.mp3",
+              "sha256_clip": "af2fd3c74d4bef3a23068607f6f7179611117040ab9fcd31b227dc30abf3de47"
+            }
+          ]
+        },
+        {
+          "tag_uid": "VID_19__T06",
+          "alias_ui": "Hablante 6",
+          "speaker_tag": "SPEAKER_06",
+          "n_interv_total": 18,
+          "n_interv_ge10": 16,
+          "palabras_total": 806,
+          "palabras_ge10": 788,
+          "first_block_idx": 1,
+          "pred_speaker_name": "César Acuña (Candidato a la Presidencia / Ex Alcalde de Trujillo)",
+          "pred_es_candidato": 1,
+          "microclips": [
+            {
+              "clip_uid": "VID_19__T06__M1",
+              "posicion": "inicio",
+              "id_intervencion": 1,
+              "t_inicio": 6.295,
+              "t_fin": 17.305,
+              "duracion": 11.01,
+              "texto_clip": "Nada. Hoy ha llegado a mi casa generosamente a conversar conmigo. Yo le he retado, yo le he retado desde truco. Y me ha retado para que le conteste las preguntas.",
+              "archivo_clip": "VID_19__T06__M1.mp3",
+              "sha256_clip": "c46828554866524df36d0152e428089ff7663e261e1594b772e5f5c39c02ecbf"
+            },
+            {
+              "clip_uid": "VID_19__T06__M2",
+              "posicion": "medio",
+              "id_intervencion": 24,
+              "t_inicio": 320.973,
+              "t_fin": 326.756,
+              "duracion": 5.783,
+              "texto_clip": "Pero para la gente, cree que Acuña le está pagando a los chicos.",
+              "archivo_clip": "VID_19__T06__M2.mp3",
+              "sha256_clip": "69c9ff5c483adcd3e918c644e0582891af85a557a98fd48c0e3275563513c21e"
+            },
+            {
+              "clip_uid": "VID_19__T06__M3",
+              "posicion": "fin",
+              "id_intervencion": 42,
+              "t_inicio": 574.043,
+              "t_fin": 584.043,
+              "duracion": 10.0,
+              "texto_clip": "tengo la obligación moral de cambiar la vida de los liberteños. Ahora no va a haber pretextos que el Ejecutivo no quiere,",
+              "archivo_clip": "VID_19__T06__M3.mp3",
+              "sha256_clip": "8fb13fb4699ae5653925069f0c38e8863f611f6b5a00d9f9f851cd11fedb2abd"
+            }
+          ]
+        },
+        {
+          "tag_uid": "VID_19__T07",
+          "alias_ui": "Hablante 7",
+          "speaker_tag": "SPEAKER_01",
+          "n_interv_total": 2,
+          "n_interv_ge10": 2,
+          "palabras_total": 39,
+          "palabras_ge10": 39,
+          "first_block_idx": 0,
+          "pred_speaker_name": "Entrevistador (Pregunta sobre Sheikh)",
+          "pred_es_candidato": 0,
+          "microclips": [
+            {
+              "clip_uid": "VID_19__T07__M1",
+              "posicion": "inicio",
+              "id_intervencion": 0,
+              "t_inicio": 0.009,
+              "t_fin": 5.334,
+              "duracion": 5.325,
+              "texto_clip": "¿Cuánto costó la presencia del jeque en su casa? ¿Tiene algún costo que el señor esté acá sentado?",
+              "archivo_clip": "VID_19__T07__M1.mp3",
+              "sha256_clip": "5ff6fcecce49eb9db80ebdfddc9443dd29f143e8c0b52d8f60ef40a0eaae90e2"
+            },
+            {
+              "clip_uid": "VID_19__T07__M2",
+              "posicion": "fin",
+              "id_intervencion": 4,
+              "t_inicio": 33.989,
+              "t_fin": 41.753,
+              "duracion": 7.764,
+              "texto_clip": "Muchos hablan también de la basura que está saliendo del aeropuerto de Trujillo. ¿Qué tienen para comentarnos de eso, señor presidente?",
+              "archivo_clip": "VID_19__T07__M2.mp3",
+              "sha256_clip": "cd4e622e7b953cfe92b7007e6e33a0ef11a04d11b3c54cd9142d95e9ea5206b1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "video_uid": "VID_20",
+      "orden_anotacion": 4,
+      "stem": "53_6_robertosa",
+      "video_id": 53,
+      "candidato_id": "6_robertosa",
+      "candidato_nombre": "Roberto Sánchez",
+      "estrato": "B",
+      "criterio_seleccion": "ampliacion_aleatoria_sin_reemplazo",
+      "riesgos_detectados": [],
+      "csv_relpath": "Resultados/Consolidado/53_6_robertosa.csv",
+      "json_relpath": "Resultados/Diario/53_6_robertosa.json",
+      "wav_relpath": "Resultados/Audios/53_6_robertosa.wav",
+      "sha256_csv": "be100191bbf268ad950f5de2d9870de77a55465a7c182bc7e34b8faee1608b86",
+      "sha256_json": "f4eeeecc458305e7ef1c42b966c1b247585bd0e88210f0fd2b5903acde6b74c4",
+      "sha256_wav": "9e832baa38cd8bc9131665afb7b86680150a8751211ef7153e6149c523e7d118",
+      "duracion_audio_s": 1997.752,
+      "n_intervenciones_total": 75,
+      "n_tags_elegibles": 2,
+      "tags": [
+        {
+          "tag_uid": "VID_20__T01",
+          "alias_ui": "Hablante 1",
+          "speaker_tag": "SPEAKER_00",
+          "n_interv_total": 37,
+          "n_interv_ge10": 33,
+          "palabras_total": 3589,
+          "palabras_ge10": 3569,
+          "first_block_idx": 1,
+          "pred_speaker_name": "Roberto Sánchez (Candidato Presidencial de Juntos por el Perú / Ex Ministro)",
+          "pred_es_candidato": 1,
+          "microclips": [
+            {
+              "clip_uid": "VID_20__T01__M1",
+              "posicion": "inicio",
+              "id_intervencion": 1,
+              "t_inicio": 113.751,
+              "t_fin": 123.751,
+              "duracion": 10.0,
+              "texto_clip": "Y se hace todo de nuevo. Bueno, efectivamente nosotros logramos el 100% de todo subirlo antes de las 12 de la noche del 23 de diciembre. En el",
+              "archivo_clip": "VID_20__T01__M1.mp3",
+              "sha256_clip": "388adabce9fbc7a142eb511966502455ab5d7ca28ec57c8d2583f5851e39c9cd"
+            },
+            {
+              "clip_uid": "VID_20__T01__M2",
+              "posicion": "medio",
+              "id_intervencion": 39,
+              "t_inicio": 1142.552,
+              "t_fin": 1152.552,
+              "duracion": 10.0,
+              "texto_clip": "de la cuestión de vacancia por incapacidad moral, por la cuestión de confianza, en favor del Congreso, no les importó a nadie. Se quitó el derecho al referéndum que era una herramienta",
+              "archivo_clip": "VID_20__T01__M2.mp3",
+              "sha256_clip": "80f4523223cb09b2e6578bb71c101c63761b7172435fbbfb52ada1eabcf0fb4b"
+            },
+            {
+              "clip_uid": "VID_20__T01__M3",
+              "posicion": "fin",
+              "id_intervencion": 73,
+              "t_inicio": 1915.962,
+              "t_fin": 1927.589,
+              "duracion": 11.627,
+              "texto_clip": "Es una noticia de último minuto, lamentando, por supuesto... De orillas distintas, pero un gran amigo y expreso mis condolencias a toda su familia. Carlos Anderson.",
+              "archivo_clip": "VID_20__T01__M3.mp3",
+              "sha256_clip": "f5a3a3909491bb7cf9e29b62138552ec71ef6827a0ab20082b83dc13012df4d3"
+            }
+          ]
+        },
+        {
+          "tag_uid": "VID_20__T02",
+          "alias_ui": "Hablante 2",
+          "speaker_tag": "SPEAKER_01",
+          "n_interv_total": 38,
+          "n_interv_ge10": 28,
+          "palabras_total": 1283,
+          "palabras_ge10": 1221,
+          "first_block_idx": 0,
+          "pred_speaker_name": "Enrique (Presentador de Caretas Perú)",
+          "pred_es_candidato": 0,
+          "microclips": [
+            {
+              "clip_uid": "VID_20__T02__M1",
+              "posicion": "inicio",
+              "id_intervencion": 0,
+              "t_inicio": 48.948,
+              "t_fin": 58.948,
+              "duracion": 10.0,
+              "texto_clip": "planchas, porque lo que se está denunciando es una exclusión de candidatos electos pero sería una exclusión a gran escala.",
+              "archivo_clip": "VID_20__T02__M1.mp3",
+              "sha256_clip": "9c42baaa06b9356ef1bd7d2d6b44108f4a8966a6b709253df3fc038d403d462a"
+            },
+            {
+              "clip_uid": "VID_20__T02__M2",
+              "posicion": "medio",
+              "id_intervencion": 36,
+              "t_inicio": 1066.768,
+              "t_fin": 1068.888,
+              "duracion": 2.12,
+              "texto_clip": "¿Eso qué tiene que ver con el carrusel de ministros?",
+              "archivo_clip": "VID_20__T02__M2.mp3",
+              "sha256_clip": "0daf86a56558b8c681596b842ac4d6a70dc2af0f8c76b7deca15d2881b6b0247"
+            },
+            {
+              "clip_uid": "VID_20__T02__M3",
+              "posicion": "fin",
+              "id_intervencion": 74,
+              "t_inicio": 1934.197,
+              "t_fin": 1944.197,
+              "duracion": 10.0,
+              "texto_clip": "con nosotros. Terminamos también esta edición y este año de Caletas Peruviente 26, deseándole, por supuesto, felices fiestas para todos ustedes, para sus familias. Y",
+              "archivo_clip": "VID_20__T02__M3.mp3",
+              "sha256_clip": "ee2b71ab6c14d999cfaa3d588773250a86c34638e7870bc4de655788a30130f5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "video_uid": "VID_21",
+      "orden_anotacion": 5,
+      "stem": "19_2_rla",
+      "video_id": 19,
+      "candidato_id": "2_rla",
+      "candidato_nombre": "Rafael López Aliaga",
+      "estrato": "B",
+      "criterio_seleccion": "ampliacion_aleatoria_sin_reemplazo",
+      "riesgos_detectados": [],
+      "csv_relpath": "Resultados/Consolidado/19_2_rla.csv",
+      "json_relpath": "Resultados/Diario/19_2_rla.json",
+      "wav_relpath": "Resultados/Audios/19_2_rla.wav",
+      "sha256_csv": "644d31424b51de142292f491d521e24f81a1241295f1b43f3d518c867690eaa4",
+      "sha256_json": "efc99b2030d8fd362e361d4cafc8923b52ef48350f0f86f6c28bfab134be98ce",
+      "sha256_wav": "2cbbd0f543d2607e0372ec38831f6be2e8d15f8048a550f70a3199d88a577b47",
+      "duracion_audio_s": 5795.561,
+      "n_intervenciones_total": 281,
+      "n_tags_elegibles": 2,
+      "tags": [
+        {
+          "tag_uid": "VID_21__T01",
+          "alias_ui": "Hablante 1",
+          "speaker_tag": "SPEAKER_00",
+          "n_interv_total": 139,
+          "n_interv_ge10": 115,
+          "palabras_total": 12558,
+          "palabras_ge10": 12428,
+          "first_block_idx": 1,
+          "pred_speaker_name": "Rafael López Aliaga (Candidato a la Presidencia)",
+          "pred_es_candidato": 1,
+          "microclips": [
+            {
+              "clip_uid": "VID_21__T01__M1",
+              "posicion": "inicio",
+              "id_intervencion": 1,
+              "t_inicio": 68.409,
+              "t_fin": 78.409,
+              "duracion": 10.0,
+              "texto_clip": "Diego, es que ahí hay truco. Cuando te hablan de inversión, está incluido el estudio de factibilidad.",
+              "archivo_clip": "VID_21__T01__M1.mp3",
+              "sha256_clip": "56bd239d4a91f30ba05347e86a596faf112296b52c72624c37cbc741c5639679"
+            },
+            {
+              "clip_uid": "VID_21__T01__M2",
+              "posicion": "medio",
+              "id_intervencion": 133,
+              "t_inicio": 3130.089,
+              "t_fin": 3140.089,
+              "duracion": 10.0,
+              "texto_clip": "la costa. y decirle señores ustedes beneficiense de esto pero inviértame acá 10 mil millones de dólares cómprenme todos los RPIs ustedes",
+              "archivo_clip": "VID_21__T01__M2.mp3",
+              "sha256_clip": "b241cdaebb29a424b7b698a490e77989f2e61750ccd92eabfcdfc2d06742295e"
+            },
+            {
+              "clip_uid": "VID_21__T01__M3",
+              "posicion": "fin",
+              "id_intervencion": 275,
+              "t_inicio": 5739.916,
+              "t_fin": 5744.497,
+              "duracion": 4.581,
+              "texto_clip": "Qué raro que no. Creo que él es política abierta de abril.",
+              "archivo_clip": "VID_21__T01__M3.mp3",
+              "sha256_clip": "e0e24e03de28bc1e5ba855b6e44fc65430fcf9825746512c9f96283e803ee1d8"
+            }
+          ]
+        },
+        {
+          "tag_uid": "VID_21__T02",
+          "alias_ui": "Hablante 2",
+          "speaker_tag": "SPEAKER_01",
+          "n_interv_total": 139,
+          "n_interv_ge10": 68,
+          "palabras_total": 2278,
+          "palabras_ge10": 1902,
+          "first_block_idx": 0,
+          "pred_speaker_name": "Diego Acuña (Periodista/Entrevistador)",
+          "pred_es_candidato": 0,
+          "microclips": [
+            {
+              "clip_uid": "VID_21__T02__M1",
+              "posicion": "inicio",
+              "id_intervencion": 0,
+              "t_inicio": 26.691,
+              "t_fin": 36.691,
+              "duracion": 10.0,
+              "texto_clip": "de algo que ha sido reiterativo a lo largo de tus meetings y tu campaña. Este ahorro de 80 mil millones de soles que estás planteando, el presupuesto actual es 257 mil",
+              "archivo_clip": "VID_21__T02__M1.mp3",
+              "sha256_clip": "0e9615c543f3178dc399ebfe0f896ecd9b00ed87846e223acae70a3ca783bf6a"
+            },
+            {
+              "clip_uid": "VID_21__T02__M2",
+              "posicion": "medio",
+              "id_intervencion": 146,
+              "t_inicio": 3419.675,
+              "t_fin": 3422.376,
+              "duracion": 2.701,
+              "texto_clip": "¿Has visto lo que le han hecho a Rafael Santos, no? Están amenazando de muerte.",
+              "archivo_clip": "VID_21__T02__M2.mp3",
+              "sha256_clip": "43e37e913e2719731c830d7b3817b3131eb0c0ecd00e11ff648273d708fdf0c5"
+            },
+            {
+              "clip_uid": "VID_21__T02__M3",
+              "posicion": "fin",
+              "id_intervencion": 280,
+              "t_inicio": 5786.204,
+              "t_fin": 5794.851,
+              "duracion": 8.647,
+              "texto_clip": "Gracias por estar con nosotros. Si te gustó lo que viste, dale click al botón de suscribirse abajo para que no te pierdas ninguno de nuestros clips y episodios completos.",
+              "archivo_clip": "VID_21__T02__M3.mp3",
+              "sha256_clip": "8658e32f87571b4a04d76f4dbf9e4368e26856e2cdf212872d98a098c9e0045c"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "video_uid": "VID_22",
+      "orden_anotacion": 6,
+      "stem": "45_5_jorgeni",
+      "video_id": 45,
+      "candidato_id": "5_jorgeni",
+      "candidato_nombre": "Jorge Nieto Montesinos",
+      "estrato": "B",
+      "criterio_seleccion": "ampliacion_aleatoria_sin_reemplazo",
+      "riesgos_detectados": [],
+      "csv_relpath": "Resultados/Consolidado/45_5_jorgeni.csv",
+      "json_relpath": "Resultados/Diario/45_5_jorgeni.json",
+      "wav_relpath": "Resultados/Audios/45_5_jorgeni.wav",
+      "sha256_csv": "d9d6281a6404db5c5161a652f34588f999a1e411f3ce81f4a43fb079e94bf5f2",
+      "sha256_json": "258a5e78fd95e45cb890a7adaf4f97cbf2b90ca20e183eccf6c3bb26e9b57c2e",
+      "sha256_wav": "636f65be716028acd302725553227e81cf52a802f3bb0e9a91e99eef9a065e38",
+      "duracion_audio_s": 3718.75,
+      "n_intervenciones_total": 108,
+      "n_tags_elegibles": 2,
+      "tags": [
+        {
+          "tag_uid": "VID_22__T01",
+          "alias_ui": "Hablante 1",
+          "speaker_tag": "SPEAKER_00",
+          "n_interv_total": 54,
+          "n_interv_ge10": 50,
+          "palabras_total": 8076,
+          "palabras_ge10": 8057,
+          "first_block_idx": 1,
+          "pred_speaker_name": "Jorge Nieto Montesinos (Candidato Presidencial del Partido del Buen Gobierno)",
+          "pred_es_candidato": 1,
+          "microclips": [
+            {
+              "clip_uid": "VID_22__T01__M1",
+              "posicion": "inicio",
+              "id_intervencion": 3,
+              "t_inicio": 50.444,
+              "t_fin": 60.444,
+              "duracion": 10.0,
+              "texto_clip": "sancionado, luego fue suspendido y finalmente no fue ratificado como juez por el Consejo Nacional de la Magistratura, lo cual es mucho decir. Pero adicionalmente",
+              "archivo_clip": "VID_22__T01__M1.mp3",
+              "sha256_clip": "c362f2384bf7fd3fb5ade897063a72db7dce911056e9459a9ba58388dfcbbc74"
+            },
+            {
+              "clip_uid": "VID_22__T01__M2",
+              "posicion": "medio",
+              "id_intervencion": 55,
+              "t_inicio": 1885.313,
+              "t_fin": 1895.313,
+              "duracion": 10.0,
+              "texto_clip": "Congreso, porque vas a eliminar una serie de minorías que no tienen una representación nacional, pero que son representantes de bolsones importantes de las regiones en el Congreso.",
+              "archivo_clip": "VID_22__T01__M2.mp3",
+              "sha256_clip": "ef01e99e7e777ffa4823daa22921c1cd4ad4969c2b2a8d771fa73cebdbb14801"
+            },
+            {
+              "clip_uid": "VID_22__T01__M3",
+              "posicion": "fin",
+              "id_intervencion": 107,
+              "t_inicio": 3689.971,
+              "t_fin": 3699.971,
+              "duracion": 10.0,
+              "texto_clip": "en estos días, que es dar nuestras razones, explicar nuestro punto de vista. y quizás lograr convencer a la población de que elija el partido de algún gobierno, de que nos dé mayoría en el",
+              "archivo_clip": "VID_22__T01__M3.mp3",
+              "sha256_clip": "16b3143d8194d6742457e672628df2542aa82ba828cb0665912fa15eae81d435"
+            }
+          ]
+        },
+        {
+          "tag_uid": "VID_22__T02",
+          "alias_ui": "Hablante 2",
+          "speaker_tag": "SPEAKER_02",
+          "n_interv_total": 54,
+          "n_interv_ge10": 46,
+          "palabras_total": 1974,
+          "palabras_ge10": 1926,
+          "first_block_idx": 0,
+          "pred_speaker_name": "Enrique Barrantes (Periodista/Conductor de Ojo Público)",
+          "pred_es_candidato": 0,
+          "microclips": [
+            {
+              "clip_uid": "VID_22__T02__M1",
+              "posicion": "inicio",
+              "id_intervencion": 0,
+              "t_inicio": 8.075,
+              "t_fin": 18.075,
+              "duracion": 10.0,
+              "texto_clip": "vivo hoy estamos con jorge nieto montesinos Él es candidato presidencial del partido del buen gobierno, señor Nieto. Bienvenido a Ojo",
+              "archivo_clip": "VID_22__T02__M1.mp3",
+              "sha256_clip": "03f4932b43e379dd2c0a22fb3382fc5f5dd31908e601afd883ba73817872dd34"
+            },
+            {
+              "clip_uid": "VID_22__T02__M2",
+              "posicion": "medio",
+              "id_intervencion": 52,
+              "t_inicio": 1846.645,
+              "t_fin": 1856.23,
+              "duracion": 9.585,
+              "texto_clip": "Punto... o paréntesis en todo caso. Para eso deberíamos tener pues elecciones legislativas que coincidan con la segunda vuelta presidencial, ¿no?",
+              "archivo_clip": "VID_22__T02__M2.mp3",
+              "sha256_clip": "3b2c66218bfc733f785a3d1ae1ab4a2230941cda003da42eae3b0b3def302731"
+            },
+            {
+              "clip_uid": "VID_22__T02__M3",
+              "posicion": "fin",
+              "id_intervencion": 106,
+              "t_inicio": 3670.36,
+              "t_fin": 3680.36,
+              "duracion": 10.0,
+              "texto_clip": "sobre Ojo Público en vivo. Y potenciarlo con sus opiniones. Siempre contamos con todos ustedes. Le reitero el agradecimiento por estar en Juego Público en Vivo",
+              "archivo_clip": "VID_22__T02__M3.mp3",
+              "sha256_clip": "56debf1e98afe283e5ec369a0d62ee50776e1b147342ecfec11c012eb29b2b34"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "video_uid": "VID_23",
+      "orden_anotacion": 7,
+      "stem": "72_8_cerron",
+      "video_id": 72,
+      "candidato_id": "8_cerron",
+      "candidato_nombre": "Vladimir Cerrón",
+      "estrato": "B",
+      "criterio_seleccion": "ampliacion_aleatoria_sin_reemplazo",
+      "riesgos_detectados": [
+        "unmapped_ge50w",
+        "tag_after60_elig"
+      ],
+      "csv_relpath": "Resultados/Consolidado/72_8_cerron.csv",
+      "json_relpath": "Resultados/Diario/72_8_cerron.json",
+      "wav_relpath": "Resultados/Audios/72_8_cerron.wav",
+      "sha256_csv": "cfdd817c73337059f7c08aeff331710dcbd7ab2d432451c525cb420f9654b896",
+      "sha256_json": "0cd20054a9ecaf370eaa14f134ce1df68875b2539d1b04cc1f79b11cd32d9815",
+      "sha256_wav": "cc389ecdae75598488c4205f34b2f6982fcb6dde2f81755bfa5da2ef129cd853",
+      "duracion_audio_s": 2794.22,
+      "n_intervenciones_total": 104,
+      "n_tags_elegibles": 3,
+      "tags": [
+        {
+          "tag_uid": "VID_23__T01",
+          "alias_ui": "Hablante 1",
+          "speaker_tag": "SPEAKER_02",
+          "n_interv_total": 48,
+          "n_interv_ge10": 37,
+          "palabras_total": 1388,
+          "palabras_ge10": 1314,
+          "first_block_idx": 1,
+          "pred_speaker_name": "Periodista / Entrevistador",
+          "pred_es_candidato": 0,
+          "microclips": [
+            {
+              "clip_uid": "VID_23__T01__M1",
+              "posicion": "inicio",
+              "id_intervencion": 1,
+              "t_inicio": 61.831,
+              "t_fin": 71.831,
+              "duracion": 10.0,
+              "texto_clip": "queremos saber... ¿Cómo se siente y dónde realmente muchos comentarios que se escuchan en esta parte de la selva central?",
+              "archivo_clip": "VID_23__T01__M1.mp3",
+              "sha256_clip": "9f0301f069efb63f7248512bb38d052af16c48d8d47e2724f79ecb7be4fdb210"
+            },
+            {
+              "clip_uid": "VID_23__T01__M2",
+              "posicion": "medio",
+              "id_intervencion": 55,
+              "t_inicio": 1481.768,
+              "t_fin": 1491.768,
+              "duracion": 10.0,
+              "texto_clip": "estoy recepcionando la llamada telefónica por favor no llamen porque están interrumpiendo la llamada digamos el diálogo que estamos haciendo con el doctor Vladimir",
+              "archivo_clip": "VID_23__T01__M2.mp3",
+              "sha256_clip": "77bd81e864bed3594f024a71e76e08cffe0e76d3acdd390cb54d7047de64992b"
+            },
+            {
+              "clip_uid": "VID_23__T01__M3",
+              "posicion": "fin",
+              "id_intervencion": 103,
+              "t_inicio": 2778.169,
+              "t_fin": 2788.169,
+              "duracion": 10.0,
+              "texto_clip": "radio, luego retornamos con más información. Empresa",
+              "archivo_clip": "VID_23__T01__M3.mp3",
+              "sha256_clip": "6147d4e1aa54d145e27cacfe7b5460aace13eec40618bc47455cd31d3befe848"
+            }
+          ]
+        },
+        {
+          "tag_uid": "VID_23__T02",
+          "alias_ui": "Hablante 2",
+          "speaker_tag": "SPEAKER_00",
+          "n_interv_total": 5,
+          "n_interv_ge10": 5,
+          "palabras_total": 403,
+          "palabras_ge10": 403,
+          "first_block_idx": 94,
+          "pred_speaker_name": "SPEAKER_00",
+          "pred_es_candidato": 0,
+          "microclips": [
+            {
+              "clip_uid": "VID_23__T02__M1",
+              "posicion": "inicio",
+              "id_intervencion": 94,
+              "t_inicio": 2623.602,
+              "t_fin": 2633.602,
+              "duracion": 10.0,
+              "texto_clip": "cumplir con el compromiso que teníamos con tu audiencia, ya que el mes anterior no se pudo contactar con el doctor. Las circunstancias son un poco complicadas, pero hoy día se logró contactar.",
+              "archivo_clip": "VID_23__T02__M1.mp3",
+              "sha256_clip": "147bbd42435e26e3caf452acc92607c160cb4a8d9d60eb4d818b1b016396bf58"
+            },
+            {
+              "clip_uid": "VID_23__T02__M2",
+              "posicion": "medio",
+              "id_intervencion": 98,
+              "t_inicio": 2689.716,
+              "t_fin": 2699.716,
+              "duracion": 10.0,
+              "texto_clip": "complicado porque el trabajo es mucho más difícil, ¿no? Estamos expuestos a muchas cosas, como lo dijo el doctor, ¿no? Y así lo asumimos esa responsabilidad nosotros y aquí, pues, como",
+              "archivo_clip": "VID_23__T02__M2.mp3",
+              "sha256_clip": "b77171fbe15c737bec0ccd6778ba350dce7154a638cd2add06f81a3bf9e03206"
+            },
+            {
+              "clip_uid": "VID_23__T02__M3",
+              "posicion": "fin",
+              "id_intervencion": 102,
+              "t_inicio": 2758.837,
+              "t_fin": 2768.837,
+              "duracion": 10.0,
+              "texto_clip": "usted, a sus oyentes también, en esta hermosa mañana, bueno, pues, a seguir trabajando, ¿no? Y que Dios, pues, nos bendiga",
+              "archivo_clip": "VID_23__T02__M3.mp3",
+              "sha256_clip": "cc785683770ab2e7ad79acb5dd0b6512f1e45d2cd49d53b0aef4c4094ce5494e"
+            }
+          ]
+        },
+        {
+          "tag_uid": "VID_23__T03",
+          "alias_ui": "Hablante 3",
+          "speaker_tag": "SPEAKER_04",
+          "n_interv_total": 47,
+          "n_interv_ge10": 41,
+          "palabras_total": 4714,
+          "palabras_ge10": 4678,
+          "first_block_idx": 0,
+          "pred_speaker_name": "Vladimir Cerrón (Líder de Perú Libre / Candidato Presidencial)",
+          "pred_es_candidato": 1,
+          "microclips": [
+            {
+              "clip_uid": "VID_23__T03__M1",
+              "posicion": "inicio",
+              "id_intervencion": 0,
+              "t_inicio": 14.128,
+              "t_fin": 24.128,
+              "duracion": 10.0,
+              "texto_clip": "Carmen Alba Prieto, Y por el otro lado, Perú Libre postuló a Balcázar para hacer un contrapeso político, lo que pone en",
+              "archivo_clip": "VID_23__T03__M1.mp3",
+              "sha256_clip": "8518fbcc4c20304d91c36554113b1facb70520d757093db08b12e64a860744ca"
+            },
+            {
+              "clip_uid": "VID_23__T03__M2",
+              "posicion": "medio",
+              "id_intervencion": 44,
+              "t_inicio": 1260.187,
+              "t_fin": 1270.187,
+              "duracion": 10.0,
+              "texto_clip": "eso es que se mantiene actualmente en 11. Pero yo creo que el mayor fracaso que se tuvo en esos inicios, porque Perú Libre",
+              "archivo_clip": "VID_23__T03__M2.mp3",
+              "sha256_clip": "34da54bc8eed86bfbc2cef17df001eeee97f4a2d773edc16a61ffa121e46b906"
+            },
+            {
+              "clip_uid": "VID_23__T03__M3",
+              "posicion": "fin",
+              "id_intervencion": 92,
+              "t_inicio": 2575.864,
+              "t_fin": 2585.864,
+              "duracion": 10.0,
+              "texto_clip": "Colegio de Cubantía, marcar los cinco lápices. Esta es la forma de ser consecuente con nuestro partido, un partido nacido de las entrañas",
+              "archivo_clip": "VID_23__T03__M3.mp3",
+              "sha256_clip": "67a9234172f03939e4e4d44a084b696ed847c6e06a81d60813a7c360adb60a73"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "video_uid": "VID_24",
+      "orden_anotacion": 8,
+      "stem": "73_8_cerron",
+      "video_id": 73,
+      "candidato_id": "8_cerron",
+      "candidato_nombre": "Vladimir Cerrón",
+      "estrato": "B",
+      "criterio_seleccion": "ampliacion_aleatoria_sin_reemplazo",
+      "riesgos_detectados": [
+        "multi_cand_tag"
+      ],
+      "csv_relpath": "Resultados/Consolidado/73_8_cerron.csv",
+      "json_relpath": "Resultados/Diario/73_8_cerron.json",
+      "wav_relpath": "Resultados/Audios/73_8_cerron.wav",
+      "sha256_csv": "d041157e61797cd8adf45999b69ace9df22a0589300cef4663c740e0c758b603",
+      "sha256_json": "2d698d15ee625ec22e9d1930af66740cc3fdef4e286735506c3a1ac7461b9ffa",
+      "sha256_wav": "087d467566741b8f4cb7b16d84424091019321dd4b98bfbf8dd2fcb798113ee1",
+      "duracion_audio_s": 2169.673,
+      "n_intervenciones_total": 97,
+      "n_tags_elegibles": 3,
+      "tags": [
+        {
+          "tag_uid": "VID_24__T01",
+          "alias_ui": "Hablante 1",
+          "speaker_tag": "SPEAKER_02",
+          "n_interv_total": 49,
+          "n_interv_ge10": 40,
+          "palabras_total": 1654,
+          "palabras_ge10": 1603,
+          "first_block_idx": 0,
+          "pred_speaker_name": "Entrevistador / Periodista Suriel",
+          "pred_es_candidato": 0,
+          "microclips": [
+            {
+              "clip_uid": "VID_24__T01__M1",
+              "posicion": "inicio",
+              "id_intervencion": 0,
+              "t_inicio": 10.282,
+              "t_fin": 20.282,
+              "duracion": 10.0,
+              "texto_clip": "las 11 de la noche con 28 minutos. Y en esta ocasión, nuevamente, estamos con el fundador,",
+              "archivo_clip": "VID_24__T01__M1.mp3",
+              "sha256_clip": "c17f735dd338fc039f2251ee1eaa1569f8f40f79eeded5da695e4e748d1bfd8e"
+            },
+            {
+              "clip_uid": "VID_24__T01__M2",
+              "posicion": "medio",
+              "id_intervencion": 50,
+              "t_inicio": 1117.301,
+              "t_fin": 1127.203,
+              "duracion": 9.902,
+              "texto_clip": "Y dígame, ¿quién diseñó este plan con esta estrategia leninista? ¿Quién lo diseñó?",
+              "archivo_clip": "VID_24__T01__M2.mp3",
+              "sha256_clip": "fd5abf09efc2d92df0377b217aa899c5bf94c412a579c213d7d1b289855d74e8"
+            },
+            {
+              "clip_uid": "VID_24__T01__M3",
+              "posicion": "fin",
+              "id_intervencion": 96,
+              "t_inicio": 2162.888,
+              "t_fin": 2168.469,
+              "duracion": 5.581,
+              "texto_clip": "Bueno, doctor Cerrón, muchas gracias por su tiempo. Muy buenas noches.",
+              "archivo_clip": "VID_24__T01__M3.mp3",
+              "sha256_clip": "690028df88fa4ded48962c8b3b40a731243cb2ceda5ffe7b2ef9ce4a21b3e12e"
+            }
+          ]
+        },
+        {
+          "tag_uid": "VID_24__T02",
+          "alias_ui": "Hablante 2",
+          "speaker_tag": "SPEAKER_00",
+          "n_interv_total": 1,
+          "n_interv_ge10": 1,
+          "palabras_total": 13,
+          "palabras_ge10": 13,
+          "first_block_idx": 55,
+          "pred_speaker_name": "Vladimir Cerrón Rojas (Líder de Perú Libre)",
+          "pred_es_candidato": 1,
+          "microclips": [
+            {
+              "clip_uid": "VID_24__T02__M1",
+              "posicion": "inicio",
+              "id_intervencion": 55,
+              "t_inicio": 1149.596,
+              "t_fin": 1153.959,
+              "duracion": 4.363,
+              "texto_clip": "No, no, para nada. Este es Made in Perú. Made in Perú libre.",
+              "archivo_clip": "VID_24__T02__M1.mp3",
+              "sha256_clip": "891926c854112d372f766437616e8a175bdcc34bf85fc5140ad0eddc033440a9"
+            }
+          ]
+        },
+        {
+          "tag_uid": "VID_24__T03",
+          "alias_ui": "Hablante 3",
+          "speaker_tag": "SPEAKER_01",
+          "n_interv_total": 47,
+          "n_interv_ge10": 45,
+          "palabras_total": 3253,
+          "palabras_ge10": 3243,
+          "first_block_idx": 1,
+          "pred_speaker_name": "Vladimir Cerrón Rojas (Líder de Perú Libre)",
+          "pred_es_candidato": 1,
+          "microclips": [
+            {
+              "clip_uid": "VID_24__T03__M1",
+              "posicion": "inicio",
+              "id_intervencion": 1,
+              "t_inicio": 31.715,
+              "t_fin": 37.098,
+              "duracion": 5.383,
+              "texto_clip": "Buenas noches, mi estimado Suriel. Un placer saludarte y agradecerte por esta oportunidad.",
+              "archivo_clip": "VID_24__T03__M1.mp3",
+              "sha256_clip": "e296f9269f51c7491d0952102acee92a6c3a57c6a96a158d43734fd82696d627"
+            },
+            {
+              "clip_uid": "VID_24__T03__M2",
+              "posicion": "medio",
+              "id_intervencion": 47,
+              "t_inicio": 1040.209,
+              "t_fin": 1050.209,
+              "duracion": 10.0,
+              "texto_clip": "teoría de la cadena heterogénea. En este caso, por ejemplo, Perú le habría tenido que aplicar las tres. Ha tenido que tender una cadena heterogénea entre",
+              "archivo_clip": "VID_24__T03__M2.mp3",
+              "sha256_clip": "b18c866a7af1dcfdf06e65b3f41aeb55972325ba4ed58d784002f2b3b638add0"
+            },
+            {
+              "clip_uid": "VID_24__T03__M3",
+              "posicion": "fin",
+              "id_intervencion": 95,
+              "t_inicio": 2102.22,
+              "t_fin": 2112.22,
+              "duracion": 10.0,
+              "texto_clip": "entender de que en las actuales circunstancias ya no deben proceder más autoritarismos",
+              "archivo_clip": "VID_24__T03__M3.mp3",
+              "sha256_clip": "3e9929844272a3f7e50bd950fd56d617db0ca479433ecfe0169d6fb2f88a24a6"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "video_uid": "VID_25",
+      "orden_anotacion": 9,
+      "stem": "15_2_rla",
+      "video_id": 15,
+      "candidato_id": "2_rla",
+      "candidato_nombre": "Rafael López Aliaga",
+      "estrato": "B",
+      "criterio_seleccion": "ampliacion_aleatoria_sin_reemplazo",
+      "riesgos_detectados": [],
+      "csv_relpath": "Resultados/Consolidado/15_2_rla.csv",
+      "json_relpath": "Resultados/Diario/15_2_rla.json",
+      "wav_relpath": "Resultados/Audios/15_2_rla.wav",
+      "sha256_csv": "15bae9b4d7845c12705fd6ed4363b4a7eb26fa0c37bc1e84ec8a2365cee17c0c",
+      "sha256_json": "d496a676f89bcb00f591ae2fdaea4c028707dce6852a241eacef4528aa2d7468",
+      "sha256_wav": "e59edf9ef6c3b76085c2d41b11572372106d0c2e9c93d3c09b2e8e2bff056664",
+      "duracion_audio_s": 4883.156,
+      "n_intervenciones_total": 289,
+      "n_tags_elegibles": 2,
+      "tags": [
+        {
+          "tag_uid": "VID_25__T01",
+          "alias_ui": "Hablante 1",
+          "speaker_tag": "SPEAKER_00",
+          "n_interv_total": 140,
+          "n_interv_ge10": 69,
+          "palabras_total": 2503,
+          "palabras_ge10": 2178,
+          "first_block_idx": 1,
+          "pred_speaker_name": "Jorge Ugarte (Periodista/Entrevistador)",
+          "pred_es_candidato": 0,
+          "microclips": [
+            {
+              "clip_uid": "VID_25__T01__M1",
+              "posicion": "inicio",
+              "id_intervencion": 1,
+              "t_inicio": 29.147,
+              "t_fin": 39.147,
+              "duracion": 10.0,
+              "texto_clip": "Bien, vamos a empezar. Hola, hola chicos, ¿qué tal, cómo están? Los saludo a Jorge Ugarte, estamos ya, hemos sido el antesal, esto ya es la entrevista al precandidato en términos",
+              "archivo_clip": "VID_25__T01__M1.mp3",
+              "sha256_clip": "99e51d6bdfb4c52bdce6e38ff641761bc954db76b85c8f4d6d9c7fca967a0282"
+            },
+            {
+              "clip_uid": "VID_25__T01__M2",
+              "posicion": "medio",
+              "id_intervencion": 130,
+              "t_inicio": 2376.979,
+              "t_fin": 2380.119,
+              "duracion": 3.14,
+              "texto_clip": "Claro, porque fue... No, no, pero... Me estás cabalizando, respeto.",
+              "archivo_clip": "VID_25__T01__M2.mp3",
+              "sha256_clip": "49587da4660803cd29ad4a5d5474dd4787029aae43768ef4c8c08fba0d240a06"
+            },
+            {
+              "clip_uid": "VID_25__T01__M3",
+              "posicion": "fin",
+              "id_intervencion": 288,
+              "t_inicio": 4872.694,
+              "t_fin": 4877.678,
+              "duracion": 4.984,
+              "texto_clip": "Todos los primeros vivientes vamos a apoyar, Rafael, porque creo que tenemos una gran oportunidad. Muchas gracias. A ti. Chao, chicos.",
+              "archivo_clip": "VID_25__T01__M3.mp3",
+              "sha256_clip": "9324a24d90a8b5226e4c76779448443966ded17f9cc8d810746732e2e7b2e217"
+            }
+          ]
+        },
+        {
+          "tag_uid": "VID_25__T02",
+          "alias_ui": "Hablante 2",
+          "speaker_tag": "SPEAKER_05",
+          "n_interv_total": 141,
+          "n_interv_ge10": 94,
+          "palabras_total": 10056,
+          "palabras_ge10": 9826,
+          "first_block_idx": 0,
+          "pred_speaker_name": "Rafael López Aliaga (Aspirante a la Presidencia / Ex Alcalde de Lima)",
+          "pred_es_candidato": 1,
+          "microclips": [
+            {
+              "clip_uid": "VID_25__T02__M1",
+              "posicion": "inicio",
+              "id_intervencion": 4,
+              "t_inicio": 44.76,
+              "t_fin": 50.24,
+              "duracion": 5.48,
+              "texto_clip": "Esa es la palabra. No soy precandidato a nada. No, no, no.",
+              "archivo_clip": "VID_25__T02__M1.mp3",
+              "sha256_clip": "35adf140535fe681324983b2ab0758e808bd04f06481cce1965bad8962919112"
+            },
+            {
+              "clip_uid": "VID_25__T02__M2",
+              "posicion": "medio",
+              "id_intervencion": 149,
+              "t_inicio": 2607.476,
+              "t_fin": 2617.476,
+              "duracion": 10.0,
+              "texto_clip": "Tú has sido funcionario, te respeto por eso No, no, pero vengo con método de trabajo No de ahora Hace 45 años Que hago exactamente lo mismo",
+              "archivo_clip": "VID_25__T02__M2.mp3",
+              "sha256_clip": "9931ef438c795ecba04a46ec68468a86c334c5bb1e5e4af551a52ac0f72c07b8"
+            },
+            {
+              "clip_uid": "VID_25__T02__M3",
+              "posicion": "fin",
+              "id_intervencion": 287,
+              "t_inicio": 4781.113,
+              "t_fin": 4791.113,
+              "duracion": 10.0,
+              "texto_clip": "mi mayor satisfacción en lo que va tres años de gobierno de Lima, ciudad, Es el millón y medio de hermanos míos que ahora sí tienen que comer.",
+              "archivo_clip": "VID_25__T02__M3.mp3",
+              "sha256_clip": "2ee8c526a5c02cdc4cbf8ba326490c3402007702d2d1d75889dc09f917e2818c"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "video_uid": "VID_26",
+      "orden_anotacion": 10,
+      "stem": "51_6_robertosa",
+      "video_id": 51,
+      "candidato_id": "6_robertosa",
+      "candidato_nombre": "Roberto Sánchez",
+      "estrato": "B",
+      "criterio_seleccion": "ampliacion_aleatoria_sin_reemplazo",
+      "riesgos_detectados": [
+        "unmapped_ge50w",
+        "tag_after60_elig"
+      ],
+      "csv_relpath": "Resultados/Consolidado/51_6_robertosa.csv",
+      "json_relpath": "Resultados/Diario/51_6_robertosa.json",
+      "wav_relpath": "Resultados/Audios/51_6_robertosa.wav",
+      "sha256_csv": "a26c7e315e8f4e9509fb129d4fa611f304d8b61c42e1dc02b942a69961c11dd4",
+      "sha256_json": "8c0dc100c3545e7bd2d0895d01932fbf6b8237be8c55107f7044cc2253b2c757",
+      "sha256_wav": "30116527f1184bd805f246fc57252f774f50b69d00d8bb6e1dcbd1e6808128b3",
+      "duracion_audio_s": 4626.889,
+      "n_intervenciones_total": 107,
+      "n_tags_elegibles": 3,
+      "tags": [
+        {
+          "tag_uid": "VID_26__T01",
+          "alias_ui": "Hablante 1",
+          "speaker_tag": "SPEAKER_03",
+          "n_interv_total": 52,
+          "n_interv_ge10": 45,
+          "palabras_total": 4520,
+          "palabras_ge10": 4488,
+          "first_block_idx": 2,
+          "pred_speaker_name": "Roberto Sánchez (Candidato a la Presidencia por Juntos por el Perú / Congresista)",
+          "pred_es_candidato": 1,
+          "microclips": [
+            {
+              "clip_uid": "VID_26__T01__M1",
+              "posicion": "inicio",
+              "id_intervencion": 2,
+              "t_inicio": 1519.089,
+              "t_fin": 1525.312,
+              "duracion": 6.223,
+              "texto_clip": "Buenas tardes, Nicolás. Gracias por la invitación. Encantado de poder venir aquí a conversar con todo el Perú, con la gente aquí desde este programa.",
+              "archivo_clip": "VID_26__T01__M1.mp3",
+              "sha256_clip": "f5178b6b59b8782808027cfc3f481b86d77f3a7d9c98bd11dfe7f5c59f944694"
+            },
+            {
+              "clip_uid": "VID_26__T01__M2",
+              "posicion": "medio",
+              "id_intervencion": 50,
+              "t_inicio": 3080.447,
+              "t_fin": 3090.447,
+              "duracion": 10.0,
+              "texto_clip": "de la clase política en primer lugar, porque indistintamente los 200 años donde dice Quirós, el investigador, que el 40% del producto de voto interno se fue para la corrupción,",
+              "archivo_clip": "VID_26__T01__M2.mp3",
+              "sha256_clip": "2f4b66720ed8cb70ea2499952f50ba4da88fad67e6a58b38f4511409a86d38a0"
+            },
+            {
+              "clip_uid": "VID_26__T01__M3",
+              "posicion": "fin",
+              "id_intervencion": 104,
+              "t_inicio": 4242.716,
+              "t_fin": 4252.716,
+              "duracion": 10.0,
+              "texto_clip": "estándares, esta vez a favor del pueblo y no latranacionales. Nosotros invocamos a ese movimiento popular y social a dar vuelta la tortilla",
+              "archivo_clip": "VID_26__T01__M3.mp3",
+              "sha256_clip": "48ea33e335e85895fa05dd472fe4929c685a8c6cc82cbaaa0b3a3571f470565b"
+            }
+          ]
+        },
+        {
+          "tag_uid": "VID_26__T02",
+          "alias_ui": "Hablante 2",
+          "speaker_tag": "SPEAKER_04",
+          "n_interv_total": 53,
+          "n_interv_ge10": 46,
+          "palabras_total": 4878,
+          "palabras_ge10": 4843,
+          "first_block_idx": 1,
+          "pred_speaker_name": "Nicolás Lucar (Presentador de NTP Stream)",
+          "pred_es_candidato": 0,
+          "microclips": [
+            {
+              "clip_uid": "VID_26__T02__M1",
+              "posicion": "inicio",
+              "id_intervencion": 1,
+              "t_inicio": 1129.608,
+              "t_fin": 1139.608,
+              "duracion": 10.0,
+              "texto_clip": "yo quiero insistir en que depende de nosotros. Este 12 de abril todo el poder es nuestro, el de los ciudadanos con nuestro",
+              "archivo_clip": "VID_26__T02__M1.mp3",
+              "sha256_clip": "537437be2fc0aef5edbfc5ca8563a6b75039178fe413dc738e56c9713edce1be"
+            },
+            {
+              "clip_uid": "VID_26__T02__M2",
+              "posicion": "medio",
+              "id_intervencion": 53,
+              "t_inicio": 3168.805,
+              "t_fin": 3171.247,
+              "duracion": 2.442,
+              "texto_clip": "Ahora, ¿tú no te sientes parte de esa clase política?",
+              "archivo_clip": "VID_26__T02__M2.mp3",
+              "sha256_clip": "9c8d69340c54ddddb42768a37e256fa3163c3fb568abb2dc925c857eb7fde891"
+            },
+            {
+              "clip_uid": "VID_26__T02__M3",
+              "posicion": "fin",
+              "id_intervencion": 105,
+              "t_inicio": 4397.094,
+              "t_fin": 4407.094,
+              "duracion": 10.0,
+              "texto_clip": "mismo que el dueño, ¿cuál es el problema? Pues cuando el dueño piensa diferente que tú y el dueño te dice, dale y haz lo que tú creas o lo que",
+              "archivo_clip": "VID_26__T02__M3.mp3",
+              "sha256_clip": "9dc12e98755c5ed8c00f42baa38ef9769a15c489fdb1472e02b4006a438f2cec"
+            }
+          ]
+        },
+        {
+          "tag_uid": "VID_26__T03",
+          "alias_ui": "Hablante 3",
+          "speaker_tag": "SPEAKER_02",
+          "n_interv_total": 1,
+          "n_interv_ge10": 1,
+          "palabras_total": 58,
+          "palabras_ge10": 58,
+          "first_block_idx": 106,
+          "pred_speaker_name": "SPEAKER_02",
+          "pred_es_candidato": 0,
+          "microclips": [
+            {
+              "clip_uid": "VID_26__T03__M1",
+              "posicion": "inicio",
+              "id_intervencion": 106,
+              "t_inicio": 4539.099,
+              "t_fin": 4549.099,
+              "duracion": 10.0,
+              "texto_clip": "desde la primera clase. Aquí aprendes siendo el protagonista. Porque cuando dejas de repetir y entiendes para qué aprendes,",
+              "archivo_clip": "VID_26__T03__M1.mp3",
+              "sha256_clip": "3d2dd74196ba3d83962a396b258d4c2f3f3c24553dfdb0f90d23f96b6e7d06ec"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "video_uid": "VID_27",
+      "orden_anotacion": 11,
+      "stem": "25_3_carlosal",
+      "video_id": 25,
+      "candidato_id": "3_carlosal",
+      "candidato_nombre": "Carlos Álvarez",
+      "estrato": "B",
+      "criterio_seleccion": "ampliacion_aleatoria_sin_reemplazo",
+      "riesgos_detectados": [],
+      "csv_relpath": "Resultados/Consolidado/25_3_carlosal.csv",
+      "json_relpath": "Resultados/Diario/25_3_carlosal.json",
+      "wav_relpath": "Resultados/Audios/25_3_carlosal.wav",
+      "sha256_csv": "0e26a810cf2c0c5f3d31c30dca2f538310618a578d4944b4df0d4006c96b1789",
+      "sha256_json": "18710a166753c68851d5b2d1ebade72815f8344f8a75f08c160264905f7f6d07",
+      "sha256_wav": "88e9142f64fbfa2766add2703b2a5b3f4a095dc98b5c8c43b575e799f8c4b31a",
+      "duracion_audio_s": 1569.17,
+      "n_intervenciones_total": 42,
+      "n_tags_elegibles": 4,
+      "tags": [
+        {
+          "tag_uid": "VID_27__T01",
+          "alias_ui": "Hablante 1",
+          "speaker_tag": "SPEAKER_01",
+          "n_interv_total": 1,
+          "n_interv_ge10": 1,
+          "palabras_total": 47,
+          "palabras_ge10": 47,
+          "first_block_idx": 40,
+          "pred_speaker_name": "Comediante/Invitado",
+          "pred_es_candidato": 0,
+          "microclips": [
+            {
+              "clip_uid": "VID_27__T01__M1",
+              "posicion": "inicio",
+              "id_intervencion": 40,
+              "t_inicio": 1530.572,
+              "t_fin": 1540.572,
+              "duracion": 10.0,
+              "texto_clip": "que... Oye, llevé las elecciones. ¿Qué pasa? ¿Por qué no me llaman? Es que careca. Es que, hombre... Si hay algo que me da rabia es esa gente que ha nacido en el",
+              "archivo_clip": "VID_27__T01__M1.mp3",
+              "sha256_clip": "3e705af6cba47aebe084e31284455a911f278af32653e39209bbea9e46cfa928"
+            }
+          ]
+        },
+        {
+          "tag_uid": "VID_27__T02",
+          "alias_ui": "Hablante 2",
+          "speaker_tag": "SPEAKER_03",
+          "n_interv_total": 20,
+          "n_interv_ge10": 20,
+          "palabras_total": 3880,
+          "palabras_ge10": 3880,
+          "first_block_idx": 1,
+          "pred_speaker_name": "Carlos Álvarez (Candidato Presidencial / Humorista)",
+          "pred_es_candidato": 1,
+          "microclips": [
+            {
+              "clip_uid": "VID_27__T02__M1",
+              "posicion": "inicio",
+              "id_intervencion": 1,
+              "t_inicio": 92.6,
+              "t_fin": 102.6,
+              "duracion": 10.0,
+              "texto_clip": "me da un bagaje, una experiencia que yo la valoro mucho. Porque eso es importante en un hombre de Estado. Que hemos tenido muchos presidentes, pero pocos estadistas.",
+              "archivo_clip": "VID_27__T02__M1.mp3",
+              "sha256_clip": "7660700bc0a8ee2c174dd10522c7e0590275c09af8dc89ac0bbbb0945ce38c58"
+            },
+            {
+              "clip_uid": "VID_27__T02__M2",
+              "posicion": "medio",
+              "id_intervencion": 21,
+              "t_inicio": 814.361,
+              "t_fin": 824.361,
+              "duracion": 10.0,
+              "texto_clip": "mejores gentes. Hay buenas personas y gente honesta, capaz, que ame a su país, de distintas tiendas políticas. ¿Y por qué no convocarlos? De eso se trata. Lamentablemente los políticos se encierran",
+              "archivo_clip": "VID_27__T02__M2.mp3",
+              "sha256_clip": "4df259f808ec3750724cf428a0fd590c531b343c4cbaa00ec407ad4da256a027"
+            },
+            {
+              "clip_uid": "VID_27__T02__M3",
+              "posicion": "fin",
+              "id_intervencion": 41,
+              "t_inicio": 1552.331,
+              "t_fin": 1562.331,
+              "duracion": 10.0,
+              "texto_clip": "Y gracias por tanto cariño a la gente, gracias por su compromiso. Y al Perú no lo salvo una sola persona, al Perú lo salvamos todos. Hay que",
+              "archivo_clip": "VID_27__T02__M3.mp3",
+              "sha256_clip": "df50d691fed918131c36895dee12dd058112f528f5b80b5208b38ada9497e3f7"
+            }
+          ]
+        },
+        {
+          "tag_uid": "VID_27__T03",
+          "alias_ui": "Hablante 3",
+          "speaker_tag": "SPEAKER_02",
+          "n_interv_total": 20,
+          "n_interv_ge10": 20,
+          "palabras_total": 833,
+          "palabras_ge10": 833,
+          "first_block_idx": 0,
+          "pred_speaker_name": "Alfonso Barrera (Conductor)",
+          "pred_es_candidato": 0,
+          "microclips": [
+            {
+              "clip_uid": "VID_27__T03__M1",
+              "posicion": "inicio",
+              "id_intervencion": 0,
+              "t_inicio": 22.692,
+              "t_fin": 32.692,
+              "duracion": 10.0,
+              "texto_clip": "sabemos muchísimo, pero de Carlos Álvarez como político conocemos muy poco. Hoy día le damos la bienvenida al hombre que deja los escenarios y al hombre que toma las riendas",
+              "archivo_clip": "VID_27__T03__M1.mp3",
+              "sha256_clip": "19a19eeb3c55622d2e07b19f1f40a368538f6c21172e7f75150d469a9219ead8"
+            },
+            {
+              "clip_uid": "VID_27__T03__M2",
+              "posicion": "medio",
+              "id_intervencion": 20,
+              "t_inicio": 796.887,
+              "t_fin": 802.536,
+              "duracion": 5.649,
+              "texto_clip": "Es muy difícil. ¿Eres dispuesto a llamar a alguno de tus gabinetes a distintos candidatos presidenciales?",
+              "archivo_clip": "VID_27__T03__M2.mp3",
+              "sha256_clip": "c5593b1f52e5d1d58ccf807173a30927c1c81e86d2e9eeda3aee1dcb57eedda2"
+            },
+            {
+              "clip_uid": "VID_27__T03__M3",
+              "posicion": "fin",
+              "id_intervencion": 39,
+              "t_inicio": 1515.552,
+              "t_fin": 1525.552,
+              "duracion": 10.0,
+              "texto_clip": "en Aldea con Willax... Y no perdamos el humor. La despedida a el padre Maritín, Alejandro Choledo, a una de las viejas pitucas de La Molina, a tantos",
+              "archivo_clip": "VID_27__T03__M3.mp3",
+              "sha256_clip": "c9eff3a6b58d9957b58fbd1f930e2a6b148c75ceb7cdc1092a79716cd174fc39"
+            }
+          ]
+        },
+        {
+          "tag_uid": "VID_27__T04",
+          "alias_ui": "Hablante 4",
+          "speaker_tag": "SPEAKER_00",
+          "n_interv_total": 1,
+          "n_interv_ge10": 1,
+          "palabras_total": 28,
+          "palabras_ge10": 28,
+          "first_block_idx": 38,
+          "pred_speaker_name": "Colaborador (Willax TV)",
+          "pred_es_candidato": 0,
+          "microclips": [
+            {
+              "clip_uid": "VID_27__T04__M1",
+              "posicion": "inicio",
+              "id_intervencion": 38,
+              "t_inicio": 1499.872,
+              "t_fin": 1509.872,
+              "duracion": 10.0,
+              "texto_clip": "Acuña también. Amigos. Alfonsito. Amigos, ya el día con Willax. Si quiere saber algo, pregúntale al 2 o al 3. Porque",
+              "archivo_clip": "VID_27__T04__M1.mp3",
+              "sha256_clip": "c9d2f408cb5c34f8f4d1b66ca574fadf7a24f20c3be830efb632be07004afedd"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "video_uid": "VID_28",
+      "orden_anotacion": 12,
+      "stem": "21_3_carlosal",
+      "video_id": 21,
+      "candidato_id": "3_carlosal",
+      "candidato_nombre": "Carlos Álvarez",
+      "estrato": "B",
+      "criterio_seleccion": "ampliacion_aleatoria_sin_reemplazo",
+      "riesgos_detectados": [
+        "unmapped_ge50w",
+        "tag_after60_elig"
+      ],
+      "csv_relpath": "Resultados/Consolidado/21_3_carlosal.csv",
+      "json_relpath": "Resultados/Diario/21_3_carlosal.json",
+      "wav_relpath": "Resultados/Audios/21_3_carlosal.wav",
+      "sha256_csv": "0c7310e6542cc87fa4d0de737afdb9f9726739e98f976ed6a4d946e18b12198a",
+      "sha256_json": "29b2aa0323d18e936b451bc5f158ec84c630132e78c5cef610b4caa3867dc6e3",
+      "sha256_wav": "f3ea33865194b5ee2988564836912b819e895a8ae59db639511affac29d12593",
+      "duracion_audio_s": 1645.459,
+      "n_intervenciones_total": 81,
+      "n_tags_elegibles": 4,
+      "tags": [
+        {
+          "tag_uid": "VID_28__T01",
+          "alias_ui": "Hablante 1",
+          "speaker_tag": "SPEAKER_01",
+          "n_interv_total": 1,
+          "n_interv_ge10": 1,
+          "palabras_total": 18,
+          "palabras_ge10": 18,
+          "first_block_idx": 62,
+          "pred_speaker_name": "SPEAKER_01",
+          "pred_es_candidato": 0,
+          "microclips": [
+            {
+              "clip_uid": "VID_28__T01__M1",
+              "posicion": "inicio",
+              "id_intervencion": 62,
+              "t_inicio": 1287.099,
+              "t_fin": 1293.062,
+              "duracion": 5.963,
+              "texto_clip": "Porque a mí me interesan más los del callao. ¿Qué es eso? Para tener amigos se necesita amistad.",
+              "archivo_clip": "VID_28__T01__M1.mp3",
+              "sha256_clip": "9d36c9bfcf419d2981846b7e7b69d33fb782395b9a7445eb86f7ae593474f61b"
+            }
+          ]
+        },
+        {
+          "tag_uid": "VID_28__T02",
+          "alias_ui": "Hablante 2",
+          "speaker_tag": "SPEAKER_00",
+          "n_interv_total": 1,
+          "n_interv_ge10": 1,
+          "palabras_total": 77,
+          "palabras_ge10": 77,
+          "first_block_idx": 79,
+          "pred_speaker_name": "SPEAKER_00",
+          "pred_es_candidato": 0,
+          "microclips": [
+            {
+              "clip_uid": "VID_28__T02__M1",
+              "posicion": "inicio",
+              "id_intervencion": 79,
+              "t_inicio": 1614.079,
+              "t_fin": 1624.079,
+              "duracion": 10.0,
+              "texto_clip": "Chamán me quiere embacar, me quiere destruir. ¿Qué me aconseja? Dina, ¿alguna vez has visto un amanecer desde una montaña? Sí, maestro. Dina, ¿alguna vez has visto un ave surcar los cielos?",
+              "archivo_clip": "VID_28__T02__M1.mp3",
+              "sha256_clip": "657883b1fb0e303d72b3f710f550b2a6df57fc092a49f5e4ef556ecd279f99d2"
+            }
+          ]
+        },
+        {
+          "tag_uid": "VID_28__T03",
+          "alias_ui": "Hablante 3",
+          "speaker_tag": "SPEAKER_02",
+          "n_interv_total": 40,
+          "n_interv_ge10": 39,
+          "palabras_total": 1877,
+          "palabras_ge10": 1869,
+          "first_block_idx": 0,
+          "pred_speaker_name": "Cristian Marín (Conductor/Entrevistador)",
+          "pred_es_candidato": 0,
+          "microclips": [
+            {
+              "clip_uid": "VID_28__T03__M1",
+              "posicion": "inicio",
+              "id_intervencion": 2,
+              "t_inicio": 8.559,
+              "t_fin": 18.559,
+              "duracion": 10.0,
+              "texto_clip": "tu situación en País para Todos, la agrupación política que te ha acogido y que, dicho sea de paso, se ha querido complicar el tema en Fiscalía por la denuncia de un ciudadano y que parece haber acogido",
+              "archivo_clip": "VID_28__T03__M1.mp3",
+              "sha256_clip": "b29973e4398d38d0f77e6a3ebced08e83312b696815a418e72474be3810473d9"
+            },
+            {
+              "clip_uid": "VID_28__T03__M2",
+              "posicion": "medio",
+              "id_intervencion": 40,
+              "t_inicio": 768.77,
+              "t_fin": 777.479,
+              "duracion": 8.709,
+              "texto_clip": "¿Cómo a la vez la reformas y sacas a los malos elementos y le empoderas? Mayor presupuesto, digamos, mejores sueldos, protección, salud para los familiares.",
+              "archivo_clip": "VID_28__T03__M2.mp3",
+              "sha256_clip": "faff24afdedefac865cd2f0f45816c7b54418413e105a56fcdd5f6f468956247"
+            },
+            {
+              "clip_uid": "VID_28__T03__M3",
+              "posicion": "fin",
+              "id_intervencion": 80,
+              "t_inicio": 1631.737,
+              "t_fin": 1639.121,
+              "duracion": 7.384,
+              "texto_clip": "Carlos Álvarez, candidato, ¿qué precandidato? Candidato de País para Todos. Muchísimas gracias, Carlos. Gracias, gracias. Vamos a la pausa y venimos.",
+              "archivo_clip": "VID_28__T03__M3.mp3",
+              "sha256_clip": "58cdba8a1a08b6a02da9ae98bfb7ff5c5c4846acce371d4bbcb15868aff794b1"
+            }
+          ]
+        },
+        {
+          "tag_uid": "VID_28__T04",
+          "alias_ui": "Hablante 4",
+          "speaker_tag": "SPEAKER_03",
+          "n_interv_total": 39,
+          "n_interv_ge10": 36,
+          "palabras_total": 3526,
+          "palabras_ge10": 3506,
+          "first_block_idx": 1,
+          "pred_speaker_name": "Carlos Álvarez (Precandidato a la Presidencia / Humorista Político)",
+          "pred_es_candidato": 1,
+          "microclips": [
+            {
+              "clip_uid": "VID_28__T04__M1",
+              "posicion": "inicio",
+              "id_intervencion": 3,
+              "t_inicio": 48.944,
+              "t_fin": 58.944,
+              "duracion": 10.0,
+              "texto_clip": "con el tema de la pena de muerte, que me acusa, me denuncia porque quiere expulsar a los delincuentes extranjeros del Perú, me acusa porque pido la pena de muerte contra los violadores de criaturas.",
+              "archivo_clip": "VID_28__T04__M1.mp3",
+              "sha256_clip": "f6e1509ed8925eaf8c5879714915216716a2a25e2779ef4c652b30572a79f60c"
+            },
+            {
+              "clip_uid": "VID_28__T04__M2",
+              "posicion": "medio",
+              "id_intervencion": 43,
+              "t_inicio": 892.023,
+              "t_fin": 902.023,
+              "duracion": 10.0,
+              "texto_clip": "¿están riendo de nosotros? O sea, leotes por manejar borrachos, violencia familiar. Son delitos, está bien, pero no lo que están poniendo contra la pared a 34 millones de peruanos. Ya",
+              "archivo_clip": "VID_28__T04__M2.mp3",
+              "sha256_clip": "725ad5f2a3929b9974b1c2a61b1ca5c4f9cd93148bb0e6a1db8a1e73b7c21517"
+            },
+            {
+              "clip_uid": "VID_28__T04__M3",
+              "posicion": "fin",
+              "id_intervencion": 78,
+              "t_inicio": 1595.354,
+              "t_fin": 1605.354,
+              "duracion": 10.0,
+              "texto_clip": "me están tachando y no soy candidato. Normal, yo no tengo ningún problema. Yo me enfrento a todo. Esto te está ayudando y te va a levantar finalmente. Bueno, ojalá vaya bastante gente al Bianca de Barranco. Barranco el 2 de mayo.",
+              "archivo_clip": "VID_28__T04__M3.mp3",
+              "sha256_clip": "4dada0339a5b6608f615a4c67998562d6b3511b7429d44f78890e6998f8272f3"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "video_uid": "VID_29",
+      "orden_anotacion": 13,
+      "stem": "18_2_rla",
+      "video_id": 18,
+      "candidato_id": "2_rla",
+      "candidato_nombre": "Rafael López Aliaga",
+      "estrato": "B",
+      "criterio_seleccion": "ampliacion_aleatoria_sin_reemplazo",
+      "riesgos_detectados": [],
+      "csv_relpath": "Resultados/Consolidado/18_2_rla.csv",
+      "json_relpath": "Resultados/Diario/18_2_rla.json",
+      "wav_relpath": "Resultados/Audios/18_2_rla.wav",
+      "sha256_csv": "5c9e1edb76ea5c1958699bedfc5784fed202d64a32bc4e622368bb3234b4b9b8",
+      "sha256_json": "c9f64a34d71b313a7798bab22614532dd8a67f0ae3010d8e132f1da3fc41412d",
+      "sha256_wav": "fb7000a50431e70a29c7eb62a98aca93aee3137fce2799fa7df63946afd63a4e",
+      "duracion_audio_s": 4868.923,
+      "n_intervenciones_total": 330,
+      "n_tags_elegibles": 2,
+      "tags": [
+        {
+          "tag_uid": "VID_29__T01",
+          "alias_ui": "Hablante 1",
+          "speaker_tag": "SPEAKER_00",
+          "n_interv_total": 161,
+          "n_interv_ge10": 114,
+          "palabras_total": 3413,
+          "palabras_ge10": 3198,
+          "first_block_idx": 0,
+          "pred_speaker_name": "Juan Carlos Valdivia (Entrevistador)",
+          "pred_es_candidato": 0,
+          "microclips": [
+            {
+              "clip_uid": "VID_29__T01__M1",
+              "posicion": "inicio",
+              "id_intervencion": 0,
+              "t_inicio": 6.726,
+              "t_fin": 16.727,
+              "duracion": 10.001,
+              "texto_clip": "te digo la verdad, me siento muy contento, bueno, después de tanto tiempo de haber empezado. Yo siempre he hablado de política, siempre he hecho análisis de política, pero nunca me",
+              "archivo_clip": "VID_29__T01__M1.mp3",
+              "sha256_clip": "1db519f1622e2293a4d8fac891712a3df8a410c1303dce35e7b784b9b78779df"
+            },
+            {
+              "clip_uid": "VID_29__T01__M2",
+              "posicion": "medio",
+              "id_intervencion": 162,
+              "t_inicio": 2211.732,
+              "t_fin": 2219.479,
+              "duracion": 7.747,
+              "texto_clip": "Que te da a ti más porcentaje de lo que... Pero no lo digo porque no lo he confirmado todavía. Cuando aumenta la muestra... Aumenta la muestra de más seguridad, más certeza.",
+              "archivo_clip": "VID_29__T01__M2.mp3",
+              "sha256_clip": "effab67537d05e439f7041b40702c850be3742a00d8ce100f7ee7a7937b3715e"
+            },
+            {
+              "clip_uid": "VID_29__T01__M3",
+              "posicion": "fin",
+              "id_intervencion": 329,
+              "t_inicio": 4865.852,
+              "t_fin": 4868.516,
+              "duracion": 2.664,
+              "texto_clip": "Muchas gracias. Muchas gracias a todos. Chau, chau, chau, chau.",
+              "archivo_clip": "VID_29__T01__M3.mp3",
+              "sha256_clip": "15be7fa130b41a8cd53fbea07b68c4ddf17724b296818fb51244f32d784d6d27"
+            }
+          ]
+        },
+        {
+          "tag_uid": "VID_29__T02",
+          "alias_ui": "Hablante 2",
+          "speaker_tag": "SPEAKER_01",
+          "n_interv_total": 163,
+          "n_interv_ge10": 137,
+          "palabras_total": 12529,
+          "palabras_ge10": 12413,
+          "first_block_idx": 1,
+          "pred_speaker_name": "Rafael López Aliaga (Candidato Presidencial / Ingeniero)",
+          "pred_es_candidato": 1,
+          "microclips": [
+            {
+              "clip_uid": "VID_29__T02__M1",
+              "posicion": "inicio",
+              "id_intervencion": 11,
+              "t_inicio": 112.245,
+              "t_fin": 122.245,
+              "duracion": 10.0,
+              "texto_clip": "Eso por mí veo raro. Yo me estoy haciendo la campaña normal, pero tienes que ir a todas las ciudades, todos los pueblos, hablar, dirigirte a todas las bases, estar con los dirigentes.",
+              "archivo_clip": "VID_29__T02__M1.mp3",
+              "sha256_clip": "de5124e43de53035c48b77ef45bcf4529b598988f58b5ee657357f12c6d3d986"
+            },
+            {
+              "clip_uid": "VID_29__T02__M2",
+              "posicion": "medio",
+              "id_intervencion": 173,
+              "t_inicio": 2472.744,
+              "t_fin": 2482.744,
+              "duracion": 10.0,
+              "texto_clip": "nada. Sino salir así nomás a la brava, a chambear y revisar obras. Porque Lucho era de atrás al milímetro. Estaba el detalle. O sea, era un loco. Chiflado. Yo le decía a",
+              "archivo_clip": "VID_29__T02__M2.mp3",
+              "sha256_clip": "310d778ba2e35a302c10c8fac9bcb21cf959d284a1c6322bebfbf49478d2b61a"
+            },
+            {
+              "clip_uid": "VID_29__T02__M3",
+              "posicion": "fin",
+              "id_intervencion": 328,
+              "t_inicio": 4859.905,
+              "t_fin": 4864.13,
+              "duracion": 4.225,
+              "texto_clip": "Has llegado mejor. Has llegado mejor ya del porque pues has trabajado demasiado.",
+              "archivo_clip": "VID_29__T02__M3.mp3",
+              "sha256_clip": "96949347dc8e1c9f6ea58ef116dee4a1d403beefbaa261ae8c1e3e59eee13412"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "video_uid": "VID_30",
+      "orden_anotacion": 14,
+      "stem": "9_1_keiko",
+      "video_id": 9,
+      "candidato_id": "1_keiko",
+      "candidato_nombre": "Keiko Fujimori",
+      "estrato": "B",
+      "criterio_seleccion": "ampliacion_aleatoria_sin_reemplazo",
+      "riesgos_detectados": [
+        "unmapped_ge50w",
+        "tag_after60_elig",
+        "many_speakers_ge5"
+      ],
+      "csv_relpath": "Resultados/Consolidado/9_1_keiko.csv",
+      "json_relpath": "Resultados/Diario/9_1_keiko.json",
+      "wav_relpath": "Resultados/Audios/9_1_keiko.wav",
+      "sha256_csv": "3bea0ad602ee0639e80f74025d86b972ddfe0aec08eb6c576c9da065c42c727a",
+      "sha256_json": "2b9be841f986c03c825312f1d91290ca22becc2ca2884799c4063ead0edff22d",
+      "sha256_wav": "51cbf9eb4d017c7616035a9b581e0f25fd38e0113e143aba81b99218a5237cd2",
+      "duracion_audio_s": 3590.002,
+      "n_intervenciones_total": 116,
+      "n_tags_elegibles": 13,
+      "tags": [
+        {
+          "tag_uid": "VID_30__T01",
+          "alias_ui": "Hablante 1",
+          "speaker_tag": "SPEAKER_15",
+          "n_interv_total": 3,
+          "n_interv_ge10": 1,
+          "palabras_total": 21,
+          "palabras_ge10": 10,
+          "first_block_idx": 38,
+          "pred_speaker_name": "SPEAKER_15",
+          "pred_es_candidato": 0,
+          "microclips": [
+            {
+              "clip_uid": "VID_30__T01__M1",
+              "posicion": "inicio",
+              "id_intervencion": 38,
+              "t_inicio": 1145.879,
+              "t_fin": 1157.592,
+              "duracion": 11.713,
+              "texto_clip": "Las nuevas voces se unen forjando identidad, información y veracidad.",
+              "archivo_clip": "VID_30__T01__M1.mp3",
+              "sha256_clip": "0b1eada3a111ed7df29235f77c1f640691f331156a1bf3aec9e73645c0764c3b"
+            }
+          ]
+        },
+        {
+          "tag_uid": "VID_30__T02",
+          "alias_ui": "Hablante 2",
+          "speaker_tag": "SPEAKER_08",
+          "n_interv_total": 1,
+          "n_interv_ge10": 1,
+          "palabras_total": 35,
+          "palabras_ge10": 35,
+          "first_block_idx": 36,
+          "pred_speaker_name": "SPEAKER_08",
+          "pred_es_candidato": 0,
+          "microclips": [
+            {
+              "clip_uid": "VID_30__T02__M1",
+              "posicion": "inicio",
+              "id_intervencion": 36,
+              "t_inicio": 1076.59,
+              "t_fin": 1088.195,
+              "duracion": 11.605,
+              "texto_clip": "Es un libro de desborde, ¿no? Que se sale de los límites en todo momento, desde la portada hasta una forma como tradicionalmente se podría escribir una novela que tiene ciertos patrones y ciertas reglas.",
+              "archivo_clip": "VID_30__T02__M1.mp3",
+              "sha256_clip": "8f718cf8b655d1c6c7e8583bc97eac972d72f0528277218bdf7623f17b49bf25"
+            }
+          ]
+        },
+        {
+          "tag_uid": "VID_30__T03",
+          "alias_ui": "Hablante 3",
+          "speaker_tag": "SPEAKER_12",
+          "n_interv_total": 8,
+          "n_interv_ge10": 5,
+          "palabras_total": 182,
+          "palabras_ge10": 164,
+          "first_block_idx": 33,
+          "pred_speaker_name": "SPEAKER_12",
+          "pred_es_candidato": 0,
+          "microclips": [
+            {
+              "clip_uid": "VID_30__T03__M1",
+              "posicion": "inicio",
+              "id_intervencion": 35,
+              "t_inicio": 1064.797,
+              "t_fin": 1074.797,
+              "duracion": 10.0,
+              "texto_clip": "próxima autora favorita con la guía de Entre Libros. La escritora María José Arguedas reseña su más reciente libro,",
+              "archivo_clip": "VID_30__T03__M1.mp3",
+              "sha256_clip": "f893f2e6bd174eb82a20c4bb587e28a20ff9c9fbc26aa7021af3751c662504e8"
+            },
+            {
+              "clip_uid": "VID_30__T03__M2",
+              "posicion": "medio",
+              "id_intervencion": 68,
+              "t_inicio": 2103.212,
+              "t_fin": 2108.642,
+              "duracion": 5.43,
+              "texto_clip": "En Comas, ciudad del color y del teatro. Escucha Radio Nacional 89.3 FM.",
+              "archivo_clip": "VID_30__T03__M2.mp3",
+              "sha256_clip": "1bf32b26023540bede2bba07981f4edaa8e0f06a1cdbb9e7c818807433fdc6cf"
+            },
+            {
+              "clip_uid": "VID_30__T03__M3",
+              "posicion": "fin",
+              "id_intervencion": 72,
+              "t_inicio": 2193.786,
+              "t_fin": 2196.83,
+              "duracion": 3.044,
+              "texto_clip": "Radio Nacional, 89 años, unidos. Nacional, en simultáneo con TV Perú.",
+              "archivo_clip": "VID_30__T03__M3.mp3",
+              "sha256_clip": "ec145d1822915895a9c6eef427be517d00e8475cdf56c127fa0f49826e62dd8e"
+            }
+          ]
+        },
+        {
+          "tag_uid": "VID_30__T04",
+          "alias_ui": "Hablante 4",
+          "speaker_tag": "SPEAKER_00",
+          "n_interv_total": 1,
+          "n_interv_ge10": 1,
+          "palabras_total": 40,
+          "palabras_ge10": 40,
+          "first_block_idx": 104,
+          "pred_speaker_name": "SPEAKER_00",
+          "pred_es_candidato": 0,
+          "microclips": [
+            {
+              "clip_uid": "VID_30__T04__M1",
+              "posicion": "inicio",
+              "id_intervencion": 104,
+              "t_inicio": 3153.885,
+              "t_fin": 3163.885,
+              "duracion": 10.0,
+              "texto_clip": "y mi pregunta es la siguiente. ¿Qué políticas promoverá para integrar económicamente a las comunidades altoadinas de Puno, respetando su identidad cultural y fortaleciendo las economías locales?",
+              "archivo_clip": "VID_30__T04__M1.mp3",
+              "sha256_clip": "afa0ffcb323ebeacf9e4fd518d45e99c6218466c261e5cc09dae7a943da38b58"
+            }
+          ]
+        },
+        {
+          "tag_uid": "VID_30__T05",
+          "alias_ui": "Hablante 5",
+          "speaker_tag": "SPEAKER_03",
+          "n_interv_total": 3,
+          "n_interv_ge10": 3,
+          "palabras_total": 156,
+          "palabras_ge10": 156,
+          "first_block_idx": 34,
+          "pred_speaker_name": "SPEAKER_03",
+          "pred_es_candidato": 0,
+          "microclips": [
+            {
+              "clip_uid": "VID_30__T05__M1",
+              "posicion": "inicio",
+              "id_intervencion": 34,
+              "t_inicio": 1031.553,
+              "t_fin": 1041.553,
+              "duracion": 10.0,
+              "texto_clip": "es importante, por lo que debes ser de 30 o más y debes reaplicarlo cada dos horas. Protégete con sombrero de ala ancha, lentes de sol y ropa",
+              "archivo_clip": "VID_30__T05__M1.mp3",
+              "sha256_clip": "bc947f7a70a4f227aed4abef308efe95973c0539c81520838c534edc35bd8be8"
+            },
+            {
+              "clip_uid": "VID_30__T05__M2",
+              "posicion": "medio",
+              "id_intervencion": 65,
+              "t_inicio": 2070.786,
+              "t_fin": 2082.212,
+              "duracion": 11.426,
+              "texto_clip": "Las noticias son valiosas cuando son confiables. Por eso, el equipo periodístico de El Informativo trabaja todos los días para ofrecerte información veraz y objetiva.",
+              "archivo_clip": "VID_30__T05__M2.mp3",
+              "sha256_clip": "fec22d57ce977292db26c28a1d06f61b5529ef97b01c20e1dd16b73e36f0f8f9"
+            },
+            {
+              "clip_uid": "VID_30__T05__M3",
+              "posicion": "fin",
+              "id_intervencion": 67,
+              "t_inicio": 2090.857,
+              "t_fin": 2097.481,
+              "duracion": 6.624,
+              "texto_clip": "El Informativo. Escucha nuestra edición de la mañana de lunes a viernes de 6 a 8 por Radio Nacional.",
+              "archivo_clip": "VID_30__T05__M3.mp3",
+              "sha256_clip": "b18f0b6d9196ba29be1fbb94f20965f8fde5f822bca67e17ea78df86ee80cae4"
+            }
+          ]
+        },
+        {
+          "tag_uid": "VID_30__T06",
+          "alias_ui": "Hablante 6",
+          "speaker_tag": "SPEAKER_06",
+          "n_interv_total": 1,
+          "n_interv_ge10": 1,
+          "palabras_total": 20,
+          "palabras_ge10": 20,
+          "first_block_idx": 115,
+          "pred_speaker_name": "SPEAKER_06",
+          "pred_es_candidato": 0,
+          "microclips": [
+            {
+              "clip_uid": "VID_30__T06__M1",
+              "posicion": "inicio",
+              "id_intervencion": 115,
+              "t_inicio": 3571.403,
+              "t_fin": 3580.215,
+              "duracion": 8.812,
+              "texto_clip": "Esto es lo que está pasando en el Perú, en sus regiones y en el mundo. Estos son los titulares.",
+              "archivo_clip": "VID_30__T06__M1.mp3",
+              "sha256_clip": "faf4ab073f380506a06f9ee43f58a8aaa954908d1347df2a864f23caf3290415"
+            }
+          ]
+        },
+        {
+          "tag_uid": "VID_30__T07",
+          "alias_ui": "Hablante 7",
+          "speaker_tag": "SPEAKER_05",
+          "n_interv_total": 24,
+          "n_interv_ge10": 23,
+          "palabras_total": 973,
+          "palabras_ge10": 970,
+          "first_block_idx": 1,
+          "pred_speaker_name": "Ricardo (Presentador/Entrevistador)",
+          "pred_es_candidato": 0,
+          "microclips": [
+            {
+              "clip_uid": "VID_30__T07__M1",
+              "posicion": "inicio",
+              "id_intervencion": 1,
+              "t_inicio": 10.901,
+              "t_fin": 15.883,
+              "duracion": 4.982,
+              "texto_clip": "Nacional, en simultáneo con TV Perú. ¿Cómo estás Karina? Buenas noches. Faltan 58 días para las elecciones, el desesperado 12 de abril.",
+              "archivo_clip": "VID_30__T07__M1.mp3",
+              "sha256_clip": "0524a7464da3b20325d120fa194d1f3ca89e9bc9b3e47f18a62787b60cb05c41"
+            },
+            {
+              "clip_uid": "VID_30__T07__M2",
+              "posicion": "medio",
+              "id_intervencion": 43,
+              "t_inicio": 1222.541,
+              "t_fin": 1232.541,
+              "duracion": 10.0,
+              "texto_clip": "a este aspecto y una de las últimas propuestas que usted ha alcanzado, aparte de presentar a cuatro representantes que se van a encargar en esa materia, es de la presencia de militares en",
+              "archivo_clip": "VID_30__T07__M2.mp3",
+              "sha256_clip": "f9e97da8e312eeade58a628350979cc1ab5ac604e27f2c38ef82661da4265b42"
+            },
+            {
+              "clip_uid": "VID_30__T07__M3",
+              "posicion": "fin",
+              "id_intervencion": 113,
+              "t_inicio": 3543.617,
+              "t_fin": 3549.021,
+              "duracion": 5.404,
+              "texto_clip": "A José William Zapata, candidato de Avanza País, quien también nos va a dar a conocer cuáles son sus planteamientos de gobierno.",
+              "archivo_clip": "VID_30__T07__M3.mp3",
+              "sha256_clip": "664bf719f78b6f4c15f02c9bac10d1187fe1dc0a4111ffdede0c8c28299f1ae1"
+            }
+          ]
+        },
+        {
+          "tag_uid": "VID_30__T08",
+          "alias_ui": "Hablante 8",
+          "speaker_tag": "SPEAKER_04",
+          "n_interv_total": 2,
+          "n_interv_ge10": 2,
+          "palabras_total": 57,
+          "palabras_ge10": 57,
+          "first_block_idx": 42,
+          "pred_speaker_name": "SPEAKER_04",
+          "pred_es_candidato": 0,
+          "microclips": [
+            {
+              "clip_uid": "VID_30__T08__M1",
+              "posicion": "inicio",
+              "id_intervencion": 42,
+              "t_inicio": 1181.176,
+              "t_fin": 1184.598,
+              "duracion": 3.422,
+              "texto_clip": "Un lugar para revivir tus programas favoritos de hoy y siempre.",
+              "archivo_clip": "VID_30__T08__M1.mp3",
+              "sha256_clip": "92043bf9b0905e471c548a52974799a2024bdd54f33b3a678f421e84acd05c95"
+            },
+            {
+              "clip_uid": "VID_30__T08__M2",
+              "posicion": "fin",
+              "id_intervencion": 69,
+              "t_inicio": 2119.551,
+              "t_fin": 2129.551,
+              "duracion": 10.0,
+              "texto_clip": "oración. A las 11 de la mañana, la misa dominical desde la Catedral de Lima. La fe nos une los domingos. Solo por",
+              "archivo_clip": "VID_30__T08__M2.mp3",
+              "sha256_clip": "0a9c585c2f2a1be4101c42296a2fb157716a818bacd84c03180ff307a7867db1"
+            }
+          ]
+        },
+        {
+          "tag_uid": "VID_30__T09",
+          "alias_ui": "Hablante 9",
+          "speaker_tag": "SPEAKER_02",
+          "n_interv_total": 1,
+          "n_interv_ge10": 1,
+          "palabras_total": 333,
+          "palabras_ge10": 333,
+          "first_block_idx": 14,
+          "pred_speaker_name": "Narrador (Informe de Hoja de Vida)",
+          "pred_es_candidato": 0,
+          "microclips": [
+            {
+              "clip_uid": "VID_30__T09__M1",
+              "posicion": "inicio",
+              "id_intervencion": 14,
+              "t_inicio": 251.012,
+              "t_fin": 261.012,
+              "duracion": 10.0,
+              "texto_clip": "proceso electoral. Precisamente en paralelo a esas postulaciones, su rol se ha concentrado en la dirección partidaria, desde la Fundación",
+              "archivo_clip": "VID_30__T09__M1.mp3",
+              "sha256_clip": "d7ebff82e8fc4e4b0e3240b60a64012a5170558191c00b981bd2ff1dfb11b34d"
+            }
+          ]
+        },
+        {
+          "tag_uid": "VID_30__T10",
+          "alias_ui": "Hablante 10",
+          "speaker_tag": "SPEAKER_01",
+          "n_interv_total": 1,
+          "n_interv_ge10": 1,
+          "palabras_total": 23,
+          "palabras_ge10": 23,
+          "first_block_idx": 66,
+          "pred_speaker_name": "SPEAKER_01",
+          "pred_es_candidato": 0,
+          "microclips": [
+            {
+              "clip_uid": "VID_30__T10__M1",
+              "posicion": "inicio",
+              "id_intervencion": 66,
+              "t_inicio": 2082.713,
+              "t_fin": 2090.297,
+              "duracion": 7.584,
+              "texto_clip": "A las 6 de la mañana estamos listos para ponerte al tanto de la información que necesitas conocer antes de empezar tu jornada.",
+              "archivo_clip": "VID_30__T10__M1.mp3",
+              "sha256_clip": "1aa28c3556ad1fc2b029212da468934d96006ef9f6f34de32149201774ec9912"
+            }
+          ]
+        },
+        {
+          "tag_uid": "VID_30__T11",
+          "alias_ui": "Hablante 11",
+          "speaker_tag": "SPEAKER_13",
+          "n_interv_total": 1,
+          "n_interv_ge10": 1,
+          "palabras_total": 58,
+          "palabras_ge10": 58,
+          "first_block_idx": 75,
+          "pred_speaker_name": "SPEAKER_13",
+          "pred_es_candidato": 0,
+          "microclips": [
+            {
+              "clip_uid": "VID_30__T11__M1",
+              "posicion": "inicio",
+              "id_intervencion": 75,
+              "t_inicio": 2258.21,
+              "t_fin": 2268.21,
+              "duracion": 10.0,
+              "texto_clip": "mochila de emergencia, tac, epinaiki, chaita, ca, amap, punin, cuncaichu. Guasimanta, lox, jtiki, tac, posti, con la manta,",
+              "archivo_clip": "VID_30__T11__M1.mp3",
+              "sha256_clip": "c7b543c7459275c94cff8a173f14cd33c700e3347ae6d5e415c4eeec25ea55de"
+            }
+          ]
+        },
+        {
+          "tag_uid": "VID_30__T12",
+          "alias_ui": "Hablante 12",
+          "speaker_tag": "SPEAKER_11",
+          "n_interv_total": 35,
+          "n_interv_ge10": 33,
+          "palabras_total": 4727,
+          "palabras_ge10": 4719,
+          "first_block_idx": 16,
+          "pred_speaker_name": "Keiko Fujimori (Candidata Presidencial - Fuerza Popular)",
+          "pred_es_candidato": 1,
+          "microclips": [
+            {
+              "clip_uid": "VID_30__T12__M1",
+              "posicion": "inicio",
+              "id_intervencion": 16,
+              "t_inicio": 354.8,
+              "t_fin": 361.487,
+              "duracion": 6.687,
+              "texto_clip": "Muy intenso este corto video, pero que relata 30 años de mi participación de vida pública que he tenido en nuestro país.",
+              "archivo_clip": "VID_30__T12__M1.mp3",
+              "sha256_clip": "e0837582eaf10b25c37cd2f238265a433bb02fffd770c6da86ce4e75cc0ac08f"
+            },
+            {
+              "clip_uid": "VID_30__T12__M2",
+              "posicion": "medio",
+              "id_intervencion": 60,
+              "t_inicio": 1964.848,
+              "t_fin": 1974.848,
+              "duracion": 10.0,
+              "texto_clip": "cuentas en el Banco de la Nación y estos aportes que vengan del sector privado tienen que ser bancarizados y lo segundo se va a",
+              "archivo_clip": "VID_30__T12__M2.mp3",
+              "sha256_clip": "9f913378228e71811efe5de5a0c7c5ad8eabdc644280675ecd570aa651a060d1"
+            },
+            {
+              "clip_uid": "VID_30__T12__M3",
+              "posicion": "fin",
+              "id_intervencion": 111,
+              "t_inicio": 3516.22,
+              "t_fin": 3526.22,
+              "duracion": 10.0,
+              "texto_clip": "presidencial y nunca cumplieron. Nosotros ofrecemos un cambio, un cambio real, la construcción de nuestras obras y por supuesto la realización de nuestras promesas. Junto a",
+              "archivo_clip": "VID_30__T12__M3.mp3",
+              "sha256_clip": "36742c7b689d918956fa11a95c9e1edb8a7a41d2bf70147258074c85a742b02d"
+            }
+          ]
+        },
+        {
+          "tag_uid": "VID_30__T13",
+          "alias_ui": "Hablante 13",
+          "speaker_tag": "SPEAKER_10",
+          "n_interv_total": 31,
+          "n_interv_ge10": 30,
+          "palabras_total": 1480,
+          "palabras_ge10": 1474,
+          "first_block_idx": 2,
+          "pred_speaker_name": "Karina (Presentadora/Entrevistadora)",
+          "pred_es_candidato": 0,
+          "microclips": [
+            {
+              "clip_uid": "VID_30__T13__M1",
+              "posicion": "inicio",
+              "id_intervencion": 2,
+              "t_inicio": 23.642,
+              "t_fin": 33.642,
+              "duracion": 10.0,
+              "texto_clip": "Keiko Fujimori de Fuerza Popular. Con ella, Ricardo, vamos a hablar extensamente de esos planes de gobierno que han sido publicados en Voto Informado del Jurado Nacional de Elecciones. que siempre decimos tiene",
+              "archivo_clip": "VID_30__T13__M1.mp3",
+              "sha256_clip": "71544754960377a5272915f3a3b74907d8a9f4a3db1bf48336b8fd9b34e44fa0"
+            },
+            {
+              "clip_uid": "VID_30__T13__M2",
+              "posicion": "medio",
+              "id_intervencion": 53,
+              "t_inicio": 1636.107,
+              "t_fin": 1644.049,
+              "duracion": 7.942,
+              "texto_clip": "¿Esto ha sido archivado definitivamente? Porque extraoficialmente tenemos información de que están apelando para reabrir el caso.",
+              "archivo_clip": "VID_30__T13__M2.mp3",
+              "sha256_clip": "cebfccf9f8162fbac9970e71e158ba382e3e7c1114884a7ae9abc12138c6b33d"
+            },
+            {
+              "clip_uid": "VID_30__T13__M3",
+              "posicion": "fin",
+              "id_intervencion": 114,
+              "t_inicio": 3549.262,
+              "t_fin": 3551.764,
+              "duracion": 2.502,
+              "texto_clip": "Muchas gracias por estar ahí. Que tenga una muy buena noche. Hasta mañana.",
+              "archivo_clip": "VID_30__T13__M3.mp3",
+              "sha256_clip": "19f8334b3867aec3ff698a6f442622429f43da786d83940d77c4358d8470313a"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "video_uid": "VID_31",
+      "orden_anotacion": 15,
+      "stem": "40_4_chau",
+      "video_id": 40,
+      "candidato_id": "4_chau",
+      "candidato_nombre": "Alfonso López Chau",
+      "estrato": "B",
+      "criterio_seleccion": "ampliacion_aleatoria_sin_reemplazo",
+      "riesgos_detectados": [],
+      "csv_relpath": "Resultados/Consolidado/40_4_chau.csv",
+      "json_relpath": "Resultados/Diario/40_4_chau.json",
+      "wav_relpath": "Resultados/Audios/40_4_chau.wav",
+      "sha256_csv": "5bea6b51ff675bdf577874a44fa36d5ccc978b3f7075996f5253cb24ca618ec0",
+      "sha256_json": "6ff199ed875df35256ef476279a90db4181793ebd0498f16db8f48b7409ef1b3",
+      "sha256_wav": "35b8ad4f4b6ed8cd5a1d3807d9d07b41d52fed36dc01e85942aeec1141e894ab",
+      "duracion_audio_s": 3648.145,
+      "n_intervenciones_total": 71,
+      "n_tags_elegibles": 2,
+      "tags": [
+        {
+          "tag_uid": "VID_31__T01",
+          "alias_ui": "Hablante 1",
+          "speaker_tag": "SPEAKER_02",
+          "n_interv_total": 34,
+          "n_interv_ge10": 31,
+          "palabras_total": 2716,
+          "palabras_ge10": 2699,
+          "first_block_idx": 0,
+          "pred_speaker_name": "Carlos (Entrevistador/Periodista)",
+          "pred_es_candidato": 0,
+          "microclips": [
+            {
+              "clip_uid": "VID_31__T01__M1",
+              "posicion": "inicio",
+              "id_intervencion": 0,
+              "t_inicio": 60.196,
+              "t_fin": 70.196,
+              "duracion": 10.0,
+              "texto_clip": "acá casi con el candidato oficial de este canal, Alfonso López. Chau, Alfonso.",
+              "archivo_clip": "VID_31__T01__M1.mp3",
+              "sha256_clip": "9ac675e7686197e0e6536a366e3f44332f8b03bdb89a6cf15a0dd4fc13d3a7dd"
+            },
+            {
+              "clip_uid": "VID_31__T01__M2",
+              "posicion": "medio",
+              "id_intervencion": 36,
+              "t_inicio": 1918.388,
+              "t_fin": 1928.388,
+              "duracion": 10.0,
+              "texto_clip": "en la leyenda de la foto, claro, que ese es el grupo donde tú estabas, Jornadas Estudiantiles de Trabajo. Ese era el grupo con el cual",
+              "archivo_clip": "VID_31__T01__M2.mp3",
+              "sha256_clip": "265367d03f28f16bf044afc5bb497431287a461032cbf8e5bc73c74e8e2deac2"
+            },
+            {
+              "clip_uid": "VID_31__T01__M3",
+              "posicion": "fin",
+              "id_intervencion": 70,
+              "t_inicio": 3632.774,
+              "t_fin": 3642.774,
+              "duracion": 10.0,
+              "texto_clip": "Este... Cardomano, si quieres puedes ir pasando así para que voten por ti. Así como pasarela. Listo.",
+              "archivo_clip": "VID_31__T01__M3.mp3",
+              "sha256_clip": "c6392cbff3e7edbf75d3ad1c6910a31c915f7720259dcff7d3ead25ac3b13f7e"
+            }
+          ]
+        },
+        {
+          "tag_uid": "VID_31__T02",
+          "alias_ui": "Hablante 2",
+          "speaker_tag": "SPEAKER_01",
+          "n_interv_total": 35,
+          "n_interv_ge10": 29,
+          "palabras_total": 5493,
+          "palabras_ge10": 5455,
+          "first_block_idx": 1,
+          "pred_speaker_name": "Alfonso López Chau (Candidato de Ahora Nación / Ex Rector UNMSM)",
+          "pred_es_candidato": 1,
+          "microclips": [
+            {
+              "clip_uid": "VID_31__T02__M1",
+              "posicion": "inicio",
+              "id_intervencion": 1,
+              "t_inicio": 169.959,
+              "t_fin": 179.959,
+              "duracion": 10.0,
+              "texto_clip": "coincidencias. Y bueno, Me pide que concurra a Puno para entregarme",
+              "archivo_clip": "VID_31__T02__M1.mp3",
+              "sha256_clip": "5c70df6d03c01e37267a7b0ef617b27b5385c27c2c96995f0e9e1622dbfdbc1b"
+            },
+            {
+              "clip_uid": "VID_31__T02__M2",
+              "posicion": "medio",
+              "id_intervencion": 29,
+              "t_inicio": 1639.153,
+              "t_fin": 1649.153,
+              "duracion": 10.0,
+              "texto_clip": "a usted, digo acá, al amparo del derecho de acceso a la información pública, se me otorga la información que obra en el registro de antecedentes y condena",
+              "archivo_clip": "VID_31__T02__M2.mp3",
+              "sha256_clip": "a877590fa8aa1f48ead13ab8c789672af936ed11202f34be1ed75cd43c831411"
+            },
+            {
+              "clip_uid": "VID_31__T02__M3",
+              "posicion": "fin",
+              "id_intervencion": 67,
+              "t_inicio": 3591.965,
+              "t_fin": 3594.848,
+              "duracion": 2.883,
+              "texto_clip": "Ese ya tiene nombre, este me lo voy a llevar yo. Ah, ya está, yo me...",
+              "archivo_clip": "VID_31__T02__M3.mp3",
+              "sha256_clip": "80217e11628dacf70c04b3a19251d26ed63c7acc0b12283a75b0512e9b6453ee"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "video_uid": "VID_32",
+      "orden_anotacion": 16,
+      "stem": "52_6_robertosa",
+      "video_id": 52,
+      "candidato_id": "6_robertosa",
+      "candidato_nombre": "Roberto Sánchez",
+      "estrato": "B",
+      "criterio_seleccion": "ampliacion_aleatoria_sin_reemplazo",
+      "riesgos_detectados": [],
+      "csv_relpath": "Resultados/Consolidado/52_6_robertosa.csv",
+      "json_relpath": "Resultados/Diario/52_6_robertosa.json",
+      "wav_relpath": "Resultados/Audios/52_6_robertosa.wav",
+      "sha256_csv": "93a8739bdb5e2b49ed02aa290c0a16f9d6d3c0c8cda66b4eb3613c3c58f59350",
+      "sha256_json": "863da45d29aee9b1aa6305faf851dca503fb947846115915f95ec00d7c466e35",
+      "sha256_wav": "fdfd64a221d0641d788b6c027ca2e2db80d5fc02c49b4064e2de2a2bc6c286ff",
+      "duracion_audio_s": 1118.203,
+      "n_intervenciones_total": 34,
+      "n_tags_elegibles": 3,
+      "tags": [
+        {
+          "tag_uid": "VID_32__T01",
+          "alias_ui": "Hablante 1",
+          "speaker_tag": "SPEAKER_02",
+          "n_interv_total": 12,
+          "n_interv_ge10": 11,
+          "palabras_total": 363,
+          "palabras_ge10": 354,
+          "first_block_idx": 1,
+          "pred_speaker_name": "Periodista/Entrevistador",
+          "pred_es_candidato": 0,
+          "microclips": [
+            {
+              "clip_uid": "VID_32__T01__M1",
+              "posicion": "inicio",
+              "id_intervencion": 1,
+              "t_inicio": 7.655,
+              "t_fin": 14.361,
+              "duracion": 6.706,
+              "texto_clip": "No está cobrando, digamos, estas semanas. ¿Cuál es la situación? Es importante conocerlo también, ¿no? Sí. No es algo personal. Por transparencia. Por transparencia.",
+              "archivo_clip": "VID_32__T01__M1.mp3",
+              "sha256_clip": "88d1aa963f19fc46d7337f099f0483ae8a04ecae3f42b67d4fd3d17aaa54d11a"
+            },
+            {
+              "clip_uid": "VID_32__T01__M2",
+              "posicion": "medio",
+              "id_intervencion": 11,
+              "t_inicio": 433.764,
+              "t_fin": 437.826,
+              "duracion": 4.062,
+              "texto_clip": "¿En qué contexto le daría el voto de confianza al gabinete Miralles?",
+              "archivo_clip": "VID_32__T01__M2.mp3",
+              "sha256_clip": "9aba5e1288e419c016d71790438830a75b3cbd8159afdd97ec8ac4dd2802fb70"
+            },
+            {
+              "clip_uid": "VID_32__T01__M3",
+              "posicion": "fin",
+              "id_intervencion": 30,
+              "t_inicio": 958.932,
+              "t_fin": 964.576,
+              "duracion": 5.644,
+              "texto_clip": "¿Por qué es Podemos Perú, de Pepe Luna, quien está usando? Ningún otro propio mafioso.",
+              "archivo_clip": "VID_32__T01__M3.mp3",
+              "sha256_clip": "b9a05046bcd5e38ed32639ee8c6c13f5a0ccafd05111cbc1475e844c1a01c2a4"
+            }
+          ]
+        },
+        {
+          "tag_uid": "VID_32__T02",
+          "alias_ui": "Hablante 2",
+          "speaker_tag": "SPEAKER_00",
+          "n_interv_total": 17,
+          "n_interv_ge10": 16,
+          "palabras_total": 2413,
+          "palabras_ge10": 2404,
+          "first_block_idx": 0,
+          "pred_speaker_name": "Roberto Sánchez (Candidato Presidencial / Congresista)",
+          "pred_es_candidato": 1,
+          "microclips": [
+            {
+              "clip_uid": "VID_32__T02__M1",
+              "posicion": "inicio",
+              "id_intervencion": 0,
+              "t_inicio": 0.129,
+              "t_fin": 7.615,
+              "duracion": 7.486,
+              "texto_clip": "Este sombrero, que es del presidente Pedro Castillo, es el mismo que el usa. Si es el presidente, ha tenido la gentileza de dármelo.",
+              "archivo_clip": "VID_32__T02__M1.mp3",
+              "sha256_clip": "504d96566200b4a6100a345bb5e3001f58a1503ed3a8ea0983eb494f59d0dd46"
+            },
+            {
+              "clip_uid": "VID_32__T02__M2",
+              "posicion": "medio",
+              "id_intervencion": 18,
+              "t_inicio": 544.088,
+              "t_fin": 554.088,
+              "duracion": 10.0,
+              "texto_clip": "eso no estoy teniendo actividad. parlamentaria, no hago reuniones ni nada, estoy tratando de estar a la altura también de las invitaciones que nos hacen a los diferentes espacios,",
+              "archivo_clip": "VID_32__T02__M2.mp3",
+              "sha256_clip": "96e57cd8e6facdb7e56628c148c21fd597ab1078b9387baef66cab9e4f11b354"
+            },
+            {
+              "clip_uid": "VID_32__T02__M3",
+              "posicion": "fin",
+              "id_intervencion": 33,
+              "t_inicio": 1055.546,
+              "t_fin": 1065.546,
+              "duracion": 10.0,
+              "texto_clip": "potencialidad, esa capacidad. Infraestructura. Aseguramiento de calidad de medicamentos, atención especializada, que hoy no tenemos, es salud, hoy necesita",
+              "archivo_clip": "VID_32__T02__M3.mp3",
+              "sha256_clip": "700e6e2019e57555404d9f7c55833eac3f40cf3ad48ad37d76f1cce47a51bec8"
+            }
+          ]
+        },
+        {
+          "tag_uid": "VID_32__T03",
+          "alias_ui": "Hablante 3",
+          "speaker_tag": "SPEAKER_01",
+          "n_interv_total": 4,
+          "n_interv_ge10": 3,
+          "palabras_total": 124,
+          "palabras_ge10": 122,
+          "first_block_idx": 21,
+          "pred_speaker_name": "Periodista/Entrevistador",
+          "pred_es_candidato": 0,
+          "microclips": [
+            {
+              "clip_uid": "VID_32__T03__M1",
+              "posicion": "inicio",
+              "id_intervencion": 21,
+              "t_inicio": 711.253,
+              "t_fin": 721.68,
+              "duracion": 10.427,
+              "texto_clip": "Señor Sánchez, ¿pero cómo lo hará si tenemos en el Congreso bancadas que se oponen claramente a eso? Sí, que el Perú sepa. ¿No es una propuesta demagógica, señor Sánchez?",
+              "archivo_clip": "VID_32__T03__M1.mp3",
+              "sha256_clip": "2560d5ef4f19b8632907ffae4694bf6316b1ef7d6a76ae89a503a45de781d468"
+            },
+            {
+              "clip_uid": "VID_32__T03__M2",
+              "posicion": "medio",
+              "id_intervencion": 26,
+              "t_inicio": 827.136,
+              "t_fin": 837.136,
+              "duracion": 10.0,
+              "texto_clip": "algo que le consultaba a candidatos anteriores. Por favor, entenderá usted la situación de la población rural, ¿correcto? Dos, me llamó bastante la atención el hecho de que asista a un debate",
+              "archivo_clip": "VID_32__T03__M2.mp3",
+              "sha256_clip": "8af1a8d90c8e05b5ddbd09440cf07d38ac16967db18ccf3be8fda0a83f964d7c"
+            },
+            {
+              "clip_uid": "VID_32__T03__M3",
+              "posicion": "fin",
+              "id_intervencion": 32,
+              "t_inicio": 991.889,
+              "t_fin": 1001.889,
+              "duracion": 10.0,
+              "texto_clip": "se me permite, ¿qué haría con mi salud? Hay quienes dicen que hay que unificar el Minsa con la salud. Hay otro candidato que me dijo que yo desaparezco de",
+              "archivo_clip": "VID_32__T03__M3.mp3",
+              "sha256_clip": "7adcc36cf78d2fffb051739df48eb3c13721c76201187472c40c9edd92fcea00"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "video_uid": "VID_33",
+      "orden_anotacion": 17,
+      "stem": "47_5_jorgeni",
+      "video_id": 47,
+      "candidato_id": "5_jorgeni",
+      "candidato_nombre": "Jorge Nieto Montesinos",
+      "estrato": "B",
+      "criterio_seleccion": "ampliacion_aleatoria_sin_reemplazo",
+      "riesgos_detectados": [],
+      "csv_relpath": "Resultados/Consolidado/47_5_jorgeni.csv",
+      "json_relpath": "Resultados/Diario/47_5_jorgeni.json",
+      "wav_relpath": "Resultados/Audios/47_5_jorgeni.wav",
+      "sha256_csv": "9eaa3ee5a9f86ad059c822b7f550258609351ea91d598664e792edf8a88ed84c",
+      "sha256_json": "f7ea0a51a913cbf8954308bbf616da60812495d0035d6acfdbd9e16cd75cdbf1",
+      "sha256_wav": "d33f0be3ff358c4f932b927905e398d1b33bf01c5cadf0d903d5e3b152e8ba79",
+      "duracion_audio_s": 2693.56,
+      "n_intervenciones_total": 59,
+      "n_tags_elegibles": 2,
+      "tags": [
+        {
+          "tag_uid": "VID_33__T01",
+          "alias_ui": "Hablante 1",
+          "speaker_tag": "SPEAKER_00",
+          "n_interv_total": 29,
+          "n_interv_ge10": 21,
+          "palabras_total": 971,
+          "palabras_ge10": 921,
+          "first_block_idx": 1,
+          "pred_speaker_name": "Adrián Grados (Conductor del Podcast)",
+          "pred_es_candidato": 0,
+          "microclips": [
+            {
+              "clip_uid": "VID_33__T01__M1",
+              "posicion": "inicio",
+              "id_intervencion": 3,
+              "t_inicio": 58.636,
+              "t_fin": 68.636,
+              "duracion": 10.0,
+              "texto_clip": "Tenemos con nosotros al exministro de Cultura y Defensa de los años 2016 y 2018.",
+              "archivo_clip": "VID_33__T01__M1.mp3",
+              "sha256_clip": "6077ade6216527c977ce452d345397f7736efabbbf66a6ecc31807c53457d7f5"
+            },
+            {
+              "clip_uid": "VID_33__T01__M2",
+              "posicion": "medio",
+              "id_intervencion": 27,
+              "t_inicio": 1107.964,
+              "t_fin": 1115.287,
+              "duracion": 7.323,
+              "texto_clip": "Yendo del sistema educativo al sistema de la seguridad en el país, ¿cómo define actualmente la seguridad en el Perú?",
+              "archivo_clip": "VID_33__T01__M2.mp3",
+              "sha256_clip": "9d8520e993e4afb66e3158e93fd941ba456a5e5fcba4e5bc90267783cd1581ed"
+            },
+            {
+              "clip_uid": "VID_33__T01__M3",
+              "posicion": "fin",
+              "id_intervencion": 57,
+              "t_inicio": 2652.908,
+              "t_fin": 2662.908,
+              "duracion": 10.0,
+              "texto_clip": "campanita. ¿Qué les pareció? Comentarios. Quisiéramos recibir comentarios acerca de las propuestas. de el candidato a presidente Jorge Nieto yo he",
+              "archivo_clip": "VID_33__T01__M3.mp3",
+              "sha256_clip": "fe0fe18847ebac130089f983b48f4bf055bccc82d7544eb5046162776735a42a"
+            }
+          ]
+        },
+        {
+          "tag_uid": "VID_33__T02",
+          "alias_ui": "Hablante 2",
+          "speaker_tag": "SPEAKER_01",
+          "n_interv_total": 29,
+          "n_interv_ge10": 26,
+          "palabras_total": 5378,
+          "palabras_ge10": 5365,
+          "first_block_idx": 0,
+          "pred_speaker_name": "Jorge Nieto Montesinos (Candidato a Presidente / Exministro de Cultura y Defensa)",
+          "pred_es_candidato": 1,
+          "microclips": [
+            {
+              "clip_uid": "VID_33__T02__M1",
+              "posicion": "inicio",
+              "id_intervencion": 0,
+              "t_inicio": 13.842,
+              "t_fin": 23.842,
+              "duracion": 10.0,
+              "texto_clip": "se digitalice. Yo vengo diciendo sistemáticamente que si yo soy elegido presidente en Perú, yo quiero que el electorado me dé mayoría del Congreso en la primera vuelta. Tenemos una crisis de seguridad",
+              "archivo_clip": "VID_33__T02__M1.mp3",
+              "sha256_clip": "9b6acff019a7acc864f7eccbbf4de0b7fa91314340a04bdea5fa592bc414df5c"
+            },
+            {
+              "clip_uid": "VID_33__T02__M2",
+              "posicion": "medio",
+              "id_intervencion": 28,
+              "t_inicio": 1177.2,
+              "t_fin": 1187.2,
+              "duracion": 10.0,
+              "texto_clip": "de la policía es fundamental, no solo de la policía, también de los otros organismos del Estado dedicados de manera inmediata a la lucha contra la criminalidad,",
+              "archivo_clip": "VID_33__T02__M2.mp3",
+              "sha256_clip": "6f8d5b533f9eb06c29ef23cbbe59ddbd234ebedafa61e4b4bef08869159378c7"
+            },
+            {
+              "clip_uid": "VID_33__T02__M3",
+              "posicion": "fin",
+              "id_intervencion": 56,
+              "t_inicio": 2599.014,
+              "t_fin": 2609.014,
+              "duracion": 10.0,
+              "texto_clip": "los peruanos, habremos dado un paso enorme para construir una sociedad moderna y desarrollada en 20 años. Por tanto, si tengo que",
+              "archivo_clip": "VID_33__T02__M3.mp3",
+              "sha256_clip": "8c62c6ed589d00f0a8ac20a5b6e485efa5fd9e511355092f42366330971640eb"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "video_uid": "VID_34",
+      "orden_anotacion": 18,
+      "stem": "36_4_chau",
+      "video_id": 36,
+      "candidato_id": "4_chau",
+      "candidato_nombre": "Alfonso López Chau",
+      "estrato": "B",
+      "criterio_seleccion": "ampliacion_aleatoria_sin_reemplazo",
+      "riesgos_detectados": [],
+      "csv_relpath": "Resultados/Consolidado/36_4_chau.csv",
+      "json_relpath": "Resultados/Diario/36_4_chau.json",
+      "wav_relpath": "Resultados/Audios/36_4_chau.wav",
+      "sha256_csv": "48c6073ce0d591626900794bddfd54059b1826f8504e75b54505b898271b2ab1",
+      "sha256_json": "6085372a1ca0f57ce81c7e3c168d0d2ec5da1ff50dd5c6bba2abe2ed6d9f3fe1",
+      "sha256_wav": "adb9f34017acec97e7edca173d247deaf2380dca97fdd9b003cb7e6261150515",
+      "duracion_audio_s": 3269.733,
+      "n_intervenciones_total": 131,
+      "n_tags_elegibles": 3,
+      "tags": [
+        {
+          "tag_uid": "VID_34__T01",
+          "alias_ui": "Hablante 1",
+          "speaker_tag": "SPEAKER_01",
+          "n_interv_total": 2,
+          "n_interv_ge10": 1,
+          "palabras_total": 14,
+          "palabras_ge10": 11,
+          "first_block_idx": 37,
+          "pred_speaker_name": "Participante del panel",
+          "pred_es_candidato": 0,
+          "microclips": [
+            {
+              "clip_uid": "VID_34__T01__M1",
+              "posicion": "inicio",
+              "id_intervencion": 65,
+              "t_inicio": 1909.066,
+              "t_fin": 1912.489,
+              "duracion": 3.423,
+              "texto_clip": "Ay, Dios mío. Yo contesto como, de la misma manera que...",
+              "archivo_clip": "VID_34__T01__M1.mp3",
+              "sha256_clip": "51797eadeec1a5b2af44dea585c4525d7ff8216615d2815e69ca69d061d352bf"
+            }
+          ]
+        },
+        {
+          "tag_uid": "VID_34__T02",
+          "alias_ui": "Hablante 2",
+          "speaker_tag": "SPEAKER_03",
+          "n_interv_total": 63,
+          "n_interv_ge10": 41,
+          "palabras_total": 2597,
+          "palabras_ge10": 2505,
+          "first_block_idx": 0,
+          "pred_speaker_name": "Entrevistador (Caretas Perú)",
+          "pred_es_candidato": 0,
+          "microclips": [
+            {
+              "clip_uid": "VID_34__T02__M1",
+              "posicion": "inicio",
+              "id_intervencion": 0,
+              "t_inicio": 72.961,
+              "t_fin": 82.961,
+              "duracion": 10.0,
+              "texto_clip": "hay que hacer alianzas, ojalá, no entre pares necesariamente, pero sí entre semejantes. Y construir algo cohesionado, entre otras, para evitar el transfugismo.",
+              "archivo_clip": "VID_34__T02__M1.mp3",
+              "sha256_clip": "fc27a5b54b196584f018c6863abac6420f799c2dfe8e817fc77ebad5e06085da"
+            },
+            {
+              "clip_uid": "VID_34__T02__M2",
+              "posicion": "medio",
+              "id_intervencion": 60,
+              "t_inicio": 1742.173,
+              "t_fin": 1752.173,
+              "duracion": 10.0,
+              "texto_clip": "Una cosa es que uno se sienta en el barco de la Sociedad Nacional de Industrias para precisamente plantear el programa industrializador para el 2026, que no es el mismo del 70, o no es el mismo del 60 y pico.",
+              "archivo_clip": "VID_34__T02__M2.mp3",
+              "sha256_clip": "ed13171a24f888d0f2b1a523e2d2f821a657c9005aee223f9347496031f0bb7e"
+            },
+            {
+              "clip_uid": "VID_34__T02__M3",
+              "posicion": "fin",
+              "id_intervencion": 130,
+              "t_inicio": 3247.044,
+              "t_fin": 3257.044,
+              "duracion": 10.0,
+              "texto_clip": "gracias. Suerte en este recorrido y seguramente conversaremos más adelante durante todo este año. Todavía no se me pare. Todavía no estamos, ¿no? Ya se nos estaba",
+              "archivo_clip": "VID_34__T02__M3.mp3",
+              "sha256_clip": "e1dd89e7203c3a46717af4d073872b2df47eebca46d194c6c617f7c96e3a7695"
+            }
+          ]
+        },
+        {
+          "tag_uid": "VID_34__T03",
+          "alias_ui": "Hablante 3",
+          "speaker_tag": "SPEAKER_04",
+          "n_interv_total": 63,
+          "n_interv_ge10": 52,
+          "palabras_total": 5017,
+          "palabras_ge10": 4963,
+          "first_block_idx": 1,
+          "pred_speaker_name": "Alfonso López Chao (Rector de la UNI)",
+          "pred_es_candidato": 1,
+          "microclips": [
+            {
+              "clip_uid": "VID_34__T03__M1",
+              "posicion": "inicio",
+              "id_intervencion": 1,
+              "t_inicio": 148.347,
+              "t_fin": 158.347,
+              "duracion": 10.0,
+              "texto_clip": "tenemos que encontrar el justo medio de la razón. Es cierto que muchos alcaldes se aprovechaban para...",
+              "archivo_clip": "VID_34__T03__M1.mp3",
+              "sha256_clip": "4d34a57c0221a01ef07d8342d3490e6f100b575dfeef98c400b42d96d4de70c0"
+            },
+            {
+              "clip_uid": "VID_34__T03__M2",
+              "posicion": "medio",
+              "id_intervencion": 63,
+              "t_inicio": 1864.398,
+              "t_fin": 1874.398,
+              "duracion": 10.0,
+              "texto_clip": "Primero convoca... La palabra conquistar los mercados del mundo, ¿usted cree que fue casual? No fue casual, es subliminal.",
+              "archivo_clip": "VID_34__T03__M2.mp3",
+              "sha256_clip": "fa7dd8718dd0db29cd6c3d86baf96a499844760e8ae5bb3ad61c89451bc76cb6"
+            },
+            {
+              "clip_uid": "VID_34__T03__M3",
+              "posicion": "fin",
+              "id_intervencion": 129,
+              "t_inicio": 3236.516,
+              "t_fin": 3243.32,
+              "duracion": 6.804,
+              "texto_clip": "Aquí ha salido la idea de una conversación con Lentejas. Caritas 7 testigos, yo voy a honrar mi palabra y lo voy a invitar.",
+              "archivo_clip": "VID_34__T03__M3.mp3",
+              "sha256_clip": "1adf8b4b98e90c1cb7ecc7c3745f73c8a1565ba1fecad3e43cbc521f688c44d3"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "video_uid": "VID_35",
+      "orden_anotacion": 19,
+      "stem": "6_1_keiko",
+      "video_id": 6,
+      "candidato_id": "1_keiko",
+      "candidato_nombre": "Keiko Fujimori",
+      "estrato": "B",
+      "criterio_seleccion": "ampliacion_aleatoria_sin_reemplazo",
+      "riesgos_detectados": [],
+      "csv_relpath": "Resultados/Consolidado/6_1_keiko.csv",
+      "json_relpath": "Resultados/Diario/6_1_keiko.json",
+      "wav_relpath": "Resultados/Audios/6_1_keiko.wav",
+      "sha256_csv": "6ccec82aa9e4681d63c6e7d2977f328627810c9ececf3f8581828b23a995b72e",
+      "sha256_json": "c7f324ad02d761e22a6d49070992d875886b7209a37b1f4fc13adc1f94510417",
+      "sha256_wav": "714eb6cfc2cc7a27f1b902707f4dc923a1d95599dfd24318a6aed262d56d7d01",
+      "duracion_audio_s": 5054.961,
+      "n_intervenciones_total": 109,
+      "n_tags_elegibles": 2,
+      "tags": [
+        {
+          "tag_uid": "VID_35__T01",
+          "alias_ui": "Hablante 1",
+          "speaker_tag": "SPEAKER_00",
+          "n_interv_total": 55,
+          "n_interv_ge10": 46,
+          "palabras_total": 6386,
+          "palabras_ge10": 6344,
+          "first_block_idx": 0,
+          "pred_speaker_name": "Diego (Periodista/Conductor)",
+          "pred_es_candidato": 0,
+          "microclips": [
+            {
+              "clip_uid": "VID_35__T01__M1",
+              "posicion": "inicio",
+              "id_intervencion": 0,
+              "t_inicio": 17.753,
+              "t_fin": 27.753,
+              "duracion": 10.0,
+              "texto_clip": "de haberle extendido la invitación por primera vez en la campaña del 2021, ella ha aceptado nuestra invitación para sentarse en esta mesa. Esta noche Keiko Fujimori Iguchi está con",
+              "archivo_clip": "VID_35__T01__M1.mp3",
+              "sha256_clip": "742bdac21867bdf01f618e9e3d54f6f048a205127cb180bde8f74213ed10c791"
+            },
+            {
+              "clip_uid": "VID_35__T01__M2",
+              "posicion": "medio",
+              "id_intervencion": 50,
+              "t_inicio": 1813.231,
+              "t_fin": 1815.812,
+              "duracion": 2.581,
+              "texto_clip": "¿Serías partidaria de que el Perú se retire de la Corte Interamericana?",
+              "archivo_clip": "VID_35__T01__M2.mp3",
+              "sha256_clip": "0f0835cc1f371aa5c0bc1b72132dd41ed0ef5e81e6210bc89f869a7dbcb0c5f9"
+            },
+            {
+              "clip_uid": "VID_35__T01__M3",
+              "posicion": "fin",
+              "id_intervencion": 108,
+              "t_inicio": 5001.805,
+              "t_fin": 5011.805,
+              "duracion": 10.0,
+              "texto_clip": "Vamos, vamos. Dejen su likecito y sigamos creciendo juntos. Hasta mañana, estimados amigos.",
+              "archivo_clip": "VID_35__T01__M3.mp3",
+              "sha256_clip": "6d7aaf782f4fa93839493851fb0fbffdf311189b18daa838aa75f00615bce4c9"
+            }
+          ]
+        },
+        {
+          "tag_uid": "VID_35__T02",
+          "alias_ui": "Hablante 2",
+          "speaker_tag": "SPEAKER_03",
+          "n_interv_total": 53,
+          "n_interv_ge10": 46,
+          "palabras_total": 5289,
+          "palabras_ge10": 5254,
+          "first_block_idx": 1,
+          "pred_speaker_name": "Keiko Fujimori (Candidata a la Presidencia - Fuerza Popular)",
+          "pred_es_candidato": 1,
+          "microclips": [
+            {
+              "clip_uid": "VID_35__T02__M1",
+              "posicion": "inicio",
+              "id_intervencion": 1,
+              "t_inicio": 43.043,
+              "t_fin": 53.043,
+              "duracion": 10.0,
+              "texto_clip": "ha demorado efectivamente algunos años en concretarse. Pero como estaba pendiente y lo tenía en mi corazón y en mi mente, he querido empezar esta",
+              "archivo_clip": "VID_35__T02__M1.mp3",
+              "sha256_clip": "6029c6396d18ba72b8915e47d20e14fc0974b80085339b926abc14c2ba98cf62"
+            },
+            {
+              "clip_uid": "VID_35__T02__M2",
+              "posicion": "medio",
+              "id_intervencion": 49,
+              "t_inicio": 1751.986,
+              "t_fin": 1761.986,
+              "duracion": 10.0,
+              "texto_clip": "tienen derecho, por ley, a un abogado del Estado. Y las víctimas no. Los ciudadanos, sobre todo",
+              "archivo_clip": "VID_35__T02__M2.mp3",
+              "sha256_clip": "88db6a004a65f13869273149a69cd110560e1aa38d0778927b701267db92dcc6"
+            },
+            {
+              "clip_uid": "VID_35__T02__M3",
+              "posicion": "fin",
+              "id_intervencion": 95,
+              "t_inicio": 2944.992,
+              "t_fin": 2954.992,
+              "duracion": 10.0,
+              "texto_clip": "2021 me haya apoyado en la segunda vuelta. Sin embargo, creo que es muy errático y no",
+              "archivo_clip": "VID_35__T02__M3.mp3",
+              "sha256_clip": "0a7d5faf9c08520fe83f8a1270794087cfdaee1bbe8a099fc3ea3051c785df68"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "video_uid": "VID_36",
+      "orden_anotacion": 20,
+      "stem": "66_7_cesara",
+      "video_id": 66,
+      "candidato_id": "7_cesara",
+      "candidato_nombre": "César Acuña",
+      "estrato": "B",
+      "criterio_seleccion": "ampliacion_aleatoria_sin_reemplazo",
+      "riesgos_detectados": [
+        "low_cand_share",
+        "many_speakers_ge5"
+      ],
+      "csv_relpath": "Resultados/Consolidado/66_7_cesara.csv",
+      "json_relpath": "Resultados/Diario/66_7_cesara.json",
+      "wav_relpath": "Resultados/Audios/66_7_cesara.wav",
+      "sha256_csv": "0e99b0678e747ee60ae8eb01055e4d8fd9da1287d569206241d9ebe41fddc28d",
+      "sha256_json": "1bfbb7719309f2b889b8f1d289942634b68bb8171fa5c0e2be8056f807e6d702",
+      "sha256_wav": "aafa1a43242a4aa5a93d0b1f02582ea44b2dc710599187a3f7dfea234ffcb68e",
+      "duracion_audio_s": 847.659,
+      "n_intervenciones_total": 29,
+      "n_tags_elegibles": 5,
+      "tags": [
+        {
+          "tag_uid": "VID_36__T01",
+          "alias_ui": "Hablante 1",
+          "speaker_tag": "SPEAKER_04",
+          "n_interv_total": 5,
+          "n_interv_ge10": 5,
+          "palabras_total": 313,
+          "palabras_ge10": 313,
+          "first_block_idx": 3,
+          "pred_speaker_name": "Alfonso López Chao (Candidato - Ahora Nación)",
+          "pred_es_candidato": 0,
+          "microclips": [
+            {
+              "clip_uid": "VID_36__T01__M1",
+              "posicion": "inicio",
+              "id_intervencion": 3,
+              "t_inicio": 85.109,
+              "t_fin": 95.109,
+              "duracion": 10.0,
+              "texto_clip": "macroeconómica, necesitamos buenas políticas microeconómicas, necesitamos buenas políticas sectoriales de educación, salud,",
+              "archivo_clip": "VID_36__T01__M1.mp3",
+              "sha256_clip": "24919c95e95e9061f64a7f80c22ff6fa90356d8c8b0027e78de6e4a5cd5eac88"
+            },
+            {
+              "clip_uid": "VID_36__T01__M2",
+              "posicion": "medio",
+              "id_intervencion": 22,
+              "t_inicio": 670.046,
+              "t_fin": 680.046,
+              "duracion": 10.0,
+              "texto_clip": "Banco de la Nación para que comparta su plataforma tecnológica con las cajas municipales, las cajas rurales y",
+              "archivo_clip": "VID_36__T01__M2.mp3",
+              "sha256_clip": "6d0a77fe467eae1a0167793955c860c270737e1e05b93d8c01c8fa938c65a933"
+            },
+            {
+              "clip_uid": "VID_36__T01__M3",
+              "posicion": "fin",
+              "id_intervencion": 27,
+              "t_inicio": 808.579,
+              "t_fin": 818.579,
+              "duracion": 10.0,
+              "texto_clip": "cada una. Tendrán mercados, centro médico, seguridad, comisaría. Esa es",
+              "archivo_clip": "VID_36__T01__M3.mp3",
+              "sha256_clip": "2860ae2fa0c404076573f520c7348ec2c95cda14e66a3b4e2e0b53ef04c55d64"
+            }
+          ]
+        },
+        {
+          "tag_uid": "VID_36__T02",
+          "alias_ui": "Hablante 2",
+          "speaker_tag": "SPEAKER_01",
+          "n_interv_total": 5,
+          "n_interv_ge10": 5,
+          "palabras_total": 460,
+          "palabras_ge10": 460,
+          "first_block_idx": 7,
+          "pred_speaker_name": "Jorge Nieto (Candidato - Partido del Buen Gobierno)",
+          "pred_es_candidato": 0,
+          "microclips": [
+            {
+              "clip_uid": "VID_36__T02__M1",
+              "posicion": "inicio",
+              "id_intervencion": 7,
+              "t_inicio": 222.308,
+              "t_fin": 232.308,
+              "duracion": 10.0,
+              "texto_clip": "laborales precarias en las que se desenvuelven. 3.600.000 empleos creados por 2.200.000 unidades agrarias. Y",
+              "archivo_clip": "VID_36__T02__M1.mp3",
+              "sha256_clip": "356ab585266296bdee8d0f4e62ee33b6e6ca04c5bc1b997277fc17706145c60a"
+            },
+            {
+              "clip_uid": "VID_36__T02__M2",
+              "posicion": "medio",
+              "id_intervencion": 16,
+              "t_inicio": 575.654,
+              "t_fin": 585.654,
+              "duracion": 10.0,
+              "texto_clip": "La primera, provisión de energía eléctrica para las comunidades altoandinas. Para todas. Tenemos la mejor radiación solar",
+              "archivo_clip": "VID_36__T02__M2.mp3",
+              "sha256_clip": "ef30a084318baececcf37265775fd95fe3c41269c9db01598905aec2f584bd18"
+            },
+            {
+              "clip_uid": "VID_36__T02__M3",
+              "posicion": "fin",
+              "id_intervencion": 26,
+              "t_inicio": 780.93,
+              "t_fin": 790.93,
+              "duracion": 10.0,
+              "texto_clip": "una ley para la modernización de nuestros mercados en todo el Perú. Y al mismo tiempo, a los autoempleados necesitamos liberarlos",
+              "archivo_clip": "VID_36__T02__M3.mp3",
+              "sha256_clip": "4aff39dc9bfa1eaaa5e065cb45084d86f1a5cccb5e5922c983d3dadc3aed4299"
+            }
+          ]
+        },
+        {
+          "tag_uid": "VID_36__T03",
+          "alias_ui": "Hablante 3",
+          "speaker_tag": "SPEAKER_00",
+          "n_interv_total": 8,
+          "n_interv_ge10": 5,
+          "palabras_total": 207,
+          "palabras_ge10": 195,
+          "first_block_idx": 1,
+          "pred_speaker_name": "Moderador del Debate",
+          "pred_es_candidato": 0,
+          "microclips": [
+            {
+              "clip_uid": "VID_36__T03__M1",
+              "posicion": "inicio",
+              "id_intervencion": 1,
+              "t_inicio": 32.531,
+              "t_fin": 42.531,
+              "duracion": 10.0,
+              "texto_clip": "del programa de debate y la informalidad, hemos hablado bastante de ello, el porcentaje bastante elevado, pero justamente sería interesante escuchar qué medida",
+              "archivo_clip": "VID_36__T03__M1.mp3",
+              "sha256_clip": "954b7ad7b02c094874eb4b871f9f60cde343a9362999ff77e87a0eec07edb8aa"
+            },
+            {
+              "clip_uid": "VID_36__T03__M2",
+              "posicion": "medio",
+              "id_intervencion": 8,
+              "t_inicio": 264.192,
+              "t_fin": 274.192,
+              "duracion": 10.0,
+              "texto_clip": "proyectos respecto al tema de empleo, desarrollo y emprendimiento. Y, como saben, es un bolsón de tiempo de 2 minutos con 30 segundos que pueden administrar",
+              "archivo_clip": "VID_36__T03__M2.mp3",
+              "sha256_clip": "856bace23a49a91729d16d24a09860df128054956d868c67911380d2c7d04711"
+            },
+            {
+              "clip_uid": "VID_36__T03__M3",
+              "posicion": "fin",
+              "id_intervencion": 28,
+              "t_inicio": 833.742,
+              "t_fin": 843.742,
+              "duracion": 10.0,
+              "texto_clip": "participación de este grupo de candidatos en los cuales hemos escuchado unas propuestas, sobre todo, en su mayoría, dirigidas a los jóvenes y al sector informal y también los jóvenes que",
+              "archivo_clip": "VID_36__T03__M3.mp3",
+              "sha256_clip": "033f8c9f1d79c6e1cd00067b58441db07140cbac118fd247e5083287cbc62ae6"
+            }
+          ]
+        },
+        {
+          "tag_uid": "VID_36__T04",
+          "alias_ui": "Hablante 4",
+          "speaker_tag": "SPEAKER_02",
+          "n_interv_total": 4,
+          "n_interv_ge10": 4,
+          "palabras_total": 384,
+          "palabras_ge10": 384,
+          "first_block_idx": 5,
+          "pred_speaker_name": "César Acuña (Candidato - Alianza para el Progreso)",
+          "pred_es_candidato": 1,
+          "microclips": [
+            {
+              "clip_uid": "VID_36__T04__M1",
+              "posicion": "inicio",
+              "id_intervencion": 5,
+              "t_inicio": 151.656,
+              "t_fin": 161.656,
+              "duracion": 10.0,
+              "texto_clip": "vida a toda la inversión. Eliminaremos más de mil barreras burocráticas trabajando con el sector privado y haremos",
+              "archivo_clip": "VID_36__T04__M1.mp3",
+              "sha256_clip": "53d07713d40069ede4124abe68a7a8d281684953366e29ec7476145d67d7adc1"
+            },
+            {
+              "clip_uid": "VID_36__T04__M2",
+              "posicion": "medio",
+              "id_intervencion": 14,
+              "t_inicio": 507.102,
+              "t_fin": 517.102,
+              "duracion": 10.0,
+              "texto_clip": "Impulsaré el turismo el sector forestal, pesquero, textil, entre otros, para generar una acelerada reactivación",
+              "archivo_clip": "VID_36__T04__M2.mp3",
+              "sha256_clip": "7fc4f584d7935f6a4335554d96d8a7f9ea637c84460a20c1c50c985463cfdc85"
+            },
+            {
+              "clip_uid": "VID_36__T04__M3",
+              "posicion": "fin",
+              "id_intervencion": 18,
+              "t_inicio": 632.006,
+              "t_fin": 642.006,
+              "duracion": 10.0,
+              "texto_clip": "ha sido reconocida como la mejor de todas. Es financiable y fiscalmente responsable. Nuestra propuesta es",
+              "archivo_clip": "VID_36__T04__M3.mp3",
+              "sha256_clip": "5ac3391adbede97b9cd4025a0fca4dfbc9a902108de542b0e4c698fb194bbc7e"
+            }
+          ]
+        },
+        {
+          "tag_uid": "VID_36__T05",
+          "alias_ui": "Hablante 5",
+          "speaker_tag": "SPEAKER_03",
+          "n_interv_total": 7,
+          "n_interv_ge10": 5,
+          "palabras_total": 161,
+          "palabras_ge10": 152,
+          "first_block_idx": 0,
+          "pred_speaker_name": "Moderador del Debate",
+          "pred_es_candidato": 0,
+          "microclips": [
+            {
+              "clip_uid": "VID_36__T05__M1",
+              "posicion": "inicio",
+              "id_intervencion": 0,
+              "t_inicio": 6.443,
+              "t_fin": 16.443,
+              "duracion": 10.0,
+              "texto_clip": "López Chao de Ahora Nación, César Acuña de Alianza para el Progreso y Jorge Nieto del Partido del Buen Gobierno. Ambos",
+              "archivo_clip": "VID_36__T05__M1.mp3",
+              "sha256_clip": "40aa30ee9e61bd982074e24b6a872583414d3a324df6574130cbbf3399a71b50"
+            },
+            {
+              "clip_uid": "VID_36__T05__M2",
+              "posicion": "medio",
+              "id_intervencion": 6,
+              "t_inicio": 187.262,
+              "t_fin": 196.324,
+              "duracion": 9.062,
+              "texto_clip": "Tiempo cumplido, candidato. Cerramos esta primera rueda expositiva con Jorge Nieto del partido del buen gobierno para su minuto inicial. Adelante.",
+              "archivo_clip": "VID_36__T05__M2.mp3",
+              "sha256_clip": "751c54092227c2480f95c7670baf11aa87f5765677a25d550591e008dec4c1dc"
+            },
+            {
+              "clip_uid": "VID_36__T05__M3",
+              "posicion": "fin",
+              "id_intervencion": 15,
+              "t_inicio": 541.743,
+              "t_fin": 548.128,
+              "duracion": 6.385,
+              "texto_clip": "¿Quién más continúa? ¿Candidato Nieto? ¿Candidato López Chao? Adelante, candidato Nieto.",
+              "archivo_clip": "VID_36__T05__M3.mp3",
+              "sha256_clip": "a2e409ae0fa557ba76b7e5567acfd34744cbf91e926646265b1727392416d4d8"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "video_uid": "VID_37",
+      "orden_anotacion": 21,
+      "stem": "30_3_carlosal",
+      "video_id": 30,
+      "candidato_id": "3_carlosal",
+      "candidato_nombre": "Carlos Álvarez",
+      "estrato": "B",
+      "criterio_seleccion": "ampliacion_aleatoria_sin_reemplazo",
+      "riesgos_detectados": [],
+      "csv_relpath": "Resultados/Consolidado/30_3_carlosal.csv",
+      "json_relpath": "Resultados/Diario/30_3_carlosal.json",
+      "wav_relpath": "Resultados/Audios/30_3_carlosal.wav",
+      "sha256_csv": "977c56d9c18b7eae5027ab7b082fcef0d05810f93cf9c8058cb64e2f99422236",
+      "sha256_json": "6173c2173e62ea6c526d6ddfe0da1d8aa7f3e42063549923264207e102a9a926",
+      "sha256_wav": "a18d1ba432d4c6da93d02e5ed15a48cc57f745ab6ca849c8a3979fa84afe0032",
+      "duracion_audio_s": 2025.198,
+      "n_intervenciones_total": 186,
+      "n_tags_elegibles": 2,
+      "tags": [
+        {
+          "tag_uid": "VID_37__T01",
+          "alias_ui": "Hablante 1",
+          "speaker_tag": "SPEAKER_01",
+          "n_interv_total": 93,
+          "n_interv_ge10": 56,
+          "palabras_total": 1677,
+          "palabras_ge10": 1491,
+          "first_block_idx": 0,
+          "pred_speaker_name": "Entrevistador/Periodista",
+          "pred_es_candidato": 0,
+          "microclips": [
+            {
+              "clip_uid": "VID_37__T01__M1",
+              "posicion": "inicio",
+              "id_intervencion": 0,
+              "t_inicio": 0.569,
+              "t_fin": 5.073,
+              "duracion": 4.504,
+              "texto_clip": "Vamos a presentar ahora al precandidato, ya bueno, ya al candidato pues, ¿no?",
+              "archivo_clip": "VID_37__T01__M1.mp3",
+              "sha256_clip": "cbe7574e6f7aed1f06b30408b92ed988bae5e98bfc3048fb0b5167d40f479a57"
+            },
+            {
+              "clip_uid": "VID_37__T01__M2",
+              "posicion": "medio",
+              "id_intervencion": 90,
+              "t_inicio": 1026.755,
+              "t_fin": 1036.755,
+              "duracion": 10.0,
+              "texto_clip": "Su candidatura sigue también arriba en las encuestas, aparentemente. Uno nunca lo sabe. Pero, ¿qué piensas de la lideresa de Fuerza Popular, cuyo caso con los cocteles acaba de",
+              "archivo_clip": "VID_37__T01__M2.mp3",
+              "sha256_clip": "c597bdbb17529ee675035b935a188ec8c928c0619452cfd4bd097962d0798add"
+            },
+            {
+              "clip_uid": "VID_37__T01__M3",
+              "posicion": "fin",
+              "id_intervencion": 176,
+              "t_inicio": 1986.936,
+              "t_fin": 1998.242,
+              "duracion": 11.306,
+              "texto_clip": "Y ahora, escúchame, la última. Chatz, comprometieron a Vladimir Mesa, fundador del País para Todos, en el caso Antamina. ¿Qué le pasa a Mesa? ¿Va a ser tu Waterloo, tu Roque en el Zapato?",
+              "archivo_clip": "VID_37__T01__M3.mp3",
+              "sha256_clip": "e8db76320b736fe57fd53ae83b2cb8c45b81feb825af6438b0de82c6ee879e54"
+            }
+          ]
+        },
+        {
+          "tag_uid": "VID_37__T02",
+          "alias_ui": "Hablante 2",
+          "speaker_tag": "SPEAKER_00",
+          "n_interv_total": 93,
+          "n_interv_ge10": 69,
+          "palabras_total": 4466,
+          "palabras_ge10": 4375,
+          "first_block_idx": 1,
+          "pred_speaker_name": "Carlos Álvarez (Precandidato a la Presidencia del Perú - País para Todos)",
+          "pred_es_candidato": 1,
+          "microclips": [
+            {
+              "clip_uid": "VID_37__T02__M1",
+              "posicion": "inicio",
+              "id_intervencion": 5,
+              "t_inicio": 14.86,
+              "t_fin": 19.043,
+              "duracion": 4.183,
+              "texto_clip": "En noviembre, en diciembre, son las elecciones primarias, ¿no? Antes de todo, buenas noches a todos.",
+              "archivo_clip": "VID_37__T02__M1.mp3",
+              "sha256_clip": "37d0a2a8f390aaba2978caaf03abab38ce7087420e8cfd606e26fa774f76ce9d"
+            },
+            {
+              "clip_uid": "VID_37__T02__M2",
+              "posicion": "medio",
+              "id_intervencion": 99,
+              "t_inicio": 1134.494,
+              "t_fin": 1145.049,
+              "duracion": 10.555,
+              "texto_clip": "Petro Perú, hay que reestructurarlo. Yo sé que he escuchado mucho eso. ¿Reestructurar? Sí, de todas maneras, reestructurarlo. ¿No lo privatizaría? No soy un anarcocapitalista. Yo creo en las empresas del Estado mientras sean rentables.",
+              "archivo_clip": "VID_37__T02__M2.mp3",
+              "sha256_clip": "29cdfca51db21c32641308ad22cb3592009a5088ac3a080fd02c5013df2a76ff"
+            },
+            {
+              "clip_uid": "VID_37__T02__M3",
+              "posicion": "fin",
+              "id_intervencion": 179,
+              "t_inicio": 2005.226,
+              "t_fin": 2015.772,
+              "duracion": 10.546,
+              "texto_clip": "Bueno, vamos, que haga el trabajo de la justicia. Él se someterá a la justicia y la justicia hará su trabajo, punto. Si es culpable, tendrá que aceptar su condena y punto. Como debe ser.",
+              "archivo_clip": "VID_37__T02__M3.mp3",
+              "sha256_clip": "103107b81a42c0182eafa59513292c8f20aa4ad31081aa97ad0d99e32de132a9"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "video_uid": "VID_38",
+      "orden_anotacion": 22,
+      "stem": "63_7_cesara",
+      "video_id": 63,
+      "candidato_id": "7_cesara",
+      "candidato_nombre": "César Acuña",
+      "estrato": "B",
+      "criterio_seleccion": "ampliacion_aleatoria_sin_reemplazo",
+      "riesgos_detectados": [
+        "multi_cand_tag",
+        "many_speakers_ge5"
+      ],
+      "csv_relpath": "Resultados/Consolidado/63_7_cesara.csv",
+      "json_relpath": "Resultados/Diario/63_7_cesara.json",
+      "wav_relpath": "Resultados/Audios/63_7_cesara.wav",
+      "sha256_csv": "4d5633c42e6950c0b9cb7ea11834cfdbf0bc40e95240975ce69c8e651eb33f5a",
+      "sha256_json": "8dd55244bb270c0cfa2b496cf0c517a7af5262a9f4a0fc50cf08be9594f90c58",
+      "sha256_wav": "ff6956def6fc4fb669e01ff32ca639ea98f1149ed82e9e7210a9678742e82a12",
+      "duracion_audio_s": 2031.421,
+      "n_intervenciones_total": 133,
+      "n_tags_elegibles": 7,
+      "tags": [
+        {
+          "tag_uid": "VID_38__T01",
+          "alias_ui": "Hablante 1",
+          "speaker_tag": "SPEAKER_05",
+          "n_interv_total": 34,
+          "n_interv_ge10": 26,
+          "palabras_total": 789,
+          "palabras_ge10": 741,
+          "first_block_idx": 7,
+          "pred_speaker_name": "Influencer / Entrevistador",
+          "pred_es_candidato": 0,
+          "microclips": [
+            {
+              "clip_uid": "VID_38__T01__M1",
+              "posicion": "inicio",
+              "id_intervencion": 7,
+              "t_inicio": 64.873,
+              "t_fin": 67.614,
+              "duracion": 2.741,
+              "texto_clip": "A ver. Con gusto. ¿Qué tal la noche? ¿Qué tal la noche, Ingeniero?",
+              "archivo_clip": "VID_38__T01__M1.mp3",
+              "sha256_clip": "68309ce9fb4e52b1429c1e57c1302b77fec8eae59132ca117e8964767f4f9dd9"
+            },
+            {
+              "clip_uid": "VID_38__T01__M2",
+              "posicion": "medio",
+              "id_intervencion": 76,
+              "t_inicio": 1001.635,
+              "t_fin": 1007.699,
+              "duracion": 6.064,
+              "texto_clip": "¿En qué tele ves? Depende de para qué lado. Depende de la vergüenza. Vienen para los dos. Eso es lo que tienes que lograr en la vida.",
+              "archivo_clip": "VID_38__T01__M2.mp3",
+              "sha256_clip": "2c0ac179b6bf9994b389bb740ba9676beba63387d1e9861199aa239f1a643281"
+            },
+            {
+              "clip_uid": "VID_38__T01__M3",
+              "posicion": "fin",
+              "id_intervencion": 132,
+              "t_inicio": 2016.077,
+              "t_fin": 2026.242,
+              "duracion": 10.165,
+              "texto_clip": "Menos es más. Menos es más. Bien. Yo quería preguntarle algo. ¿Qué cosa? No, pero pregúntale. Lo que pasa es que... Qué hermoso.",
+              "archivo_clip": "VID_38__T01__M3.mp3",
+              "sha256_clip": "071e6c3ba2780cce5ca8ae55c7741af1722e802e62a0129283a006fd746371ec"
+            }
+          ]
+        },
+        {
+          "tag_uid": "VID_38__T02",
+          "alias_ui": "Hablante 2",
+          "speaker_tag": "SPEAKER_00",
+          "n_interv_total": 6,
+          "n_interv_ge10": 4,
+          "palabras_total": 109,
+          "palabras_ge10": 97,
+          "first_block_idx": 0,
+          "pred_speaker_name": "Invitado / Entrevistador",
+          "pred_es_candidato": 0,
+          "microclips": [
+            {
+              "clip_uid": "VID_38__T02__M1",
+              "posicion": "inicio",
+              "id_intervencion": 0,
+              "t_inicio": 0.289,
+              "t_fin": 8.451,
+              "duracion": 8.162,
+              "texto_clip": "no es normal que tú ingreses a una universidad nacional a la primera vez yo ingrese la primera vez",
+              "archivo_clip": "VID_38__T02__M1.mp3",
+              "sha256_clip": "82b568893ca291379284692fa698bc5ba33ddd68108d220f2364f1d8c980dd53"
+            },
+            {
+              "clip_uid": "VID_38__T02__M2",
+              "posicion": "medio",
+              "id_intervencion": 81,
+              "t_inicio": 1024.394,
+              "t_fin": 1034.394,
+              "duracion": 10.0,
+              "texto_clip": "rica cama. A ver, a ver. No, échate, te voy a contar un cuentito ya para quedarme lindo, porque ya está. Échate",
+              "archivo_clip": "VID_38__T02__M2.mp3",
+              "sha256_clip": "a800d0ca61415ba453e0f7ac3126aa34a87b8978fc498396c4a095086b7f6c4c"
+            },
+            {
+              "clip_uid": "VID_38__T02__M3",
+              "posicion": "fin",
+              "id_intervencion": 113,
+              "t_inicio": 1506.228,
+              "t_fin": 1511.489,
+              "duracion": 5.261,
+              "texto_clip": "Entonces, por hablar cuando me encanta, es como contigo la primera vez.",
+              "archivo_clip": "VID_38__T02__M3.mp3",
+              "sha256_clip": "5d789823a334de7e462190088e662f4a091428664a776d855ddde44c88f42929"
+            }
+          ]
+        },
+        {
+          "tag_uid": "VID_38__T03",
+          "alias_ui": "Hablante 3",
+          "speaker_tag": "SPEAKER_03",
+          "n_interv_total": 5,
+          "n_interv_ge10": 4,
+          "palabras_total": 90,
+          "palabras_ge10": 86,
+          "first_block_idx": 5,
+          "pred_speaker_name": "Entrevistador / Anfitrión",
+          "pred_es_candidato": 0,
+          "microclips": [
+            {
+              "clip_uid": "VID_38__T03__M1",
+              "posicion": "inicio",
+              "id_intervencion": 5,
+              "t_inicio": 58.291,
+              "t_fin": 61.572,
+              "duracion": 3.281,
+              "texto_clip": "Bienvenido. ¿Cómo estás? Bienvenido. ¿Cómo estás, Ingeniero? ¿Cómo te va? Bienvenido. ¿Te gustó?",
+              "archivo_clip": "VID_38__T03__M1.mp3",
+              "sha256_clip": "22fe63f6aef9c973ba22690056758d0fba1fd6a747f3aadca092a0858f1c3de4"
+            },
+            {
+              "clip_uid": "VID_38__T03__M2",
+              "posicion": "medio",
+              "id_intervencion": 120,
+              "t_inicio": 1692.731,
+              "t_fin": 1696.854,
+              "duracion": 4.123,
+              "texto_clip": "La idea no es que jalen y repiten, la idea es que aprendan. Claro, claro.",
+              "archivo_clip": "VID_38__T03__M2.mp3",
+              "sha256_clip": "8dbaee054df144bf24738b747213de5ff63a2e833255a52f56b16a4e025582e3"
+            },
+            {
+              "clip_uid": "VID_38__T03__M3",
+              "posicion": "fin",
+              "id_intervencion": 127,
+              "t_inicio": 1890.543,
+              "t_fin": 1900.543,
+              "duracion": 10.0,
+              "texto_clip": "una consulta mi hermana estudia en la césar vallejo y he escuchado hay unos rumores no sé si sea cierto que",
+              "archivo_clip": "VID_38__T03__M3.mp3",
+              "sha256_clip": "aa7e847a92ee36da8be55139b7781a2b82a06378ef2b9c251aea2a88ebbdcf40"
+            }
+          ]
+        },
+        {
+          "tag_uid": "VID_38__T04",
+          "alias_ui": "Hablante 4",
+          "speaker_tag": "SPEAKER_04",
+          "n_interv_total": 44,
+          "n_interv_ge10": 32,
+          "palabras_total": 1955,
+          "palabras_ge10": 1904,
+          "first_block_idx": 1,
+          "pred_speaker_name": "César Acuña (Ingeniero / Político)",
+          "pred_es_candidato": 1,
+          "microclips": [
+            {
+              "clip_uid": "VID_38__T04__M1",
+              "posicion": "inicio",
+              "id_intervencion": 3,
+              "t_inicio": 35.936,
+              "t_fin": 46.039,
+              "duracion": 10.103,
+              "texto_clip": "Tanto nos hemos buscado. Y ahora estamos juntos. Ahora ya estamos juntos. El chato con chato. Están por ahí. Están a la altura, están por ahí. Yo estoy acá.",
+              "archivo_clip": "VID_38__T04__M1.mp3",
+              "sha256_clip": "beffc87ea94c19c0d32dc0a242ce956cf12892028eafaa38c34c0d1b96da21e4"
+            },
+            {
+              "clip_uid": "VID_38__T04__M2",
+              "posicion": "medio",
+              "id_intervencion": 97,
+              "t_inicio": 1221.96,
+              "t_fin": 1231.96,
+              "duracion": 10.0,
+              "texto_clip": "nombre. Partido Político del siglo XXI, aquí está el partido que he fundado. El partido que he fundado, Alianza, por eso es",
+              "archivo_clip": "VID_38__T04__M2.mp3",
+              "sha256_clip": "491b9a8f299b3c5b8dd9e404a7df2f318840159f8455050aa6e90a4e2a267bf4"
+            },
+            {
+              "clip_uid": "VID_38__T04__M3",
+              "posicion": "fin",
+              "id_intervencion": 130,
+              "t_inicio": 1965.696,
+              "t_fin": 1975.696,
+              "duracion": 10.0,
+              "texto_clip": "Voy a reivindicar a millones de peruanos que se han sacrificado, se han sacrificado,",
+              "archivo_clip": "VID_38__T04__M3.mp3",
+              "sha256_clip": "ef1db85d17ac062e26fd658e7f703cd1cc430ecc34cf6b42cb5ce3a80ed44514"
+            }
+          ]
+        },
+        {
+          "tag_uid": "VID_38__T05",
+          "alias_ui": "Hablante 5",
+          "speaker_tag": "SPEAKER_08",
+          "n_interv_total": 13,
+          "n_interv_ge10": 8,
+          "palabras_total": 407,
+          "palabras_ge10": 377,
+          "first_block_idx": 2,
+          "pred_speaker_name": "Influencer / Entrevistador",
+          "pred_es_candidato": 0,
+          "microclips": [
+            {
+              "clip_uid": "VID_38__T05__M1",
+              "posicion": "inicio",
+              "id_intervencion": 24,
+              "t_inicio": 235.432,
+              "t_fin": 245.432,
+              "duracion": 10.0,
+              "texto_clip": "cree? No, la verdad es que nada. ¿Cómo es el estilo de vida que tienes? Yo creo que me llevo hasta los setenta, hermano. Pero, no, tenemos aquí a un",
+              "archivo_clip": "VID_38__T05__M1.mp3",
+              "sha256_clip": "40d64b4403bf09bad747e06b0eab448abe92952c0cce29adbacdf4f849a15f98"
+            },
+            {
+              "clip_uid": "VID_38__T05__M2",
+              "posicion": "medio",
+              "id_intervencion": 93,
+              "t_inicio": 1163.429,
+              "t_fin": 1166.772,
+              "duracion": 3.343,
+              "texto_clip": "Manolo, requisa para todos saliendo. ¿Me puedo bañar ahí, claro?",
+              "archivo_clip": "VID_38__T05__M2.mp3",
+              "sha256_clip": "ca2a84647f5b928e1261332ee4c80b4bcddfb68ac278bd21298df05d31e90b8a"
+            },
+            {
+              "clip_uid": "VID_38__T05__M3",
+              "posicion": "fin",
+              "id_intervencion": 125,
+              "t_inicio": 1860.348,
+              "t_fin": 1871.87,
+              "duracion": 11.522,
+              "texto_clip": "Aquí en el chat, en el chat nos dicen, CPP nos dicen, gente, pero nosotros estamos escuchando las propuestas de los gobernantes que vamos a tener, o sea, no es solo que CPP, que MEME, que esto, hay que saber por quién votar, hay que informarnos.",
+              "archivo_clip": "VID_38__T05__M3.mp3",
+              "sha256_clip": "d64d8e0cec93c26409c85e8d7975a1fbf9b014c6d0ab44c45c5d7ce3a126a46e"
+            }
+          ]
+        },
+        {
+          "tag_uid": "VID_38__T06",
+          "alias_ui": "Hablante 6",
+          "speaker_tag": "SPEAKER_07",
+          "n_interv_total": 13,
+          "n_interv_ge10": 7,
+          "palabras_total": 209,
+          "palabras_ge10": 177,
+          "first_block_idx": 20,
+          "pred_speaker_name": "Invitado / Influencer",
+          "pred_es_candidato": 0,
+          "microclips": [
+            {
+              "clip_uid": "VID_38__T06__M1",
+              "posicion": "inicio",
+              "id_intervencion": 20,
+              "t_inicio": 186.769,
+              "t_fin": 194.952,
+              "duracion": 8.183,
+              "texto_clip": "Sí, ingeniero, pasa que hay muchas personas... ¿Y cómo le hace con tanta energía así a su edad y aún sigue dándole? O sea... No, porque se le ve... Sí, se le ve la alianza.",
+              "archivo_clip": "VID_38__T06__M1.mp3",
+              "sha256_clip": "c3e1f047dbbff7bb1c7106be29569221838e7ce176d220bd56c4cb0c18e9fb8b"
+            },
+            {
+              "clip_uid": "VID_38__T06__M2",
+              "posicion": "medio",
+              "id_intervencion": 52,
+              "t_inicio": 499.1,
+              "t_fin": 509.1,
+              "duracion": 10.0,
+              "texto_clip": "tengo 21 años. Soy deportista, hago calistenia. Contra mi primer beso corporal me enseñó una. Bien, bien, bien.",
+              "archivo_clip": "VID_38__T06__M2.mp3",
+              "sha256_clip": "8b133c1ac058285816ae3187a51d04b90e9a2eb71eb7380d4202ad2dab67e986"
+            },
+            {
+              "clip_uid": "VID_38__T06__M3",
+              "posicion": "fin",
+              "id_intervencion": 118,
+              "t_inicio": 1621.026,
+              "t_fin": 1631.026,
+              "duracion": 10.0,
+              "texto_clip": "disculpe, eso me gusta, pero yo la verdad, voluntariamente, por eso lo sigo a usted. Lo sigo a usted por la forma de pensar, por la forma de querer apoyar a los demás, porque eso está en el",
+              "archivo_clip": "VID_38__T06__M3.mp3",
+              "sha256_clip": "51eb0ea1a7533c56b494a02e7f2307297bfcf8068373f1dfb3c7d53ca8673afc"
+            }
+          ]
+        },
+        {
+          "tag_uid": "VID_38__T07",
+          "alias_ui": "Hablante 7",
+          "speaker_tag": "SPEAKER_06",
+          "n_interv_total": 13,
+          "n_interv_ge10": 6,
+          "palabras_total": 153,
+          "palabras_ge10": 104,
+          "first_block_idx": 4,
+          "pred_speaker_name": "Entrevistador / Invitado",
+          "pred_es_candidato": 0,
+          "microclips": [
+            {
+              "clip_uid": "VID_38__T07__M1",
+              "posicion": "inicio",
+              "id_intervencion": 4,
+              "t_inicio": 47.307,
+              "t_fin": 58.131,
+              "duracion": 10.824,
+              "texto_clip": "El Tamás en la cima. Tú estás llegando ya. Exacto. ¿Cómo estás, Ingeniero? ¿Todo bien? ¿Estás listo, Ingeniero? ¿Cómo estás? Ahí estoy, salimos. Mucho gusto.",
+              "archivo_clip": "VID_38__T07__M1.mp3",
+              "sha256_clip": "dcd2efa8814fbabe09e5af071b260a6aadf24ba22c0b244bfa73b2d69cab9129"
+            },
+            {
+              "clip_uid": "VID_38__T07__M2",
+              "posicion": "medio",
+              "id_intervencion": 50,
+              "t_inicio": 478.109,
+              "t_fin": 489.974,
+              "duracion": 11.865,
+              "texto_clip": "Usted es muy familiar, ¿cierto? Usted anda con la familia mucho. Usted es lo mejor. La familia es lo primero. Mira esto, papá. Es una pieza de Rolex, de colección.",
+              "archivo_clip": "VID_38__T07__M2.mp3",
+              "sha256_clip": "77a0718535355a6b6e35ece9c0cf08748541afc960ab2d548914da8fd5011a60"
+            },
+            {
+              "clip_uid": "VID_38__T07__M3",
+              "posicion": "fin",
+              "id_intervencion": 98,
+              "t_inicio": 1236.15,
+              "t_fin": 1238.15,
+              "duracion": 2.0,
+              "texto_clip": "Ese es usted, usted, usted. ¿Puedo agarrar o no? Sí, sí, agárralo.",
+              "archivo_clip": "VID_38__T07__M3.mp3",
+              "sha256_clip": "d49ea9080060564010f49e53ec13067fb911bea0f18195057faacfb5b4c739f0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "video_uid": "VID_39",
+      "orden_anotacion": 23,
+      "stem": "5_1_keiko",
+      "video_id": 5,
+      "candidato_id": "1_keiko",
+      "candidato_nombre": "Keiko Fujimori",
+      "estrato": "B",
+      "criterio_seleccion": "ampliacion_aleatoria_sin_reemplazo",
+      "riesgos_detectados": [],
+      "csv_relpath": "Resultados/Consolidado/5_1_keiko.csv",
+      "json_relpath": "Resultados/Diario/5_1_keiko.json",
+      "wav_relpath": "Resultados/Audios/5_1_keiko.wav",
+      "sha256_csv": "3c4d7025658ca2c2c59943dc909e33664f7b0c5f52be741c1ee5ff308cb781f1",
+      "sha256_json": "cb1d249c7f6353397221acabea619baf65063bb6d0aa3163d370752322b960ef",
+      "sha256_wav": "46ba5044fe9c14c8ee4fe32f9fe2b9ee18976ae5637fe729689025c579e79ca5",
+      "duracion_audio_s": 1174.14,
+      "n_intervenciones_total": 31,
+      "n_tags_elegibles": 3,
+      "tags": [
+        {
+          "tag_uid": "VID_39__T01",
+          "alias_ui": "Hablante 1",
+          "speaker_tag": "SPEAKER_02",
+          "n_interv_total": 8,
+          "n_interv_ge10": 7,
+          "palabras_total": 690,
+          "palabras_ge10": 683,
+          "first_block_idx": 1,
+          "pred_speaker_name": "Fernando Olivera (Periodista de RPP)",
+          "pred_es_candidato": 0,
+          "microclips": [
+            {
+              "clip_uid": "VID_39__T01__M1",
+              "posicion": "inicio",
+              "id_intervencion": 1,
+              "t_inicio": 22.779,
+              "t_fin": 33.583,
+              "duracion": 10.804,
+              "texto_clip": "Pausa, estamos recibiendo en la cabina de RPP a la candidata a la presidencia de la República por Fuerza Popular, la señora Keiko Fujimori. Muy buenos días y muchas gracias por estar con nosotros esta mañana.",
+              "archivo_clip": "VID_39__T01__M1.mp3",
+              "sha256_clip": "f30010609bcb4dd3b95e04e0a666b085a2848473cb5f1dfe4a3b771d2ecde0eb"
+            },
+            {
+              "clip_uid": "VID_39__T01__M2",
+              "posicion": "medio",
+              "id_intervencion": 15,
+              "t_inicio": 619.784,
+              "t_fin": 629.784,
+              "duracion": 10.0,
+              "texto_clip": "mañana. Estamos conversando en ampliación de noticias con la señora Keiko Fujimori. Ella es candidata a la presidencia de la República por el partido que dirige, el cual es lideresa, Fuerza Popular.",
+              "archivo_clip": "VID_39__T01__M2.mp3",
+              "sha256_clip": "66129f7628f8240218b3212f1b7b02dcc0d70f7e6a801afc081dd082281076c9"
+            },
+            {
+              "clip_uid": "VID_39__T01__M3",
+              "posicion": "fin",
+              "id_intervencion": 24,
+              "t_inicio": 1046.59,
+              "t_fin": 1055.196,
+              "duracion": 8.606,
+              "texto_clip": "Y que ella más bien actuaría de otra manera. Es decir, que ella sí consideraría la opción de un aborto en caso de violación.",
+              "archivo_clip": "VID_39__T01__M3.mp3",
+              "sha256_clip": "c14c64d878cf0649793eee841ca4dad24449e16d9f5b077029fb76db637ca889"
+            }
+          ]
+        },
+        {
+          "tag_uid": "VID_39__T02",
+          "alias_ui": "Hablante 2",
+          "speaker_tag": "SPEAKER_01",
+          "n_interv_total": 8,
+          "n_interv_ge10": 8,
+          "palabras_total": 619,
+          "palabras_ge10": 619,
+          "first_block_idx": 5,
+          "pred_speaker_name": "Mavila Vásquez (Periodista de RPP)",
+          "pred_es_candidato": 0,
+          "microclips": [
+            {
+              "clip_uid": "VID_39__T02__M1",
+              "posicion": "inicio",
+              "id_intervencion": 5,
+              "t_inicio": 161.832,
+              "t_fin": 172.834,
+              "duracion": 11.002,
+              "texto_clip": "¿Por qué? ¿Por qué cree que no es bueno para el país que la líder de un partido, por opositora que pueda ser, no se reúna con el que ha sido legítimamente elegido presidente de la República?",
+              "archivo_clip": "VID_39__T02__M1.mp3",
+              "sha256_clip": "69eec59c23f0bca3087f7ea60154aafb25114a100fee7c61796c6f269c0c60f8"
+            },
+            {
+              "clip_uid": "VID_39__T02__M2",
+              "posicion": "medio",
+              "id_intervencion": 19,
+              "t_inicio": 884.993,
+              "t_fin": 894.993,
+              "duracion": 10.0,
+              "texto_clip": "estrecha con dos países que están enfrentándose cada vez más, siendo este un tema de competencia directa del presidente de la República? Tampoco he visto",
+              "archivo_clip": "VID_39__T02__M2.mp3",
+              "sha256_clip": "78a514482df32021770d67810ef429f165970c4a42b4398a8d15c07e90791722"
+            },
+            {
+              "clip_uid": "VID_39__T02__M3",
+              "posicion": "fin",
+              "id_intervencion": 30,
+              "t_inicio": 1148.941,
+              "t_fin": 1158.941,
+              "duracion": 10.0,
+              "texto_clip": "ser. Muchísimas gracias y muy buenos días. Keiko Sofía Fujimori, fundadora y presidenta de Fuerza Popular, partido al que representa como candidata presidencial.",
+              "archivo_clip": "VID_39__T02__M3.mp3",
+              "sha256_clip": "60bf018c6b815a6b851b4dc4faa69b4ef9f6116d92e1d974f55d49966dc85e74"
+            }
+          ]
+        },
+        {
+          "tag_uid": "VID_39__T03",
+          "alias_ui": "Hablante 3",
+          "speaker_tag": "SPEAKER_03",
+          "n_interv_total": 14,
+          "n_interv_ge10": 13,
+          "palabras_total": 1449,
+          "palabras_ge10": 1448,
+          "first_block_idx": 2,
+          "pred_speaker_name": "Keiko Fujimori (Candidata a la Presidencia / Presidenta de Fuerza Popular)",
+          "pred_es_candidato": 1,
+          "microclips": [
+            {
+              "clip_uid": "VID_39__T03__M1",
+              "posicion": "inicio",
+              "id_intervencion": 2,
+              "t_inicio": 33.603,
+              "t_fin": 36.805,
+              "duracion": 3.202,
+              "texto_clip": "Buenos días Mávila, buenos días Fernando. Buenos días señora Fujimori.",
+              "archivo_clip": "VID_39__T03__M1.mp3",
+              "sha256_clip": "9afd3cc5bb51275eb0a08877b2120804ddfd7b5a6977c9b0928f53fc32ea49c7"
+            },
+            {
+              "clip_uid": "VID_39__T03__M2",
+              "posicion": "medio",
+              "id_intervencion": 14,
+              "t_inicio": 543.365,
+              "t_fin": 553.365,
+              "duracion": 10.0,
+              "texto_clip": "ahora he tenido una opinión personal, pero cuando se toma una decisión colegiada, yo lo que le puedo decir, Fernando, es que la bancada de Fuerza Popular, y lo dicen las",
+              "archivo_clip": "VID_39__T03__M2.mp3",
+              "sha256_clip": "0ef1888f629166dd29fc546e5cd187bfee3f963a0e9b3a9c912d918347eb08e0"
+            },
+            {
+              "clip_uid": "VID_39__T03__M3",
+              "posicion": "fin",
+              "id_intervencion": 29,
+              "t_inicio": 1131.97,
+              "t_fin": 1141.97,
+              "duracion": 10.0,
+              "texto_clip": "Piura y lo que hemos planteado con los generales Astudillo y el general Miyashiro es un control de las fronteras, control de las cárceles, rastrillajes constantes en las calles",
+              "archivo_clip": "VID_39__T03__M3.mp3",
+              "sha256_clip": "613588e0a024a78b314929c0bf48f53e3c4a1889c30b2fdfa8815ec1722c3187"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "video_uid": "VID_40",
+      "orden_anotacion": 24,
+      "stem": "44_5_jorgeni",
+      "video_id": 44,
+      "candidato_id": "5_jorgeni",
+      "candidato_nombre": "Jorge Nieto Montesinos",
+      "estrato": "B",
+      "criterio_seleccion": "ampliacion_aleatoria_sin_reemplazo",
+      "riesgos_detectados": [],
+      "csv_relpath": "Resultados/Consolidado/44_5_jorgeni.csv",
+      "json_relpath": "Resultados/Diario/44_5_jorgeni.json",
+      "wav_relpath": "Resultados/Audios/44_5_jorgeni.wav",
+      "sha256_csv": "8f2b0baaddd154c5eaf7c7611eaf95601b739dab71a8f01d69533c31a607d66f",
+      "sha256_json": "b93f0b94273756017c7f663d276faeadac92c760d3f69a2b719d085402ea1fbb",
+      "sha256_wav": "5cca9dba9ebd105c887c127c1b480a17988c64b8d1ec6733e57c24e93f3558be",
+      "duracion_audio_s": 1560.845,
+      "n_intervenciones_total": 21,
+      "n_tags_elegibles": 2,
+      "tags": [
+        {
+          "tag_uid": "VID_40__T01",
+          "alias_ui": "Hablante 1",
+          "speaker_tag": "SPEAKER_01",
+          "n_interv_total": 10,
+          "n_interv_ge10": 9,
+          "palabras_total": 3316,
+          "palabras_ge10": 3310,
+          "first_block_idx": 1,
+          "pred_speaker_name": "Jorge Nieto Montesinos (Candidato Presidencial por el Partido del Buen Gobierno)",
+          "pred_es_candidato": 1,
+          "microclips": [
+            {
+              "clip_uid": "VID_40__T01__M1",
+              "posicion": "inicio",
+              "id_intervencion": 3,
+              "t_inicio": 184.575,
+              "t_fin": 194.575,
+              "duracion": 10.0,
+              "texto_clip": "solamente eso, sino que sabemos que su funcionamiento sistémico no está siendo el más adecuado, ni en el reclutamiento del personal, ni en la manera en la que se",
+              "archivo_clip": "VID_40__T01__M1.mp3",
+              "sha256_clip": "0e57ff6437bcea9eb93327e0f1fc418eb56a9967f68b1a5d7a3ad564565ba4ad"
+            },
+            {
+              "clip_uid": "VID_40__T01__M2",
+              "posicion": "medio",
+              "id_intervencion": 11,
+              "t_inicio": 843.523,
+              "t_fin": 854.67,
+              "duracion": 11.147,
+              "texto_clip": "El re-info está ampliado hasta fines de este año. Ya se hizo. Lo que hay que hacer es que en ese proceso se produzca toda la formalización posible y que no se vuelva a renovar.",
+              "archivo_clip": "VID_40__T01__M2.mp3",
+              "sha256_clip": "887f3eed1188765cca77cd857172845deb3fa716f799ca27958f191d74ae86d1"
+            },
+            {
+              "clip_uid": "VID_40__T01__M3",
+              "posicion": "fin",
+              "id_intervencion": 19,
+              "t_inicio": 1427.211,
+              "t_fin": 1437.211,
+              "duracion": 10.0,
+              "texto_clip": "calidad educativa posible por tanto tenemos que hacer un esfuerzo en ese sentido y necesitamos de urgencia un plan especial para",
+              "archivo_clip": "VID_40__T01__M3.mp3",
+              "sha256_clip": "67f190e152e0774d41acf689e23b0fa127a75d4cd4398ed8f84d95a320567601"
+            }
+          ]
+        },
+        {
+          "tag_uid": "VID_40__T02",
+          "alias_ui": "Hablante 2",
+          "speaker_tag": "SPEAKER_00",
+          "n_interv_total": 11,
+          "n_interv_ge10": 11,
+          "palabras_total": 374,
+          "palabras_ge10": 374,
+          "first_block_idx": 0,
+          "pred_speaker_name": "Moderador/Entrevistador (Nombre no especificado en el texto)",
+          "pred_es_candidato": 0,
+          "microclips": [
+            {
+              "clip_uid": "VID_40__T02__M1",
+              "posicion": "inicio",
+              "id_intervencion": 0,
+              "t_inicio": 73.691,
+              "t_fin": 83.691,
+              "duracion": 10.0,
+              "texto_clip": "los candidatos que van a participar en las elecciones generales del próximo 12 de abril, con la finalidad de que la gente pueda tener las propuestas y pueda emitir un voto",
+              "archivo_clip": "VID_40__T02__M1.mp3",
+              "sha256_clip": "3e171d4c980a72ac3385d63860168f9169429525d8dea621eea7870267683661"
+            },
+            {
+              "clip_uid": "VID_40__T02__M2",
+              "posicion": "medio",
+              "id_intervencion": 10,
+              "t_inicio": 839.46,
+              "t_fin": 843.503,
+              "duracion": 4.043,
+              "texto_clip": "¿Y usted está de acuerdo, le vuelvo a repetir, ampliar el re-info o continuar con esto?",
+              "archivo_clip": "VID_40__T02__M2.mp3",
+              "sha256_clip": "fc384f8586c33a2d9cdce7327b487ed087a10f747d36c0e2fec602973cd1cc11"
+            },
+            {
+              "clip_uid": "VID_40__T02__M3",
+              "posicion": "fin",
+              "id_intervencion": 20,
+              "t_inicio": 1524.887,
+              "t_fin": 1534.887,
+              "duracion": 10.0,
+              "texto_clip": "candidato Jorge Nieto del Partido del Buen Gobierno y con esto finalizamos esta edición de Elecciones Generales 2026, un",
+              "archivo_clip": "VID_40__T02__M3.mp3",
+              "sha256_clip": "cfde16daed70e8b7ac80336fabd68d883f1cda033e5e69ecc3a4945193e8fc61"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sha256_manifest": "4ccacab110ca370edfbc43019c2604bc541126bb5f7f927f65fafcfe13c2d3f9",
+  "referencias_voz": {
+    "1_keiko": {
+      "externo": {
+        "archivo_clip": "ref_ext_1_keiko.mp3",
+        "duracion": 12.0,
+        "fuente_etiqueta": "Externo (YouTube)",
+        "url": "https://www.youtube.com/watch?v=4SeCW9dr5gw",
+        "canal": "Diario El Comercio",
+        "titulo": "MENSAJE COMPLETO de KEIKO FUJIMORI sobre balance de 100 días de su gobierno | El Comercio",
+        "t_inicio": 60.0,
+        "t_fin": 72.0,
+        "sha256_clip": "6f4eb2228b0c48783dc3a63f86e2d6ef3acbf0043838a496fd1b577e63d45289"
+      },
+      "local": {
+        "archivo_clip": "ref_loc_1_keiko.mp3",
+        "duracion": 12.0,
+        "fuente_etiqueta": "Local (entrevista fuera del piloto)",
+        "stem": "3_1_keiko",
+        "t_inicio": 2756.3,
+        "t_fin": 2768.3,
+        "texto": "Me presento en esta oportunidad para ser presidenta del Perú porque creo que el Perú necesita un cambio, que estamos cansados de vivir secuestrados frente a la",
+        "sha256_clip": "714e7c733c2ccd1300682db3aa752d8f6f9352b3cb8c9d3ac91e63e07e12c534"
+      }
+    },
+    "2_rla": {
+      "externo": {
+        "archivo_clip": "ref_ext_2_rla.mp3",
+        "duracion": 12.0,
+        "fuente_etiqueta": "Externo (YouTube)",
+        "url": "https://www.youtube.com/watch?v=doDu4LM8lfA",
+        "canal": "Rafael Lopez Aliaga - Oficial",
+        "titulo": "¡𝗡𝗼 𝗽𝗲𝗿𝗺𝗶𝘁𝗮𝗺𝗼𝘀 𝗾𝘂𝗲 𝗹𝗼𝘀 𝗺𝗲𝗻𝘀𝗮𝗷𝗲𝘀 𝗱𝗲 𝗼𝗱𝗶𝗼 𝗻𝗼𝘀 𝗱𝗶𝘃𝗶𝗱𝗮𝗻!",
+        "t_inicio": 15.0,
+        "t_fin": 27.0,
+        "sha256_clip": "d3a03c147cda803249e9422906b5839aeb72ea3ab3972acb623cabe49d7b223c"
+      },
+      "local": {
+        "archivo_clip": "ref_loc_2_rla.mp3",
+        "duracion": 12.0,
+        "fuente_etiqueta": "Local (entrevista fuera del piloto)",
+        "stem": "14_2_rla",
+        "t_inicio": 2395.01,
+        "t_fin": 2407.01,
+        "texto": "poder trabajar, por ejemplo, en la infraestructura que era la ingeniería militar. ¿Por qué desactivó Toledo con Gorriti en su momento la ingeniería militar? ¿Sabe por qué? Para meter a toda la fechoría de empresas brasileñas y",
+        "sha256_clip": "cb544e2a5fe347c9f456f26c5914a20e787282b64f90081e1a21c7a6e4e77f37"
+      }
+    },
+    "3_carlosal": {
+      "externo": {
+        "archivo_clip": "ref_ext_3_carlosal.mp3",
+        "duracion": 12.0,
+        "fuente_etiqueta": "Externo (YouTube)",
+        "url": "https://www.youtube.com/watch?v=M4igg3TyEPc",
+        "canal": "Perú Conectado",
+        "titulo": "¡SE ACABÓ LA PACIENCIA! CARLOS ÁLVAREZ ENFRENT4 AL GOBIERNO Y EXIGE MANO DUR4 CONTRA LA DELINCUENCIA",
+        "t_inicio": 27.0,
+        "t_fin": 39.0,
+        "sha256_clip": "57661e83d6eff1f6137bdd5477e7418eac6532769922412f2026b01f46a54e00"
+      },
+      "local": {
+        "archivo_clip": "ref_loc_3_carlosal.mp3",
+        "duracion": 12.0,
+        "fuente_etiqueta": "Local (entrevista fuera del piloto)",
+        "stem": "27_3_carlosal",
+        "t_inicio": 250.1,
+        "t_fin": 262.1,
+        "texto": "Bueno, nosotros tenemos un gran equipo. Yo me he dedicado a ser un humorista, humorismo político. Ese es mi trabajo. Así me gano la vida, honestamente, sin robarle un centavo a nadie. Es mi trabajo. Y en este paso que estoy en la",
+        "sha256_clip": "97691a4a13ef6f74f98c370be5564b7d28eaaf855710a3ae52639f87a6916b05"
+      }
+    },
+    "4_chau": {
+      "externo": {
+        "archivo_clip": "ref_ext_4_chau.mp3",
+        "duracion": 12.0,
+        "fuente_etiqueta": "Externo (YouTube)",
+        "url": "https://www.youtube.com/watch?v=_qFHEYHE3Es",
+        "canal": "ATV Noticias",
+        "titulo": "Alfonso López-Chau se dirige a sus simpatizantes en su cierre de campaña en plaza Dos de mayo",
+        "t_inicio": 37.0,
+        "t_fin": 49.0,
+        "sha256_clip": "81be7e4ed4e7d53629918b91ecfb34488e959f93977aebbfba5aaebde691120a"
+      },
+      "local": {
+        "archivo_clip": "ref_loc_4_chau.mp3",
+        "duracion": 12.0,
+        "fuente_etiqueta": "Local (entrevista fuera del piloto)",
+        "stem": "32_4_chau",
+        "t_inicio": 863.4,
+        "t_fin": 875.4,
+        "texto": "Yo soy lo más lejos de la corrupción. He combatido la corrupción. La he combatido en la uni. Hemos sancionado personas. Hemos expulsado a un decano por eso. Y me han hecho la culpa cuando lo ha expulsado a la universidad.",
+        "sha256_clip": "b1c9efce1739e5afa47202463c92bbe5d3a0144dda3ed8b8a8381e24d15f4913"
+      }
+    },
+    "5_jorgeni": {
+      "externo": {
+        "archivo_clip": "ref_ext_5_jorgeni.mp3",
+        "duracion": 12.0,
+        "fuente_etiqueta": "Externo (YouTube)",
+        "url": "https://www.youtube.com/watch?v=0Tw1T6nU_YI",
+        "canal": "El Buen Gobierno",
+        "titulo": "MENSAJE A LA NACIÓN | Jorge Nieto – Partido del Buen Gobierno",
+        "t_inicio": 18.0,
+        "t_fin": 30.0,
+        "sha256_clip": "6b91cca2befee670526f4e19d37d07340ce532995cbaafd3d2ffdb420f228d48"
+      },
+      "local": {
+        "archivo_clip": "ref_loc_5_jorgeni.mp3",
+        "duracion": 12.0,
+        "fuente_etiqueta": "Local (entrevista fuera del piloto)",
+        "stem": "42_5_jorgeni",
+        "t_inicio": 1093.18,
+        "t_fin": 1105.18,
+        "texto": "medida porque tenemos un gobierno, unos gobiernos, que no tienen rumbo, que no saben qué hacer, y que son débiles y por tanto ceden a todo tipo de presiones. Por ejemplo, las presiones inflacionarias en el Congreso,",
+        "sha256_clip": "22d52a49d7030b95da6613a0e1444d5b007498062eba2ddde6aa58710a8c138b"
+      }
+    },
+    "6_robertosa": {
+      "externo": {
+        "archivo_clip": "ref_ext_6_robertosa.mp3",
+        "duracion": 12.0,
+        "fuente_etiqueta": "Externo (YouTube)",
+        "url": "https://www.youtube.com/watch?v=1ML7XfA4xXU",
+        "canal": "EGEPUD - La mejor formación jurídica",
+        "titulo": "Roberto Sánchez lanza fuerte mensaje como candidato presidencial | Juntos por el Perú",
+        "t_inicio": 15.0,
+        "t_fin": 27.0,
+        "sha256_clip": "494cc5db00c489ef5d459af8898ab15ceac28e603ed99018568ce0dfaf60303b"
+      },
+      "local": {
+        "archivo_clip": "ref_loc_6_robertosa.mp3",
+        "duracion": 12.0,
+        "fuente_etiqueta": "Local (entrevista fuera del piloto)",
+        "stem": "53_6_robertosa",
+        "t_inicio": 1355.3,
+        "t_fin": 1367.3,
+        "texto": "Yo creo que el Perú no necesita mirar ningún país. Aquí tenemos prohombres, Basadre, hay que revisar Basadre, Mariátegui, Haya de la Torre, Víctor Avelaúnde. Nosotros necesitamos mirar lo que nosotros",
+        "sha256_clip": "b2647612c00873fa0faf96090f849e694caf83e8fe043cf856e5479320d5767c"
+      }
+    },
+    "7_cesara": {
+      "externo": {
+        "archivo_clip": "ref_ext_7_cesara.mp3",
+        "duracion": 12.005,
+        "fuente_etiqueta": "Externo (YouTube)",
+        "url": "https://www.youtube.com/watch?v=8HPdPyTAZUk",
+        "canal": "APP Alianza para el Progreso",
+        "titulo": "DISCURSO DEL PRESIDENTE DE APP",
+        "t_inicio": 51.0,
+        "t_fin": 63.0,
+        "sha256_clip": "1880bbfc24fb6c6c928aa929d63627d949f0f0bd53448e79ada495f05b37bfc3"
+      },
+      "local": {
+        "archivo_clip": "ref_loc_7_cesara.mp3",
+        "duracion": 12.0,
+        "fuente_etiqueta": "Local (entrevista fuera del piloto)",
+        "stem": "61_7_cesara",
+        "t_inicio": 785.1,
+        "t_fin": 797.1,
+        "texto": "Entonces, lo que yo quiero es salvar a Perú. Quiero salvar, porque si permito que alguien de los 34 sean presidentes, pobre mi país. Pobre mi país. Y lo digo así, y lo digo así textualmente, yo sí tengo la autoridad",
+        "sha256_clip": "a042b55436ab69e50cf3e94ba770928dca1328047bc19c9ba62bc4d6d0f0f1e8"
+      }
+    },
+    "8_cerron": {
+      "externo": {
+        "archivo_clip": "ref_ext_8_cerron.mp3",
+        "duracion": 12.0,
+        "fuente_etiqueta": "Externo (YouTube)",
+        "url": "https://www.youtube.com/watch?v=yEycEqTovro",
+        "canal": "CESAR ACHING GUZMAN",
+        "titulo": "Vladimir Cerrón. Unidad del pueblo para derrotar derecha neoliberal",
+        "t_inicio": 30.0,
+        "t_fin": 42.0,
+        "sha256_clip": "deada905e3878400cbb227bcddd69d5f50eb3c47f64de73b3b035de1b26c24e9"
+      },
+      "local": {
+        "archivo_clip": "ref_loc_8_cerron.mp3",
+        "duracion": 12.0,
+        "fuente_etiqueta": "Local (entrevista fuera del piloto)",
+        "stem": "72_8_cerron",
+        "t_inicio": 1026.15,
+        "t_fin": 1038.15,
+        "texto": "Se puede compartir el gobierno, pero nunca se comparte el poder real. El poder real, pues en este país, ¿qué son? Los banqueros, las transnacionales, los nuevos terratenientes inmobiliarios, la CONFIEP, la",
+        "sha256_clip": "2ccd1a4173c748666e328e48de4b0c13a85ca0b15e12f04527e586faab7112a2"
+      }
+    }
+  }
+}

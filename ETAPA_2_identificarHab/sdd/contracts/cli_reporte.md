@@ -28,11 +28,11 @@ python ETAPA_2_identificarHab/reporte/generar_reporte.py \
 ---
 
 ## Contenido garantizado del informe (`reporte/informe_piloto.md`)
-1. **Ficha técnica y trazabilidad:** hashes SHA-256, cobertura de tags y entrevistas, y tiempo de anotación (medio/total).
-2. **Auditoría censal automática (Capa A, 80 CSVs):** tags vacíos, tags `< 10` pal., tags exclusivamente post-bloque 60, tags sin mapear y entrevistas multi-tag.
-3. **Resultados primarios (Capa B):** Precisión, Recall, F1 y Exactitud en vistas `palabras_ge10` y `tags`, desagregados por `Bloque B` (insesgado con IC 95 % bootstrap), `Bloque A` (riesgo) y `combinado`, más tasas a nivel entrevista y análisis de sensibilidad de `mixto`.
-4. **Desglose de causas raíz:** impacto en número de tags y palabras perdidas o contaminadas por causa (`corte_head60`, `omision_llm_mapping`, `fallo_normalizacion_fn`, `error_llm_identidad_fn`, `falso_positivo_llm`, `falso_positivo_normalizacion`, `impureza_diarizacion`).
-5. **Análisis de casos críticos y proyección de censo:** listado de entrevistas/tags con mayor error y estimación de horas humanas para auditar los 64 videos restantes.
+1. **Ficha técnica y trazabilidad:** hashes SHA-256, cobertura de entrevistas/tags evaluables y tiempo de anotación (medio/total).
+2. **Resultado principal (Capa B unificado):** tabla única de Precisión, Recall y F1 con IC 95 % bootstrap en vista `palabras_ge10` bajo criterio `fraccional` para `mixto`, más conteos absolutos (`TP`, `FP`, `FN`, `TN`).
+3. **Desglose de causas raíz:** impacto en número de tags, palabras (`>= 10` pal./interv.) y porcentaje por causa (`acierto`, `impureza_diarizacion`, `corte_head60`, `omision_llm_mapping`, `fallo_normalizacion_fn`, `error_llm_identidad_fn`, `falso_positivo_llm`, `falso_positivo_normalizacion`).
+4. **Casos críticos:** listado de los tags con mayor pérdida o contaminación de palabras (`FP`/`FN`).
+5. **Resumen censal automático (Capa A, 80 entrevistas) y proyección:** 4 indicadores clave (universo elegible, tags sin mapear, tags exclusivos post-bloque 60, tags vacíos y multi-tag) más estimación de horas humanas para auditar los 64 videos restantes.
 
 ---
 

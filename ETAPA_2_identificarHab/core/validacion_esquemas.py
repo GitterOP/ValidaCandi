@@ -7,7 +7,7 @@ from typing import Any
 
 from core.hashes import sha256_manifest_canonico
 
-FASES_VALIDAS = {"piloto", "censo_restante", "censo"}
+FASES_VALIDAS = {"piloto", "ampliacion", "censo_restante", "censo"}
 ESTRATOS_VALIDOS = {"A", "B", "CENSO"}
 POSICIONES_VALIDAS = {"inicio", "medio", "fin"}
 ETIQUETAS_VALIDAS = {"candidato", "otro", "mixto", "no_determinable"}
